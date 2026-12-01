@@ -6,6 +6,52 @@ Versions before V3.3 lack formal git tags; boundaries are estimated from commit 
 
 ---
 
+## [V4.1.1] - 2026-11-30
+
+Consistency release after a file-by-file review of the repository and the manuscript. No study enters or
+leaves the corpus and no value of `data/extraction_master.csv` changes. Tag `v4.1` (commit `d787af5`) is kept.
+
+### Fixed
+- Implementation and validation evidence: the manuscript table (Wiley, ElsArticle and the DCID manuscript)
+  reported 8, 62, 6, 0, 12 and 0, the totals carried from V3.6 plus the 58 added studies, while
+  `data/study_validity_coding.csv` and the README reported 4, 65, 6, 0, 13 and 0 since the rule was applied
+  study by study to the 13 studies kept from V3.5. The manuscript now reports 4, 65, 6, 0, 13 and 0 (69 of 88
+  studies, 78.4%, without a deployed prototype; 13 with end users, with Johnson et al. 2025 added to the
+  list). The reassignment was made with the AI tool and was not verified individually by the authors; the
+  manuscript, the README and S5 state it. S6 (Section B) reports the same distribution.
+- `data/study_validity_coding.csv`: Johnson et al. (2025) and Han et al. (2022) were coded from the abstract
+  as provisional; both were read in full text with the AI tool on 2026-11-30 (clinical criterion: diagnostic
+  label only; Johnson et al.: evaluation with end users, Secs. 4.2, 4.3 and 4.7). S7 updated.
+- Status notes brought in line with the manuscript: `data/extraction_master.csv` (challenge and limitation
+  flags of the 58 added studies: not verified individually, instead of pending),
+  `data/longitudinal_update.csv` (nine rows not verified individually),
+  `data/development_coding_update.csv` (Farhah 2024: variables not coded) and
+  `results/scopus_new_searches.txt` with `pipeline/build_new_search_sets.py` (the 323 records were screened).
+- S5 (Section F): the extraction of the 17 studies added in V3.6 is stated as verified by the second
+  reviewer; Section G records the V4.1 distribution of the 30 studies.
+- Notes in five data files and in S5 named the first reviewer by first name; they now say the first reviewer.
+  The example command of `pipeline/import_screening.py` uses a neutral workbook name.
+- `README.md`: the publication range of the corpus is 2018 to 2026 (15 of the 88 studies are from 2026),
+  not 2018 to 2025; `data/study_validity_coding.csv` is no longer described as in progress; the
+  verification of the re-screening is described as done, with its file (`data/verification_authors.csv`);
+  the eight retracted or removed records listed in S5 are distinguished from the eleven of
+  `data/retractions.csv`; the note on the narrative sentences of Key Findings states that they were written
+  for the 30 studies of V3.6 and where the synthesis of the 58 added studies is.
+- `data/codebook.csv`: descriptions of nine variables brought in line with the files (88 rows in
+  `corpus_v41.csv`, no pending or provisional status).
+- `supplementary/S5_screening_reconstruction.pdf`, `S6_claim_evidence_matrix.pdf` and
+  `S7_longitudinal_matrix.pdf` recompiled.
+- `CHECKSUMS.sha256`: SHA-256 of the two final PDFs recompiled with the corrected table.
+
+### Not changed
+- The 15 contextual studies keep the note that the article section or page of their full-text decision is
+  not recorded (`data/fulltext_audit.csv`); this is declared with observation V4-03.
+
+### Commits
+- `v4.1.1` 2026-11-30 fix: align the implementation table of the manuscript with the study-level coding and bring status notes in line with the verification (closing commit of V4.1.1; its hash is the target of tag `v4.1.1`)
+
+---
+
 ## [V4.1] - 2026-11-30
 
 Responds to the advisory review of 2026-11-21 (Lista de Observaciones 12, observations V4-01 to
@@ -138,7 +184,7 @@ commit `25e0a3e` (tag `v3.6`); that tag is kept unchanged.
   the re-screening and the update search, with SJR quartile from the SCImago annual files, open
   access status from OpenAlex, sample, modality and model, metric, Kaggle flag, source and method.
   Result: 59 eligible, 95 excluded and 3 retracted (closed on 2026-11-28 with the SJR 2023 file,
-  the PDFs saved by Christopher and the team decisions). New retractions: 10.1038/s41598-025-28819-4 (2 March 2026),
+  the PDFs saved by the first reviewer and the team decisions). New retractions: 10.1038/s41598-025-28819-4 (2 March 2026),
   10.3390/electronics14091822 (14 October 2026) and 10.3389/frobt.2022.713964 (15 May 2026), all
   for facial images of children without verified diagnosis or consent; 10.2196/72115 has an
   expression of concern. `data/retractions.csv` and `data/screening_log.csv` are updated when the
@@ -146,7 +192,7 @@ commit `25e0a3e` (tag `v3.6`); that tag is kept unchanged.
 - `data/extraction_update.csv`: AI extraction of the 59 eligible records (first author and year, venue,
   SJR quartile, provisional domain D1 to D4, sample, dataset category and Kaggle flag, modality, model,
   validation, partition unit, main metric, ethics and consent, deployment, sessions and provisional
-  implementation level, with the source read). 58 from the full text (7 PDFs saved by Christopher on
+  implementation level, with the source read). 58 from the full text (7 PDFs saved by the first reviewer on
   2026-11-29) and 1 from the abstract (SCO-0316: the journal server did not respond and no other copy
   was found). Domains: D4 34, D2 12, D1 11, D3 2; implementation:
   offline 49, end users 7, prototype 3; 18 use Kaggle or web-scraped child face images. Pending

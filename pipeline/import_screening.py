@@ -42,5 +42,5 @@ def main(workbook, reviewers):
 
 if __name__ == "__main__":
     if len(sys.argv) != 3:
-        sys.exit('Usage: python3 pipeline/import_screening.py Verificacion_Christopher.xlsx "Reviewer names"')
+        sys.exit('Usage: python3 pipeline/import_screening.py verification_workbook.xlsx "Reviewer names"')
     sys.exit(main(sys.argv[1], sys.argv[2]))

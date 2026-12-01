@@ -176,7 +176,7 @@ study_validity_coding.csv,implementation_level,"Implementation and validation ca
 study_validity_coding.csv,implementation_source,Document that records implementation_level,Free text or identifier,
 study_validity_coding.csv,evidence,Section and short quote that support the coding,Free text or identifier,
 study_validity_coding.csv,sources,Full text read (PMC identifier or URL),Free text or identifier,
-study_validity_coding.csv,status,"Coded, Partly coded or Pending",Coded | Partly coded | Pending,
+study_validity_coding.csv,status,"Coding status: Coded for the 30 studies of V3.6; AI coding with the implementation level verified by two authors for the 58 studies added in V4.1",See file,
 update_search_candidates.csv,record_id,"Record identifier (UPD- update search, SEN- sensitivity set)",Free text or identifier,Update search: new open-access records within 2018-2026 from the Scopus searches of 2026-11-27
 update_search_candidates.csv,search,Scopus search that retrieved the record,2018 and 2026 | Without open access filter,
 update_search_candidates.csv,eid,Scopus EID,Free text or identifier,
@@ -237,16 +237,16 @@ fulltext_new_candidates.csv,doi,Digital Object Identifier,DOI,Lower case
 fulltext_new_candidates.csv,year,Publication year,2018 to 2026,Year of the record
 fulltext_new_candidates.csv,venue,Journal or proceedings,Text,As indexed
 fulltext_new_candidates.csv,title,Title,Text,As indexed
-fulltext_new_candidates.csv,ft_status,Full-text eligibility decision,"Eligible, Excluded, Retracted, Not verified","Not verified means pending (SJR 2023, PDF or team decision)"
-fulltext_new_candidates.csv,ft_criterion,"First failing criterion, or reason for pending status","CI(1) to CI(5), CE(1) to CE(5), All criteria met, Team decision",Criteria applied in the protocol order
-fulltext_new_candidates.csv,sjr_quartile,Best SJR quartile in the publication year (2026 uses SJR 2025),"Q1 to Q4, no quartile, SJR 2023 pending",SCImago annual files in latex/scimagojr
+fulltext_new_candidates.csv,ft_status,Full-text eligibility decision,"Eligible, Excluded, Retracted",Every record has a decision
+fulltext_new_candidates.csv,ft_criterion,"First failing criterion, or All criteria met","CI(1) to CI(5), CE(1) to CE(5), All criteria met, Team decision",Criteria applied in the protocol order
+fulltext_new_candidates.csv,sjr_quartile,Best SJR quartile in the publication year (2026 uses SJR 2025),"Q1 to Q4, no quartile",SCImago annual files in latex/scimagojr
 fulltext_new_candidates.csv,open_access,Open access status,OpenAlex status or route,"gold, hybrid, green, bronze, diamond, closed"
 fulltext_new_candidates.csv,sample,"Sample with ASD, ages and provenance",Free text,As reported
 fulltext_new_candidates.csv,modality_model,Facial or gaze input and machine learning model,Free text,As reported
 fulltext_new_candidates.csv,key_metric,Main performance metric,Free text,As reported
 fulltext_new_candidates.csv,source_url,URL read for the decision,URL,Primary source
 fulltext_new_candidates.csv,kaggle_dataset,Use of Kaggle or web-scraped child face images,"Yes, Probable, empty",Risk flag
-fulltext_new_candidates.csv,method,How the decision was made,Full text read by AI; Abstract read by AI; Metadata checked by AI; Pending,Christopher verifies every Eligible record
+fulltext_new_candidates.csv,method,How the decision was made,Full text read by AI; Abstract read by AI; Metadata checked by AI,Eligible records verified by the authors (data/verification_authors.csv)
 fulltext_new_candidates.csv,date,Date of the decision,ISO date,Date
 fulltext_new_candidates.csv,tool,AI tool and model,"Claude (Anthropic), model claude-opus-5-5",Declared under the DCID AI policy
 sensitivity_non_oa_sjr.csv,record_id,Subscription-only record (SEN) marked Include or Unsure by the AI pre-screening,SEN-xxxx,243 rows
@@ -263,7 +263,7 @@ extraction_update.csv,study,First author and year,See file,One row per eligible 
 extraction_update.csv,year,Publication year,See file,One row per eligible record of data/fulltext_new_candidates.csv
 extraction_update.csv,venue,Journal or proceedings,See file,One row per eligible record of data/fulltext_new_candidates.csv
 extraction_update.csv,sjr_quartile,Best SJR quartile in the publication year,See file,One row per eligible record of data/fulltext_new_candidates.csv
-extraction_update.csv,domain,Clinical domain D1 to D4 as defined in the README (provisional),See file,One row per eligible record of data/fulltext_new_candidates.csv
+extraction_update.csv,domain,Clinical domain D1 to D4 as defined in the README,See file,One row per eligible record of data/fulltext_new_candidates.csv
 extraction_update.csv,sample,"Participants or dataset with ASD, ages",See file,One row per eligible record of data/fulltext_new_candidates.csv
 extraction_update.csv,dataset_category,"Own clinical data, Public dataset, Kaggle, combinations, or Not accessed",See file,One row per eligible record of data/fulltext_new_candidates.csv
 extraction_update.csv,kaggle_dataset,Use of Kaggle or web-scraped child face images,See file,One row per eligible record of data/fulltext_new_candidates.csv
@@ -275,7 +275,7 @@ extraction_update.csv,key_metric,Main performance metric,See file,One row per el
 extraction_update.csv,ethics_consent,Ethics approval and consent as reported,See file,One row per eligible record of data/fulltext_new_candidates.csv
 extraction_update.csv,deployment,Deployment context,See file,One row per eligible record of data/fulltext_new_candidates.csv
 extraction_update.csv,sessions,Number of sessions or follow-up,See file,One row per eligible record of data/fulltext_new_candidates.csv
-extraction_update.csv,implementation_level,Category by the README rule (provisional),See file,One row per eligible record of data/fulltext_new_candidates.csv
+extraction_update.csv,implementation_level,Category by the README rule,See file,One row per eligible record of data/fulltext_new_candidates.csv
 extraction_update.csv,evidence_source,Source read for the extraction,See file,One row per eligible record of data/fulltext_new_candidates.csv
 extraction_update.csv,coding_status,Status of the extraction,See file,One row per eligible record of data/fulltext_new_candidates.csv
 extraction_update.csv,date,Date of extraction,See file,One row per eligible record of data/fulltext_new_candidates.csv
@@ -287,7 +287,7 @@ extraction_update.csv,mmat_intervention_sampling,"MMAT criterion 3.5, interventi
 extraction_update.csv,mmat_confounding,"MMAT criterion 3.4, control of confounders (Y, N, ND); the partition unit is not part of the judgement",See file,AI appraisal verified by two authors on 2026-11-30
 extraction_update.csv,mmat_outcome_completeness,"MMAT criterion 3.3, complete outcome data (Y, N, ND)",See file,AI appraisal verified by two authors on 2026-11-30
 extraction_update.csv,leakage_risk,"Risk of data leakage from the partition unit (Low, High, Unclear, Not applicable)",See file,AI appraisal verified by two authors on 2026-11-30
-extraction_update.csv,mmat_basis,Rules applied for the provisional appraisal,See file,AI appraisal verified by two authors on 2026-11-30
+extraction_update.csv,mmat_basis,Rules applied for the appraisal,See file,AI appraisal verified by two authors on 2026-11-30
 screening_log.csv,decision_v41,Decision after the V4.1 retrospective re-screening and full-text check,"Included, Contextual evidence, Excluded, Retracted",Original columns keep the V3.6 decision; the _v41 columns hold the current one
 screening_log.csv,criterion_v41,Criterion or reason in V4.1,Free text,Original columns keep the V3.6 decision; the _v41 columns hold the current one
 screening_log.csv,stage_v41,Stage of the V4.1 decision,"Title/abstract, Full text",Original columns keep the V3.6 decision; the _v41 columns hold the current one
@@ -297,7 +297,7 @@ corpus_v41.csv,study,First author and year,Text,One row per study of the V4.1 co
 corpus_v41.csv,cite_key,BibTeX key,Text,One row per study of the V4.1 corpus (89)
 corpus_v41.csv,domain,Clinical domain,D1 to D4,One row per study of the V4.1 corpus (89)
 corpus_v41.csv,source,Where the study comes from,V3.6 corpus; Retrospective re-screening V4.1; Update search V4.1,One row per study of the V4.1 corpus (89)
-corpus_v41.csv,verification,Verification status,As in V3.6; Pending verification by the authors,One row per study of the V4.1 corpus (89)
+corpus_v41.csv,verification,Verification status,As in V3.6; Extraction verified by two authors on 2026-11-30,One row per study of the V4.1 corpus (88)
 longitudinal_update.csv,record_id,Record identifier of the study,See file,One row per study added in V4.1 that describes more than one session (10 studies)
 longitudinal_update.csv,study,Short reference,See file,One row per study added in V4.1 that describes more than one session (10 studies)
 longitudinal_update.csv,domain,Clinical domain (D1 to D4),See file,One row per study added in V4.1 that describes more than one session (10 studies)

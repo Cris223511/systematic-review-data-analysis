@@ -73,7 +73,7 @@ def main():
     for label, c in counts.items():
         lines.append(f"{label}: " + "; ".join(f"{k} {v}" for k, v in c.items()))
     lines += ["",
-              f"Update search candidates (open access, within 2018-2026, not yet screened): {len(update)} -> {UPDATE.relative_to(ROOT).as_posix()}",
+              f"Update search candidates (open access, within 2018-2026, screened in V4.1): {len(update)} -> {UPDATE.relative_to(ROOT).as_posix()}",
               f"  from 2018 and 2026: {sum(r['search'] == '2018 and 2026' for r in update)}",
               f"  open access records added to Scopus after the original search: {sum(r['search'] != '2018 and 2026' for r in update)}",
               f"Sensitivity set (subscription-only, 2019-2025): {len(non_oa)} -> {NON_OA.relative_to(ROOT).as_posix()}"]
