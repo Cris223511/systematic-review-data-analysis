@@ -6,7 +6,7 @@ Versions before V3.3 lack formal git tags; boundaries are estimated from commit 
 
 ---
 
-## [V4.1] - In progress
+## [V4.1] - 2026-11-30
 
 Responds to the advisory review of 2026-11-21 (Lista de Observaciones 12, observations V4-01 to
 V4-11 and the inherited I-01 to I-12). The advisory review calls V4 the state closed in V3.6 at
@@ -275,7 +275,8 @@ commit `25e0a3e` (tag `v3.6`); that tag is kept unchanged.
   Computer Vision pipelines 2; ensembles 16 of 80); figure 4, README, S8 and sensitivity results updated.
 
 ### Commits
-- `PENDING` 2026-11-30 feat: V4.1 corpus of 88 studies with re-screening, update search, verification log, new coding files, figures, S1 to S8 and consistency tests
+- `7ec4c6e` 2026-11-30 feat: V4.1 corpus of 88 studies with re-screening, update search, verification log, new coding files, figures, S1 to S8 and consistency tests
+- `v4.1` 2026-11-30 docs: record commit 7ec4c6e and close V4.1 (closing commit of V4.1; its hash is the target of tag `v4.1`)
 
 ---
 
