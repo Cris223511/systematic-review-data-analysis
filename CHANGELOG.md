@@ -6,6 +6,23 @@ Versions before V3.3 lack formal git tags; boundaries are estimated from commit 
 
 ---
 
+## [V4.1.2] - 2026-11-30
+
+File properties only. No data, script, figure, supplementary material or manuscript changes; tags `v4.1`
+and `v4.1.1` are kept.
+
+### Fixed
+- `prisma/PRISMA_2020.docx`, `prisma/PRISMA.xlsx` and `prisma/reverse-engineering.xlsm`: the document
+  properties carried the user name of the last editor and the two workbooks stored the local folder path.
+  Both were removed so that the anonymised copy of the repository, which serves these files unchanged, does
+  not identify the authors. The sheets, cells and macros are unchanged; `pipeline/verify_deduplication.py`
+  still returns an identical result.
+
+### Commits
+- `v4.1.2` 2026-11-30 chore: remove user name and local path from the properties of the three Office files in prisma (closing commit of V4.1.2; its hash is the target of tag `v4.1.2`)
+
+---
+
 ## [V4.1.1] - 2026-11-30
 
 Consistency release after a file-by-file review of the repository and the manuscript. No study enters or
