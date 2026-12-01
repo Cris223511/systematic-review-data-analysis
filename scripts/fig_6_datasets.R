@@ -15,14 +15,18 @@ df_datasets <- data.frame(
     "Clinical eye-tracking",
     "Semi-public on request",
     "Own non-ASD training data",
-    "No ML dataset"
+    "No ML dataset",
+    "Public eye-tracking datasets",
+    "Public FER datasets (CK+, FER-2013, RAF-DB, MMI)",
+    "Multimodal Autism Dataset (public)"
   ),
-  Access = c(rep("PUBLIC", 6), rep("PRIVATE / SEMI-RESTRICTED", 6)),
+  Access = c(rep("PUBLIC", 6), rep("PRIVATE / SEMI-RESTRICTED", 6), rep("PUBLIC", 3)),
   Provenance = c(
     "Web", "Web", "Public general", "Partial provenance",
     "Public curated", "Public curated",
     "Clinical", "Clinical", "Clinical",
-    "Mixed", "Non-clinical", "Not applicable"
+    "Mixed", "Non-clinical", "Not applicable",
+    "Public curated", "Public general", "Partial provenance"
   )
 )
 
@@ -38,8 +42,22 @@ df_datasets$Percentage <- round(
   df_datasets$Studies / total_studies * 100, 1
 )
 
+display_name <- c(
+  "Web videos (SSBD and YouTube)" = "Web videos\n(SSBD, YouTube)",
+  "Robot therapy data" = "Robot\ntherapy\ndata",
+  "Own non-ASD training data" = "Own\nnon-ASD\ndata",
+  "Public eye-tracking datasets" = "Public eye-tracking\ndatasets",
+  "Public FER datasets (CK+, FER-2013, RAF-DB, MMI)" = "Public FER\n(CK+, FER-2013,\nRAF-DB, MMI)",
+  "Multimodal Autism Dataset (public)" = "Multimodal\nAutism Dataset"
+)
+df_datasets$Display <- ifelse(
+  df_datasets$Dataset %in% names(display_name),
+  display_name[df_datasets$Dataset],
+  df_datasets$Dataset
+)
+
 df_datasets$Label <- paste0(
-  df_datasets$Dataset, "\n",
+  df_datasets$Display, "\n",
   df_datasets$Studies, " (",
   df_datasets$Percentage, "%)"
 )
@@ -80,7 +98,7 @@ draw_treemap <- function() {
     palette           = palette_prov[levels(df_datasets$Provenance)],
     title             = "",
     title.legend      = "Dataset provenance",
-    fontsize.labels   = c(0, 12),
+    fontsize.labels   = c(0, 11),
     fontsize.legend   = 11,
     fontfamily.labels = "sans",
     fontfamily.legend = "sans",

@@ -1,0 +1,134 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\input{common.tex}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\textit{Supplementary Material S1}\quad Castañeda Alban et al.}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\begin{center}
+{\large\bfseries Supplementary Material S1}\\[6pt]
+{\large\bfseries Search Strings by Platform}\\[10pt]
+\ttitle
+\end{center}
+\vspace{6pt}
+
+\section{Summary of execution}
+The three main searches (Scopus, Web of Science Core Collection and IEEE Xplore) and the complementary search in ACM Digital Library were executed on 15 February 2026. The four strings share the same Boolean structure and descriptors, organised into three conceptual blocks joined by AND: population (ASD), concept (facial emotional expressiveness) and method (machine learning). The differences across platforms are field syntax and temporal restriction. The three main searches were updated on 12 September 2026; the update did not identify additional eligible studies.
+
+\begin{center}
+\begin{tabular}{llrr}
+\toprule
+\textbf{Platform} & \textbf{Temporal range} & \textbf{Records retrieved} & \textbf{Execution date}\\
+\midrule
+Scopus & 2019--2025 & 935 & 15/02/2026\\
+Web of Science Core & 2018--2026 & 942 & 15/02/2026\\
+IEEE Xplore & 2018--2026 & 38 & 15/02/2026\\
+ACM Digital Library & 2018--2026 & 5 & 15/02/2026\\
+\midrule
+\textbf{Total} & & \textbf{1,920} & \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Distribution by platform at each stage of the selection process:
+
+\begin{center}
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Stage} & \textbf{Scopus} & \textbf{WoS} & \textbf{IEEE} & \textbf{ACM} & \textbf{Total}\\
+\midrule
+Identification (records retrieved) & 935 & 942 & 38 & 5 & 1,920\\
+Duplicates removed & 0 & 504 & 20 & 0 & 524\\
+Screening (unique records) & 935 & 438 & 18 & 5 & 1,396\\
+Full-text assessment (V3.6) & 62 & 24 & 8 & 5 & 99\\
+Eligible corpus (V3.6) & 24 & 4 & 2 & 0 & 30\\
+Full text, re-screening (V4.1) & 101 & 14 & 0 & 0 & 115\\
+Eligible, re-screening (V4.1) & 39 & 3 & 0 & 0 & 42\\
+Eligible, update search (V4.1) & 16 & 0 & 0 & 0 & 16\\
+Eligible corpus (V4.1) & 79 & 7 & 2 & 0 & 88\\
+Contextual evidence & 9 & 5 & 1 & 0 & 15\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Duplicates were removed with \texttt{pipeline/deduplicate\_records.py}: exact match on the normalised DOI first, then on the normalised title and publication year, with precedence Scopus, Web of Science, IEEE Xplore and ACM Digital Library. Each duplicate is assigned to the platform whose record was discarded. All 524 duplicates matched by DOI; none required the title and year rule. The resulting list of 1,920 records with their duplicate flags is \texttt{data/records\_deduplicated.csv}, and the decision, criterion and reason for each of the 1,396 unique records is \texttt{data/screening\_log.csv}.
+
+The version of this document before V3.6 reported 1,007 records removed before screening and 913 records screened. The reconstruction showed that 479 unique records had been removed without a documented reason; they were screened in V3.6 and are included in the counts above. The audit of criterion CI(3) against the SCImago editions of each publication year (\texttt{data/sjr\_verification.csv}) moved five studies without an SJR quartile in that year from the eligible corpus to contextual evidence, and the full-text check of 12 November 2026 moved Cicceri et al. (2026) to contextual evidence under CE(3). The five ACM records had been excluded before screening for lack of open access (CI(4)). This was not valid, because the ACM Digital Library has been fully open access since 1 January 2026, before the search date; in V3.6 they were assessed in full text by content (three fail CI(1) and two fail CI(3); \texttt{data/ACM-data.csv}).
+
+Of the 99 reports assessed in full text, 30 constitute the eligible corpus, 15 are documented as contextual evidence outside the eligible set, 8 were retracted (seven) or removed by their publisher (one), and 46 were excluded with a recorded criterion (PRISMA 2020 flow diagram in \texttt{prisma/PRISMA\_2020.jpg}; full list in Supplementary Material S5).
+
+Forward and backward citation chasing identified five candidate studies; their full-text screening was completed during the September 2026 update and none met the eligibility criteria, so this procedure did not modify the eligible corpus.
+
+The Scopus string was restricted to 2019--2025, whereas the Web of Science and IEEE Xplore strings applied 2018--2026. The aggregate coverage of the three main searches spans the full 2018--2026 conceptual window: Web of Science contributed the single eligible study published in 2018 and IEEE Xplore the single one published in 2026, and the 24 eligible studies retrieved in Scopus fall within 2019--2025. The year 2023 appears with zero eligible studies; the column is retained in the corresponding table of the manuscript to preserve the continuity of the temporal series.
+
+\section{Conceptual blocks common to the four platforms}
+\begin{center}
+\begin{tabular}{lp{11cm}}
+\toprule
+\textbf{Block} & \textbf{Descriptors joined by OR}\\
+\midrule
+Population & autism; ASD; autism spectrum; autistic\\
+Concept & emotion; facial expression; affective; social communication\\
+Method & machine learning; deep learning; artificial intelligence; computer vision; neural network; classification; recognition\\
+\bottomrule
+\end{tabular}
+\end{center}
+The three blocks are combined with AND. Filters applied across all four platforms: document type restricted to journal article and conference paper; open access; and English language.
+
+\section{String executed in Scopus}
+Temporal range: 2019--2025. Records retrieved: 935.
+
+{\small\ttfamily\raggedright TITLE-ABS-KEY(("autism" OR "ASD" OR "autism spectrum" OR "autistic") AND ("emotion" OR "facial expression" OR "affective" OR "social communication") AND ("machine learning" OR "deep learning" OR "artificial intelligence" OR "computer vision" OR "neural network" OR "classification" OR "recognition")) AND PUBYEAR > 2018 AND PUBYEAR < 2026 AND (LIMIT-TO(DOCTYPE,"ar") OR LIMIT-TO(DOCTYPE,"cp")) AND (LIMIT-TO(OA,"all")) AND (LIMIT-TO(LANGUAGE,"English"))\par}
+
+TITLE-ABS-KEY searches title, abstract and keywords simultaneously. The filter \texttt{PUBYEAR > 2018 AND PUBYEAR < 2026} is exclusive at both ends and therefore covers 2019--2025, as confirmed by the year distribution of the 935 exported records (\texttt{data/scopus-data.csv}).
+
+\section{String executed in Web of Science Core Collection}
+Temporal range: 2018--2026. Records retrieved: 942.
+
+{\small\ttfamily\raggedright TS=(("autism" OR "ASD" OR "autism spectrum" OR "autistic") AND ("emotion" OR "facial expression" OR "affective" OR "social communication") AND ("machine learning" OR "deep learning" OR "artificial intelligence" OR "computer vision" OR "neural network" OR "classification" OR "recognition")) AND PY=(2018-2026) AND DT=(Article OR Proceedings Paper) AND LA=(English)\par}
+
+TS= (Topic) is the functional equivalent of TITLE-ABS-KEY in Scopus. PY= restricts by year, DT= by document type and LA= by language. Open access was applied as interface refinement.
+
+\section{String executed in IEEE Xplore Digital Library}
+Temporal range: 2018--2026. Records retrieved: 38.
+
+{\small\ttfamily\raggedright (("All Metadata":"autism" OR "All Metadata":"ASD" OR "All Metadata":"autism spectrum" OR "All Metadata":"autistic") AND ("All Metadata":"emotion" OR "All Metadata":"facial expression" OR "All Metadata":"affective" OR "All Metadata":"social communication") AND ("All Metadata":"machine learning" OR "All Metadata":"deep learning" OR "All Metadata":"artificial intelligence" OR "All Metadata":"computer vision" OR "All Metadata":"neural network" OR "All Metadata":"classification" OR "All Metadata":"recognition"))\par}
+
+Executed through Command Search. Temporal restriction (2018--2026), document type (Journals and Conferences), open access and English language were applied as interface refinements. All Metadata is broader than TITLE-ABS-KEY and additionally includes IEEE indexing terms.
+
+\section{String executed in ACM Digital Library}
+Temporal range: 2018--2026. Records retrieved: 5.
+
+{\small\ttfamily\raggedright [[All: "autism"] OR [All: "ASD"] OR [All: "autism spectrum"] OR [All: "autistic"]] AND [[All: "emotion"] OR [All: "facial expression"] OR [All: "affective"] OR [All: "social communication"]] AND [[All: "machine learning"] OR [All: "deep learning"] OR [All: "artificial intelligence"] OR [All: "computer vision"] OR [All: "neural network"] OR [All: "classification"] OR [All: "recognition"]]\par}
+
+Executed through ACM DL Advanced Search. Temporal restriction (01/2018--12/2026), open access and English language were applied as interface refinements. The [All: "term"] operator searches across all indexed metadata fields. The 5 retrieved records were assessed by content in V3.6; none met the eligibility criteria (three CI(1), two CI(3)).
+
+\section{Pilot searches}
+Pilot searches with therapeutic and gamification terminology were executed to verify coverage:
+\begin{itemize}[itemsep=0pt,topsep=2pt]
+\item serious game AND autism AND emotion recognition
+\item therapeutic monitoring AND ASD AND machine learning
+\item mHealth AND autism AND facial expression
+\end{itemize}
+These jointly retrieved fewer than 2\% of additional non-overlapping records, confirming that the main string adequately captures the therapeutic monitoring literature in these databases. The limitation is documented in Section 2.9 of the manuscript.
+
+\section{Complementary procedures}
+\begin{itemize}[itemsep=0pt,topsep=2pt]
+\item Forward and backward citation chasing: five candidate studies identified. Full-text screening completed during the September 2026 update; none of the five met the eligibility criteria in full.
+\end{itemize}
+Procedures not executed: formal PRESS review by external specialist librarian; platform similarity recommendation functions; systematic exploration of grey literature.
+
+\textbf{Search update, 12 September 2026.} The three main searches were re-executed on 12 September 2026 with the same strings and eligibility criteria. The citation chasing candidates were also screened to completion at this date. Neither the database update nor citation chasing yielded additional eligible studies.
+
+\textbf{Screening reconstruction, V3.6 (November 2026).} The screening was reconstructed from the exported records as described in Section 1. The former exclusion criterion of fewer than 10 participants was removed, and the scope criterion CI(1) was made explicit: an eligible study must use or evaluate an automated analysis of the face or gaze. After the audit of criterion CI(3) described in Section 1, and after the full-text check of 12 November 2026, which moved Cicceri et al. (2026) to contextual evidence under CE(3), the eligible corpus of V3.6 comprised N = 30 studies (Supplementary Material S5).
+
+\textbf{Retrospective re-screening and update search, V4.1 (November 2026).} The 827 records excluded by title and abstract in the original screening were re-screened, and the 323 records of the Scopus update search of 27 November 2026 were screened, with an AI tool (Claude, Anthropic) and verified by the first and second reviewers on the eligible studies and on random samples of the exclusions (Supplementary Material S5, Section H). Of 157 reports read in full text, 58 were eligible, 96 were excluded and 3 had been retracted (Supplementary Material S5, Section H). The eligible corpus of V4.1 comprises N = 88 studies.
+\section{Scope of the strategy and sensitivity searches (V4.1)}
+\begin{sloppypar}
+\textbf{Filters by platform.} Scopus: document type (article, conference paper), open access (\texttt{LIMIT-TO(OA,"all")}) and English, all in the string. Web of Science: document type and language in the string; open access as interface refinement. IEEE Xplore: years, document type, open access and English as interface refinements. ACM Digital Library: years, open access and English as interface refinements. All 935 Scopus records of \texttt{data/scopus-data.csv} carry an open access label, which confirms that the filter was applied at retrieval.
+
+\textbf{Consequences.} Because the open access filter was applied in the four searches, subscription-only studies never entered the identification stage; the review maps the open-access computational evidence and its conclusions do not extend to the whole literature. Scopus covered 2019--2025, whereas Web of Science, IEEE Xplore and ACM covered 2018--2026; the aggregate coverage spans 2018--2026, but sensitivity is not equivalent across years. PubMed/MEDLINE, PsycINFO, CINAHL and CENTRAL were not searched, so the strategy is adequate for a computational map and not for an exhaustive synthesis of therapeutic interventions. Every negative conclusion of the manuscript refers to the eligible corpus identified with this strategy.
+
+\textbf{Sensitivity searches.} Two Scopus searches were run on 27 November 2026 and are reported in Supplementary Material S8: the same string without the open access filter (1,889 records; 877 subscription-only records not previously identified) and the same string restricted to 2018 and 2026 (305 records; 241 not previously identified). Together with 82 open-access records indexed after the original search, the latter form an update search of 323 records that was screened against the eligibility criteria: 42 reports were read in full text and 16 studies entered the eligible corpus (Supplementary Material S5, Section H).
+\end{sloppypar}
+\end{document}

@@ -40,6 +40,15 @@ colors_conf <- c(
   "Ensemble"     = "#C9D6DE"
 )
 
+small <- aggregate(Studies ~ Family, df_arch, function(v) any(v > 0 & v < 3))
+ens <- df_arch[df_arch$Configuration == "Ensemble", c("Family", "Studies")]
+totals$Label <- sapply(as.character(totals$Family), function(f) {
+  total <- totals$Total[totals$Family == f]
+  if (!small$Studies[small$Family == f]) return(paste0("n = ", total))
+  e <- ens$Studies[ens$Family == f]
+  paste0("n = ", total, " (", e, " ensemble, ", total - e, " non-ensemble)")
+})
+
 p <- ggplot(df_arch, aes(x = Studies, y = Family, fill = Configuration)) +
   geom_bar(
     stat = "identity",
@@ -49,7 +58,7 @@ p <- ggplot(df_arch, aes(x = Studies, y = Family, fill = Configuration)) +
   ) +
   geom_text(
     aes(
-      label = ifelse(Studies > 0, Studies, ""),
+      label = ifelse(Studies >= 3, Studies, ""),
       colour = Configuration
     ),
     position = position_stack(vjust = 0.5),
@@ -60,8 +69,9 @@ p <- ggplot(df_arch, aes(x = Studies, y = Family, fill = Configuration)) +
   geom_text(
     data = totals,
     inherit.aes = FALSE,
-    aes(x = Total, y = Family, label = paste0("n = ", Total)),
-    hjust = -0.25,
+    aes(x = Total, y = Family, label = Label),
+    hjust = 0,
+    nudge_x = 1.5,
     size = 4.5,
     fontface = "bold",
     colour = "black"
@@ -73,7 +83,7 @@ p <- ggplot(df_arch, aes(x = Studies, y = Family, fill = Configuration)) +
   )) +
   scale_x_continuous(
     limits = c(0, x_upper),
-    breaks = seq(0, x_upper - 2, 2),
+    breaks = seq(0, x_upper, 10),
     expand = c(0, 0)
   ) +
   coord_cartesian(clip = "off") +

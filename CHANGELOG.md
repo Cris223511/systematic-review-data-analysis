@@ -6,6 +6,279 @@ Versions before V3.3 lack formal git tags; boundaries are estimated from commit 
 
 ---
 
+## [V4.1] - In progress
+
+Responds to the advisory review of 2026-11-21 (Lista de Observaciones 12, observations V4-01 to
+V4-11 and the inherited I-01 to I-12). The advisory review calls V4 the state closed in V3.6 at
+commit `25e0a3e` (tag `v3.6`); that tag is kept unchanged.
+
+### Added (repository, 2026-11-27)
+- `pipeline/verify_deduplication.py`: re-runs the deduplication from the four exports, compares
+  all 1,920 records with `data/records_deduplicated.csv` (fields database, source_id, doi, title,
+  year, document_type, duplicate_of and match_rule; result identical) and writes
+  `results/duplicate_pairs.csv` (524 pairs, all by DOI) and `results/deduplication_check.txt`
+  (SHA-256 of the exports, rules and comparison). Addresses V4-02.
+- SHA-256 of the four exports in `CHECKSUMS.sha256`, computed on the repository content with LF
+  line endings. Addresses V4-02.
+- `data/retractions.csv`: status, notice, date, stated reason and authors' position of the 8
+  records, verified on 2026-11-27 with Crossref and the publishers' notices. Seven are
+  retractions; Results in Engineering 10.1016/j.rineng.2025.106989 is an Elsevier removal
+  (notice 10.1016/j.rineng.2026.110095), not a retraction or a withdrawal. Six share the same
+  cause (facial images of children taken from the internet without verified diagnosis or
+  documented consent). Addresses V4-03 and section 5.4.
+- `data/n10_reassessment.csv` and `pipeline/sensitivity_analyses.py`: the four former N < 10
+  exclusions with decision before and after, and the effect of the three re-included studies
+  on the main denominators (`results/sensitivity_n10.txt`: eligible 30 to 27, ML architecture
+  and supervised metrics 22 to 19, primary evidence 13 to 10). Addresses I-05.
+- `data/codebook.csv`: definition, observed values and counting rule of the 168 variables of the
+  nine data files. Addresses I-03.
+- `data/rescreening_827.csv`, `pipeline/build_rescreening_matrix.py` and
+  `pipeline/rescreening_agreement.py`: matrix for the retrospective re-screening of the 827
+  title/abstract exclusions without recorded reason (planned for two reviewers; carried out in V4.1
+  as an AI pre-screening verified by the authors, see below), with the
+  abstracts available in the exports (244 records) and the Scopus queries to export the other
+  582 abstracts (`results/scopus_eid_batches.txt`); agreement and Cohen's kappa are written to
+  `results/rescreening_agreement.txt`. No reason is attributed to the original decisions.
+  Addresses V4-01.
+- `tests/test_consistency.py`: ten consistency tests (flow, deduplication re-run, matrices,
+  retractions, N < 10 reassessment, re-screening matrix, full-text audit, CI(3) coding and
+  codebook). Addresses V4-09.
+- `data/fulltext_audit.csv`: the 99 full-text decisions with full-text source, evidence location,
+  reviewers and a V4.1 double-check column. The evidence location is recorded for the 30 included
+  studies (sections from `data/fulltext_coding.csv`), the 8 retracted or removed records (notice)
+  and the 15 contextual studies (Supplementary Material S4, Section B); for the 46 exclusions it is
+  pending. On 2026-11-27 the evidence of 12 exclusions was verified against the articles
+  (section and quote), and later 19 more with the articles in PubMed Central or the abstracts and
+  venue metadata in Crossref, and further rounds with SCImago, arXiv, Semantic Scholar and the
+  publishers' pages; 4 remain pending (SCO-0923, IEEE-0006, IEEE-0023, IEEE-0028). The recorded
+  reasons of SCO-0472 and ACM-0001 are wrong (both concern autistic children) and that of
+  SCO-0894 is not supported by its abstract; the three are under review.
+  SCO-0866 (ASC-Inclusion, IEEE Transactions on Games 2019) has an open copy in the Koc
+  University repository, so its CI(4) reason does not hold; assessed with the author manuscript it
+  is likely not eligible (no own metric of the facial model and facial training data not
+  reported, CE(5)), pending a team decision; SCO-0909 keeps its CI(3)
+  exclusion (no SJR quartile in 2019) and WOS-0119 its CI(4) exclusion (no open copy found). Vahabzadeh et al. (2018) has 8 participants
+  (`data/n10_reassessment.csv`). Addresses V4-03.
+- `data/sjr_contextual_coding.csv` and a CI(3) scenario in `pipeline/sensitivity_analyses.py`
+  (`results/sensitivity_sjr.txt`): without CI(3) the corpus would grow from 30 to 36 studies,
+  primary evidence from 13 to 17 and supervised metrics from 22 to 27; none of the six studies
+  records an intraindividual series across sessions. Five rows come from the extraction matrix at
+  commit 67f2a7b and Akın-Bülbül et al. (2024) from S4, Section B. Addresses I-09 and V4-05.
+- `data/study_validity_coding.csv` (in progress): per study, relation to a clinical criterion,
+  use in therapeutic decisions, tuning set and implementation level, with section and quote.
+  Twenty-seven studies are fully coded, one partly and two are pending (Kurian and Tripathi 2024,
+  Fan et al. 2025). The implementation level is recorded for all 30; with the rule of the README
+  applied to the eleven V3.5 studies that had only totals, the distribution is no implementation
+  4, offline evaluation 17, prototype 3, measurement on device 0, evaluation with end users 6 and
+  longitudinal clinical validation 0, against 8, 14, 3, 0, 5 and 0 in V3.6; the manuscript table
+  is to be corrected after a second check. Washington et al. (2022) chose the architecture by its performance on CAFE, the set used
+  for the final evaluation, and Hwang et al. (2024) selected the top 40 features on the full data
+  set before cross-validation. Addresses I-07, I-10, I-11 and 7-A.
+- `supplementary/S8_sensitivity_analyses.pdf`: sensitivity to the former N < 10 exclusions and to
+  CI(3), and description of the two planned Scopus searches (without the open access filter; 2018
+  and 2026). Addresses I-05, I-09, V4-05 and V4-06.
+
+### Changed (repository, 2026-11-27)
+- `README.md`: repository structure, export checksums, deduplication check, N < 10 reassessment,
+  retractions (seven retracted and one removed), re-screening of the 827 records, reproduction
+  commands and Python requirements; the inter-rater line no longer announces an agreement
+  coefficient that was not reported and states that the V3.5 kappa does not apply to later
+  decisions.
+- `supplementary/S1_search_strings.pdf`: corpus size corrected from 31 to 30 in Section 8 (Cicceri
+  et al. 2026 left the corpus on 2026-11-12); retracted or removed wording; new Section 9 with the
+  filters by platform, the scope of the strategy (open access filter in the four searches, Scopus
+  2019-2025, databases not searched) and the planned sensitivity searches. Addresses section 6.1.
+- `supplementary/S5_screening_reconstruction.pdf`: retracted or removed wording, notice and date of
+  each of the 8 records in Section F, the re-screening of the 827 records in Section B, and the
+  distribution of Section G corrected to the 30 eligible studies (prototype 4 to 3).
+- `supplementary/S2_mmat_appraisal.pdf` and `supplementary/S4_stratified_synthesis.pdf`:
+  retracted or removed wording.
+- `prisma/PRISMA_2020.docx`: "Retracted or withdrawn" changed to "Retracted or removed";
+  `prisma/PRISMA_2020.jpg` is exported again from this file.
+
+### Added (inputs of 2026-11-27)
+- `data/scopus-abstracts.csv`: abstracts of the 582 Scopus records of the re-screening, exported from
+  Scopus in 12 queries of up to 50 EIDs (`results/scopus_eid_batches.txt`); `data/rescreening_827.csv`
+  now has an abstract for 826 of the 827 records.
+- `data/scopus-search-no-oa-2026-11-27.csv` (1,889 records) and
+  `data/scopus-search-2018-2026-2026-11-27.csv` (305 records): the Scopus string without the open
+  access filter and restricted to 2018 and 2026, run on 2026-11-27. `pipeline/build_new_search_sets.py`
+  writes `data/update_search_candidates.csv` (323 new open-access records within the declared window:
+  241 from 2018 and 2026 and 82 indexed after the original search), `data/sensitivity_non_oa.csv`
+  (877 new subscription-only records) and `results/scopus_new_searches.txt`. Addresses V4-05, V4-06
+  and I-35.
+- `pipeline/import_screening.py`: loads the reviewers' screening workbooks into the three screening
+  files and refuses two workbooks signed by the same reviewer.
+- `supplementary/S7_longitudinal_matrix.pdf`: the seven dimensions of the operational definition of
+  longitudinal monitoring for the 30 eligible studies; no study meets them together. Addresses
+  V4-08, I-11 and 7-A.
+
+### Changed (decisions of 2026-11-27)
+- `data/retractions.csv`, S5 and README: reason of the Elsevier removal of ERAnet taken from its
+  notice (dataset with images of patients without ASD diagnosis and without consent information).
+- `data/screening_log.csv`, `data/fulltext_audit.csv` and S5: reasons corrected for SCO-0866 (CI(4)
+  to CE(5)), ACM-0001 (CI(1) to CE(2)), SCO-0923 (CE(2) to CI(1)) and SCO-0472 (wording); the
+  full-text exclusions are CI(1) 24, CE(3) 10, CI(3) 7, CE(2) 2, CI(4) 1, CE(5) 1 and CE(1) 1.
+  The PRISMA box of reason 5 now reads "Review, no metrics/OA/dataset (n = 5)" in `prisma/PRISMA_2020.docx`; the JPG is exported again after the screening.
+- `data/fulltext_audit.csv`: the evidence of the 46 full-text exclusions is complete.
+- `data/study_validity_coding.csv`: the 30 studies are coded.
+- README: implementation table corrected to 4, 17, 3, 0, 6 and 0 (V3.6: 8, 14, 3, 0, 5 and 0).
+- S1 (Section 9) and S8 (Sections C and D): results of the two Scopus searches; screening pending.
+- `CHECKSUMS.sha256`: SHA-256 of the three Scopus exports of 2026-11-27.
+- `tests/test_consistency.py`: sixteen tests.
+
+### Added (AI pre-screening and full-text check, 2026-11-27 and 2026-11-28)
+- `data/ai_prescreening.csv`: title and abstract pre-screening of the 2,027 records (827 of the
+  retrospective re-screening, 323 of the update search and 877 subscription-only records), with
+  decision, criterion, evidence, method (keyword rule or title and abstract read), batch, date and
+  tool (Claude, Anthropic, model claude-opus-5-5). Re-screening: 55 include, 60 unsure, 712
+  exclude; update: 22 include, 20 unsure, 281 exclude; subscription-only: 143 include, 100 unsure,
+  634 exclude. Declared as AI-assisted screening; every eligible record is verified by a reviewer.
+- `data/fulltext_new_candidates.csv`: full-text eligibility of the 157 include or unsure records of
+  the re-screening and the update search, with SJR quartile from the SCImago annual files, open
+  access status from OpenAlex, sample, modality and model, metric, Kaggle flag, source and method.
+  Result: 59 eligible, 95 excluded and 3 retracted (closed on 2026-11-28 with the SJR 2023 file,
+  the PDFs saved by Christopher and the team decisions). New retractions: 10.1038/s41598-025-28819-4 (2 March 2026),
+  10.3390/electronics14091822 (14 October 2026) and 10.3389/frobt.2022.713964 (15 May 2026), all
+  for facial images of children without verified diagnosis or consent; 10.2196/72115 has an
+  expression of concern. `data/retractions.csv` and `data/screening_log.csv` are updated when the
+  final flow is closed.
+- `data/extraction_update.csv`: AI extraction of the 59 eligible records (first author and year, venue,
+  SJR quartile, provisional domain D1 to D4, sample, dataset category and Kaggle flag, modality, model,
+  validation, partition unit, main metric, ethics and consent, deployment, sessions and provisional
+  implementation level, with the source read). 58 from the full text (7 PDFs saved by Christopher on
+  2026-11-29) and 1 from the abstract (SCO-0316: the journal server did not respond and no other copy
+  was found). Domains: D4 34, D2 12, D1 11, D3 2; implementation:
+  offline 49, end users 7, prototype 3; 18 use Kaggle or web-scraped child face images. Pending
+  verification by the authors.
+- `data/extraction_update.csv`: provisional MMAT 2018 appraisal (category 3, criteria 3.1 to 3.5) and
+  leakage risk of the 59 records, with the rules stated in `mmat_basis`. Representativeness Y 22, N 3,
+  ND 34; confounding and leakage Y 19, N 25, ND 15; leakage risk low 19, high 25, unclear 12, not
+  applicable 3. Pending verification by the authors.
+- V4.1 corpus of 89 studies (decision of 2026-11-29 to merge the 59 new eligible records): `data/corpus_v41.csv`
+  lists each study with its origin (30 from V3.6, 43 from the retrospective re-screening, 16 from the
+  update search); `data/extraction_master.csv` and `data/fulltext_coding.csv` have 89 rows, the 59 new
+  ones coded provisionally from `data/extraction_update.csv` (challenge and limitation flags by keyword
+  co-occurrence in the full text); `data/screening_log.csv` keeps the V3.6 decision and adds
+  `decision_v41`, `criterion_v41`, `stage_v41` and `source_v41` (included 73 of the 1,396, contextual 15,
+  retracted 11); `data/retractions.csv` has 11 rows (three new: Scientific Reports, 2 March 2026;
+  Electronics, 14 October 2026; Frontiers in Robotics and AI, 15 May 2026). Tests adapted (16 pass).
+- Corrections after the repository review of 2026-11-29: README and CHANGELOG no longer describe the
+  re-screening of the 827 as done by two independent reviewers (it was an AI pre-screening verified by
+  the authors); `pipeline/import_screening.py` now reads the authors' verification workbook into
+  `data/verification_authors.csv` and `pipeline/rescreening_agreement.py` reports the agreement and
+  kappa between the AI decisions and the authors; `pipeline/compute_frequencies.py` expects the 89
+  studies; the challenge and limitation flags of the 59 new studies were checked sentence by sentence
+  (30 of the 89 studies state at least one challenge); `data/study_validity_coding.csv` and
+  `data/sjr_verification.csv` include the 59 (SJR Q1 30, Q2 14, Q3 12, Q4 3); LaTeX sources of S1 to S8
+  added in `supplementary/src/`; local R session files removed.
+- `data/sensitivity_non_oa_sjr.csv`: SJR quartile of the 243 subscription-only records marked include
+  or unsure; 77 have a quartile in their year (44 include, 33 unsure).
+- `data/codebook.csv`: variables of the two new files; `tests/test_consistency.py`: three tests check
+  that the pre-screening covers the 2,027 records, that the full-text set equals its include and
+  unsure records and that the extraction covers every eligible record.
+- Figures 2 to 8 regenerated with the 89 studies (2026-11-29): `results/fig_2_mmat.png` to
+  `results/fig_8_temporal.png`; axis ticks every 10 studies in figures 4, 5 and 7;
+  `scripts/fig_6_datasets.R` adds the categories "Public eye-tracking datasets", "Public FER datasets
+  (CK+, FER-2013, RAF-DB, MMI)" and "Multimodal Autism Dataset (public)" and shortens the labels of
+  small cells; README figure denominators updated.
+- `prisma/PRISMA_2020.docx` updated to the V4.1 flow (2026-11-29): 4,114 records identified (1,920 and
+  2,194 of the Scopus update), 1,518 duplicates or already identified, 877 subscription-only records kept
+  for the sensitivity analysis, 1,719 screened, 1,463 excluded by title and abstract, 256 reports in full
+  text, 141 excluded, 11 retracted or removed, 15 contextual, 89 eligible. The JPG is exported by the
+  authors.
+- Supplementary Materials S2, S3, S4, S5, S7 and S8 rebuilt (PDF and `supplementary/src/`): a section for
+  the 59 studies added in V4.1 in S2 (MMAT and leakage risk), S3 (data sources), S4 (synthesis by domain)
+  and S7 (studies with more than one session); S5 Section H with the re-screening and update search flow,
+  the three new retractions and the 157 full-text decisions; S8 Sections C and D with the results of the
+  open access and temporal window analyses. S6 is updated with the manuscript.
+- `README.md`: selection flow, corpus composition, domains and result tables recomputed for 89 studies.
+- `data/longitudinal_update.csv` (2026-11-29): the seven dimensions of longitudinal monitoring coded with
+  an AI tool from the full text for the 10 studies added in V4.1 that describe more than one session; none
+  reports test-retest reliability or responsiveness to change. S7 reports the matrix; pending verification
+  by the authors. `data/extraction_update.csv`: sample of Faria and Ayrosa (2025) corrected to 25 children
+  with ADHD and 15 with ASD (S3 and S4 rebuilt). `data/codebook.csv`: variables of the new file.
+- `CHECKSUMS.sha256` (2026-12-01): SHA-256 of the two V4.1 PDFs compiled in Overleaf from the Wiley and
+  Elsevier templates (88 studies, 129 references); the line of the anonymised PDF of the earlier Elsevier
+  submission package was removed because the target journal is now DCID, whose submission file is a Word document.
+  In both manuscripts the citations inside each group were sorted by reference number.
+- Final review of 2026-11-30: `data/rescreening_827.csv` now carries the final decision and criterion of each of the
+  827 records (712 excluded, 115 to full text) taken from `data/ai_prescreening.csv`, and its reviewer columns are
+  documented as not used; the seven records with a pending SCImago 2023 quartile were completed from the 2023 file
+  (all excluded under other criteria); the second check of the earlier full-text decisions in
+  `data/fulltext_audit.csv` is recorded as declared by the authors, without a row-level record; status texts in
+  `data/study_validity_coding.csv` and `data/fulltext_coding.csv` updated; `requirements.txt` added; wording of S2,
+  S3, S4, S7 and S8 corrected and the PDFs recompiled. `scripts/fig_1_prisma.py` added: it redraws `prisma/PRISMA_2020.jpg` at
+  3000 px wide with the same boxes and figures as `prisma/PRISMA_2020.docx` (the earlier JPG was 781 px wide).
+- `data/verification_coding_authors.csv` (2026-11-30): two authors (C.A.P.S. and J.M.C.M.) verified against the full
+  texts the extraction, the MMAT appraisal, the input representation, the implementation level and the development
+  coding of the 58 studies added in V4.1, with the tool's value in view, and agreed with the 58 rows. An additional
+  automated check of the 52 studies with a stored full text found the sample and main metric figures of every row in
+  the article; one sample description was made exact (Xing and Ding 2026: 2,936 images). `coding_status` updated in
+  the three update files; the design dimensions, declared limitations, leakage risk, confidence-interval counts and
+  nine rows of the longitudinal matrix remain not verified individually. S2, S3, S4 and S6 recompiled.
+- `supplementary/S6_claim_evidence_matrix.pdf` and its source (2026-11-30): the audit of the previous version is kept
+  as Section A and a Section B lists the 19 claims whose numbers or scope change with the 88 studies of V4.1
+  (updated, scoped to the 30 studies of the previous version, or added).
+- `data/input_feature_update.csv` (2026-11-30): input group, specific feature category and design dimensions (acquisition, temporal modelling, fusion and execution platform) of the 58 studies added in
+  V4.1, with the evidence used for each assignment (AI coding, pending verification by the authors). While building it,
+  `input_group` in `data/extraction_master.csv` was corrected from facial descriptor extraction to end-to-end learning
+  for five studies after checking the full text (Talaat 2023, Chong 2020, Li 2019, Zhao 2025 and Sujatha 2026). The
+  input groups become 48, 36, 3 and 1; `results/fig_7_input.png` and the README table were regenerated.
+- `data/development_coding_update.csv` (2026-11-29): internal partition technique, hyperparameter search and
+  class imbalance technique of the 59 studies added in V4.1, coded with an AI tool by keyword search of
+  the full text; Farhah (2024), with only the abstract accessible, is marked as not coded for the last two
+  variables. Pending verification by the authors.
+- Sensitivity analyses recomputed on the 89 studies (2026-11-29): `results/sensitivity_n10.txt` (89 to 86)
+  and `results/sensitivity_sjr.txt` (89 to 95); `pipeline/sensitivity_analyses.py` reports the 29 reports
+  excluded at CI(3) in V4.1 that were not coded, so the scenario without CI(3) is partial (between 95 and
+  124 studies). S8 Sections A and B and the README updated.
+- S1 and S5 (2026-11-29): S1 adds the V4.1 rows to the table by platform (eligible corpus: Scopus 80, Web
+  of Science 7, IEEE Xplore 2) and the result of the update search; S5 Section B describes the
+  re-screening as made with an AI tool and pending verification, in place of two independent reviewers.
+- Corrections after the full repository review (2026-11-29): `data/extraction_master.csv`, Al-Nafjan et al.
+  (2023) has `supervised_metrics` 0 because it reports engagement percentages against therapist ratings
+  and no classification metric (denominator of the metrics figure and table 79 to 78; figure 5,
+  `results/sensitivity_*.txt`, S8 and README updated); metric flags corrected for Chong et al. (2020) and Jiang et al. (2020) (no accuracy value) and Kausch et al. (2026) (F1 reported), so accuracy is reported by 72 of 78 studies and F1 by 38; `data/fulltext_coding.csv`, the longitudinal fields
+  of the 10 studies with more than one session now equal `data/longitudinal_update.csv`.
+- Verification by the authors imported (2026-11-30): `data/verification_authors.csv` with the answers of the
+  first reviewer (C.A.P.S.) to 169 decisions of the AI tool (59 eligible studies, 10 of the 95 full-text
+  exclusions and 100 of the 993 title and abstract exclusions, the last two drawn at random); agreement in
+  the 169 (`results/rescreening_agreement.txt`). README, S1 and S5 state it as a verification with the
+  decision of the tool in view, not as an independent double screening. `prisma/PRISMA_2020.jpg` exported
+  by the authors with the V4.1 flow.
+- Team decision of 2026-11-30: Tang et al. (2020, SCO-0761) excluded under CI(1) on the recommendation of
+  the AI tool, accepted by C.A.P.S., because its high-risk group is defined by a positive M-CHAT screening
+  without a clinical ASD diagnosis (consistent with SCO-0174). The eligible corpus of V4.1 has 88 studies
+  (30 of V3.6 and 58 added): rows removed from `data/extraction_master.csv`, `data/fulltext_coding.csv`,
+  `data/study_validity_coding.csv`, `data/extraction_update.csv`, `data/development_coding_update.csv`,
+  `data/corpus_v41.csv` and `data/sjr_verification.csv`; decision changed in
+  `data/fulltext_new_candidates.csv` (58 eligible, 96 excluded, 3 retracted) and `data/screening_log.csv`.
+  Denominators: 88 eligible, 80 with ML architecture, 77 with supervised metrics, domain D4 44,
+  translational 53, 29 with a stated challenge. Figures 2 to 8, PRISMA, README, S1 to S5, S7, S8, the
+  sensitivity results and the tests updated.
+- `data/verification_authors.csv` re-imported with the two reviewers who filled the workbook together
+  (C.A.P.S. and J.M.C.M.); `data/longitudinal_update.csv` records that Table 6 of Dantas and Nascimento
+  (2022) was checked against the article by C.A.P.S.
+- `README.md`: ORCID of the six authors added (2026-11-30); `prisma/PRISMA_2020.jpg` exported again with
+  the flow of 88 studies.
+- MMAT criterion 3.4 of the 58 added studies recoded (2026-11-30): the provisional rule based on the
+  partition unit did not match the criterion applied to the 30 studies of V3.6 (control of confounders).
+  The judgement now follows that criterion (Y 11, N 20, ND 27; before Y 18, N 25, ND 15), with the
+  evidence in `mmat_basis` of `data/extraction_update.csv`; `data/extraction_master.csv`, figure 2 and S2
+  updated. AI coding by keyword search, pending verification by the authors.
+- `data/extraction_master.csv` (2026-11-30): `translational` set to 0 for Nag et al. (2020) and Jiang et al.
+  (2020), of domain D3, because the subset is defined only for D1, D2 and D4 (translational relevance 53
+  to 51: D1 15, D2 13, D4 23); sensitivity results, S8 and README updated.
+- `data/extraction_master.csv` (2026-11-30): model family corrected for Du et al. (2026) and Kayış et al.
+  (2026), both Traditional ML by the definition of the families (CNN / Deep Learning 56, Traditional ML 22,
+  Computer Vision pipelines 2; ensembles 16 of 80); figure 4, README, S8 and sensitivity results updated.
+
+### Commits
+- `PENDING` 2026-11-30 feat: V4.1 corpus of 88 studies with re-screening, update search, verification log, new coding files, figures, S1 to S8 and consistency tests
+
+---
+
 ## [V3.6] - 2026-11-07
 
 Responds to the advisory review of 2026-11-04 (observations I-01 to I-12, N35-01 to N35-06,

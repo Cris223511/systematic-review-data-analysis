@@ -1,0 +1,125 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\input{common.tex}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\textit{Supplementary Material S8}\quad Castañeda Alban et al.}
+\fancyfoot[C]{\thepage}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\begin{document}
+\sloppy
+\begin{center}
+{\large\bfseries Supplementary Material S8}\\[6pt]
+{\large\bfseries Sensitivity Analyses}\\[10pt]
+\ttitle
+\end{center}
+\vspace{6pt}
+
+This document reports how the main denominators of the manuscript change under alternative selection decisions. Sections A and B are computed with \texttt{pipeline/sensitivity\_analyses.py} from \texttt{data/extraction\_master.csv}, \texttt{data/n10\_reassessment.csv} and \texttt{data/sjr\_contextual\_coding.csv} (outputs in \texttt{results/sensitivity\_n10.txt} and \texttt{results/sensitivity\_sjr.txt}). Sections C and D report the two Scopus searches run for V4.1.
+
+\section*{Section A. Former exclusions for fewer than 10 participants}
+The V3.5 screening excluded four reports in full text because their samples had fewer than 10 participants, although no minimum sample size was a predefined criterion. In V3.6 the threshold was removed and the four reports were re-assessed against the predefined criteria; sample size is charted as a variable and treated as a limitation of precision and transferability, not as a reason for exclusion.
+
+\begin{center}
+\begin{tabular}{L{4cm}cL{1.7cm}L{5.4cm}}
+\toprule
+\textbf{Study} & \textbf{ASD} & \textbf{Decision} & \textbf{Reason}\\
+\midrule
+Shi et al. (2022) & 4 & Included & Meets CI(1) to CI(5); D2\\
+Silva et al. (2021) & 6 & Included & Meets CI(1) to CI(5); D2\\
+Kalantarian et al. (2019) & 8 & Included & Meets CI(1) to CI(5); D1\\
+Vahabzadeh et al. (2018) & Not coded & Excluded & Outcome is ADHD symptoms, outside domains D1 to D4\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Effect of removing the three re-included studies:
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Indicator} & \textbf{Corpus} & \textbf{Without} & \textbf{Change}\\
+\midrule
+Eligible studies & 88 & 85 & $-$3\\
+With identifiable ML architecture & 80 & 77 & $-$3\\
+With supervised metrics & 77 & 74 & $-$3\\
+Primary evidence (D1 or D2) & 36 & 33 & $-$3\\
+Translational relevance & 51 & 49 & $-$2\\
+Domain D1 & 21 & 20 & $-$1\\
+Domain D2 & 15 & 13 & $-$2\\
+Domain D3 & 8 & 8 & 0\\
+Domain D4 & 44 & 44 & 0\\
+Model family: CNN / Deep Learning & 56 & 56 & 0\\
+Model family: Traditional ML & 22 & 20 & $-$2\\
+Model family: Computer Vision pipelines & 2 & 1 & $-$1\\
+Dataset: Kaggle ASD collections & 21 & 21 & 0\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The table is computed on the eligible corpus of V4.1 (88 studies). Removing them would reduce domain D2 from 15 studies to 13 and leave Silva et al.\ (2021), one of the studies closest to session-to-session tracking, outside the corpus; the principal finding (no study meets the operational definition of longitudinal tracking) does not change.
+
+\section*{Section B. Inclusion criterion CI(3) not applied}
+Criterion CI(3) requires an SJR quartile for the venue in the year of publication. Six studies met every other criterion and were moved to contextual evidence only because of CI(3). The quality of an empirical design does not derive from the quartile of its venue; this section therefore counts the six studies as eligible.
+
+\begin{center}
+\begin{tabular}{L{3.8cm}cL{3.4cm}cL{2.4cm}}
+\toprule
+\textbf{Study} & \textbf{Domain} & \textbf{Model family} & \textbf{Metrics} & \textbf{Series}\\
+\midrule
+Sholikah et al. (2024) & D1 & CNN / Deep Learning & Yes & No\\
+Sariyanidi et al. (2025) & D4 & Computer Vision pipelines & Yes & No\\
+Rudovic et al. (2018) & D2 & CNN / Deep Learning & No & No\\
+Rudovic et al. (2019) & D2 & CNN / Deep Learning & Yes & No\\
+Dapogny et al. (2019) & D1 & Traditional ML & Yes & No\\
+Akın-Bülbül et al. (2024) & D4 & Traditional ML & Yes & No\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Indicator} & \textbf{Corpus} & \textbf{Without CI(3)} & \textbf{Change}\\
+\midrule
+Eligible studies & 88 & 94 & +6\\
+With identifiable ML architecture & 80 & 86 & +6\\
+With supervised metrics & 77 & 82 & +5\\
+Primary evidence (D1 or D2) & 36 & 40 & +4\\
+Translational relevance & 51 & 54 & +3\\
+Domain D1 & 21 & 23 & +2\\
+Domain D2 & 15 & 17 & +2\\
+Domain D3 & 8 & 8 & 0\\
+Domain D4 & 44 & 46 & +2\\
+Model family: CNN / Deep Learning & 56 & 59 & +3\\
+Model family: Traditional ML & 22 & 24 & +2\\
+Model family: Computer Vision pipelines & 2 & 3 & +1\\
+Dataset: Kaggle ASD collections & 21 & 21 & 0\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The coding of the first five studies comes from the extraction matrix of V3.6 before the CI(3) audit (commit 67f2a7b); Akın-Bülbül et al.\ (2024) was never coded in the matrix, and its row is taken from Supplementary Material S4 (Section B, row C9), with translational relevance not coded. With these six studies the corpus would grow from 88 to 94 studies and the primary evidence base (D1 and D2) from 36 to 40, but none of the six records an intraindividual series across sessions, so the principal finding does not change. The scenario is partial: in V4.1 another 29 reports were excluded in full text at CI(3) (\texttt{data/fulltext\_new\_candidates.csv}), before the remaining criteria were assessed; they were not coded and are not added here, so without CI(3) the corpus would have between 94 and 123 studies.
+
+\section*{Section C. Open access filter}
+The four searches applied an open access filter (Supplementary Material S1, Section 9). The Scopus string was run without \texttt{LIMIT-TO(OA,"all")} on 27 November 2026 and returned 1,889 records: 922 were already in the original Scopus export, 8 in another database, 82 are open-access records indexed after the original search (screened with the update search, Section D) and 877 are subscription-only records (\texttt{data/sensitivity\_non\_oa.csv}). The 877 cannot enter the corpus, because they do not meet criterion CI(4); they only quantify what the open access filter left out.
+
+The 877 records were pre-screened by title and abstract with an AI tool (Claude, Anthropic; \texttt{data/ai\_prescreening.csv}, set \texttt{sensitivity\_non\_oa}): 143 were marked as include, 100 as unsure and 634 as exclude. The SJR quartile of the venue in the year of publication was then checked for the 243 records marked as include or unsure (\texttt{data/sensitivity\_non\_oa\_sjr.csv}): 77 have a quartile and would meet CI(3) (44 include and 33 unsure), and 166 have none. These records were not read in full text.
+
+\begin{center}
+\begin{tabular}{lr}
+\toprule
+\textbf{Subscription-only records} & \textbf{n}\\
+\midrule
+Retrieved without the open access filter and not open access & 877\\
+Marked as exclude by title and abstract & 634\\
+Marked as include or unsure by title and abstract & 243\\
+\quad with SJR quartile in the year of publication & 77\\
+\quad without SJR quartile & 166\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Reading.} At most 77 subscription-only records could have reached the full-text stage with a venue that meets CI(3), against 256 open-access reports assessed in full text. In the open-access flow of V4.1, 58 of the 157 reports read in full text were eligible; the same proportion is not assumed for the 77, which remain unread. The open access filter is therefore a limitation of coverage that the manuscript declares, and the conclusions apply to the open-access evidence.
+
+\section*{Section D. Scopus temporal window}
+The Scopus string covered 2019--2025, whereas the conceptual window is 2018--2026. The Scopus string restricted to 2018 and 2026 was run on 27 November 2026 and returned 305 records: 9 were already in the original Scopus export and 55 in another database. The other 241, together with the 82 open-access records of Section C, form an update search of 323 records (\texttt{data/update\_search\_candidates.csv}). They fall within the declared window and meet the open access criterion, so they were screened for inclusion: 281 were excluded by title and abstract and 42 were read in full text, of which 16 are eligible and 26 were excluded (Supplementary Material S5, Section H). The 16 studies belong to the eligible corpus of 88 studies; 15 of them were published in 2026 and 1 in 2020. The pre-screening and the full-text reading were made with an AI tool and were not verified by the authors.
+\end{document}

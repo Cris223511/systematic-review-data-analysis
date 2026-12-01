@@ -1,0 +1,345 @@
+\documentclass[10pt,a4paper,landscape]{article}
+\usepackage[landscape,margin=1.8cm]{geometry}
+\input{common.tex}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{Supplementary Material S4\quad Castañeda Alban et al.}
+\fancyfoot[C]{\thepage}
+\newcommand{\fn}[1]{\textsuperscript{#1}}
+\newcommand{\cont}[1]{\multicolumn{#1}{l}{\textit{(Continued from previous page)}}\\}
+\newcommand{\contnext}[1]{\multicolumn{#1}{r}{\textit{(Continues on next page)}}\\}
+\setlength{\tabcolsep}{4pt}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\begin{document}
+\begin{center}
+{\large\bfseries Supplementary Material S4}\\[4pt]
+{\large\bfseries Complete Stratified Synthesis of the Corpus}\\[8pt]
+\ttitle
+\end{center}
+
+This document complements Table 22 in the manuscript (studies of greatest translational traceability, Section 6.3). Section A presents the 30 eligible studies of V3.6 organised by clinical domain (D1--D4); Section B presents the 15 contextual studies outside the eligible set; Section C presents the systematic longitudinal tracking audit and the multi-label coding matrix for those 30 studies; Section D presents the 58 studies added in V4.1, which bring the eligible corpus to 88 studies.
+
+The internal \# column corresponds to the corpus order shared with Supplementary Material S2 (C prefix for contextual evidence), not to bibliographic reference numbers. Gaps in the sequence are not numbering errors: numbers were assigned before the final integrity and eligibility verification and are not reused. Ahmad et al. (2024), retracted after corpus finalisation (17 August 2026, \textit{Healthc Technol Lett} 2026;13(1):e70095), is excluded with retroactive effect. The 11 retracted or removed records do not appear in this document.
+
+Version V3.6 reconstructed the screening (Supplementary Material S5). Seventeen studies were added (identifiers 29 to 51); their coding is first-reviewer coding verified by the second reviewer, and ND marks fields that could not be confirmed in the full text. Reed et al. (2021) and Almeida et al. (2019) left the eligible corpus because they do not use or evaluate an automated analysis of the face or gaze (criterion CI(1) made explicit in V3.6). The audit of criterion CI(3) against the SCImago edition of each publication year (\texttt{data/sjr\_verification.csv}) moved Rudovic et al. (2018), Dapogny et al. (2019), Rudovic et al. (2019), Sholikah et al. (2024) and Sariyanidi et al. (2025) to contextual evidence (Section B), because their venues had no SJR quartile in that year. The full-text check of 12 November 2026 moved Cicceri et al. (2026) to contextual evidence under CE(3), because it analyses only hand keypoints to detect pointing gestures, and corrected the rows of Hassan et al. (2025), Silva et al. (2021) and Voss et al. (2019); the section of each article that supports every value is recorded in \texttt{data/fulltext\_coding.csv}.
+
+\section*{Section A. Eligible corpus of V3.6 (30 of the 88 eligible studies)}
+{\footnotesize
+\begin{longtable}{rL{3.3cm}L{2.6cm}L{3.3cm}L{4.3cm}L{3.3cm}L{3.6cm}L{1.8cm}}
+\toprule
+\textbf{\#} & \textbf{Study} & \textbf{Clinical task} & \textbf{Dataset} & \textbf{Population / Setting} & \textbf{Architecture} & \textbf{Metrics} & \textbf{Data prov.}\\
+\midrule
+\endfirsthead
+\cont{8}
+\toprule
+\textbf{\#} & \textbf{Study} & \textbf{Clinical task} & \textbf{Dataset} & \textbf{Population / Setting} & \textbf{Architecture} & \textbf{Metrics} & \textbf{Data prov.}\\
+\midrule
+\endhead
+\contnext{8}
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{8}{l}{\textit{Domain D1: Automated facial expression (10 studies)}}\\
+1 & Johnson et al. (2025) & Emotion recogn. & AffectNet + clinical & $N$=48 (15 ASD) / Lab./Ecol. & EfficientNet-v2 & ACC 67.8\%, F1 67.8\%\fn{i} & Clinical\\
+8 & Radočaj \& Mart. (2025) & Emotion recogn. & FERAC & ASD children / Lab. & Swin Transformer & ACC 80\%, F1 78.9\% & Partial prov.\\
+9 & Washington et al. (2022) & Emotion recogn. & CAFE Sub. A + clinical & Children / Lab./Ecol. & ResNet-152 & Bal.ACC 79.1\%, F1 78\% & Clinical\\
+21 & Aljbori et al. (2025) & Emotion recogn. & Kaggle ASD & ASD children / Lab. & 3D-CNN + LSTM & ACC 99.01\%\fn{g}, F1 98.6\% & Web\\
+28 & Leo et al. (2018) & Facial prod. ASD & CK+ + clinical ($N$=17) & ASD children / Clinical & HOG + SVM + CNN & TP 85\% (CK+)\fn{b} & Clinical\\
+29 & Kiejdo et al. (2025) & Emotion recogn. & EMBOA (99 recordings) & ASD 0--12 / Robot th. & BiLSTM + late fusion & ACC 68\%, F1 68\% & Clinical\\
+30 & Wang et al. (2025) & Emotion recogn. & Private ($N$=33) & ASD 4--5 / Rehab. classroom & CvT + MS-CAM fusion & ACC 90.73\% & Clinical\\
+31 & Kurian \& Tripathi (2024) & Emotion recogn. & SSBD (75 videos) + YouTube & Children (web videos) / Ecol. & m\_AutNet + WGAN & ACC 88.25\% & Web\\
+32 & Manelis-Baram et al. (2025) & FER agreement & NADI ($N$=100) & ASD + TD 2--7 / Clinical & iMotions, FaceReader, Py-Feat & $r$=0.37--0.75 & Clinical\\
+48 & Kalantarian et al. (2019) & Emotion labelling & Game video ($N$=8 ASD) & ASD boys 8.5 y / Mobile game & Classifier ensemble & 56--94\%\fn{n} & Clinical\\
+\multicolumn{8}{l}{\textit{Domain D2: Affect and therapeutic engagement (3 studies)}}\\
+4 & Lecciso et al. (2021) & Therapeutic interv. & Private ($N$=24) & ASD children / Therapy & OpenFace & $g$=0.52 & Clinical\\
+34 & Shi et al. (2022) & Arousal / valence & Private in-home ($N$=4) & ASD mean 4.6 / In-home robot & XGBoost + s-DA & AUROC 0.92 / 0.86 & Clinical\\
+35 & Silva et al. (2021) & Real-time recogn. & Own non-ASD ($N$=43) & ASD $N$=6, 8--9 / Robot th. & SVM (RBF) & ACC 93.63\%\fn{o} & Non-clinical\\
+\multicolumn{8}{l}{\textit{Domain D3: Emotion recognition by the child (6 studies)}}\\
+2 & He et al. (2019) & Eye-tracking & Private ($N$=42) & ASD preschoolers $n$=21 / Clinical & Eye-tracking & $r$=0.619 & Clinical\\
+39 & Voss et al. (2019) & Wearable interv. (RCT) & Trial data ($N$=71) & ASD 6--12 / Home & Glass FER classifier & VABS-II +4.58 & Clinical\\
+40 & Fan et al. (2025) & Emotion learning game & CAFE + FER-2013 & ASD $N$=12, 4--7 / School & CNN & Feedback ACC 97.6\%\fn{p} & Public gen.\\
+41 & Wall et al. (2025) & App interv., ET + EEG & Private ($N$=35) & ASD 15 + NT 20, 6--12 / ND & Eye-tracking + ERP & $Z$=$-$3.98 & Clinical\\
+45 & Carter Leno et al. (2020) & Attention to fear & Cohort ET ($N$=46) & ASD adolescents / ND & Eye-tracking & Assoc. with CU traits & Clinical\\
+51 & Bochet et al. (2021) & Emotional face expl. & Private ET ($N$=46) & ASD 24 + TD 22, 1.8--5.8 / ND & Eye-tracking & $p$=0.004 & Clinical\\
+\multicolumn{8}{l}{\textit{Domain D4: Screening or diagnosis of ASD (11 studies)}}\\
+5 & Shaik et al. (2025) & ASD detection & Kaggle ASD & Children / Lab. & Ensemble CNN & ACC 84\%, F1 84.2\% & Web\\
+13 & Hassan et al. (2025) & ASD level assess. & DREAM ($N$=61; 54 analysed) & ASD children 3--6 / Robot th. & Boosted RF + VGG16, majority vote & ACC 84.0\%, F1 84.0\% (test)\fn{l} & Public cur.\\
+19 & Alam et al. (2025) & ASD detection & Kaggle + YTUIA; UIFID test & Children / Lab. & ASD-UANet & ACC 96\% & Web\\
+20 & Hwang et al. (2024) & DD screening & Private ($N$=89; 33 DD, 56 TD) & 34--77 months / Mobile & LSTM + 2D-FAN & ACC 88\%, F1 80\% & Clinical\\
+23 & Vedantham et al. (2025) & ASD detection & Kaggle & Children / Lab. & GWO-GEfficientNet & ACC 96.5\%, F1 96.4\% & Web\\
+24 & Hosney et al. (2024) & ASD detection & Kaggle (co-auth.)\fn{d} & Children / Lab. & YOLOv8 + DCNN & ACC 97.2\%, F1 93\% & Web\\
+33 & Chen et al. (2024) & ASD identification & Private ($N$=81) & ASD 41 + TD 40, 4--6 / School & LSTM + SENet & ACC 88.74\% & Clinical\\
+36 & Alvari et al. (2021) & Early smile markers & Home videos ($N$=33) & ASD 18 + TD 15, 6--12 m / Home & OpenFace AUs & MANOVA $p<0.0001$ & Clinical\\
+37 & Carpenter et al. (2020) & Toddler screening & Private ($N$=104) & Toddlers (22 ASD) / Tablet & CV + LASSO logistic & AUC 0.62--0.73 & Clinical\\
+38 & Pliska et al. (2025) & Digital screening & Private ($N$=48) & ASD 24 + TD 24, 6--11 / Clinic, school & Decision trees & ACC 81.25\% & Clinical\\
+49 & Han et al. (2022) & ASD identification & Private ($N$=90) & ASD 40 + TD 50, 3--6 / ND & MMSDAE fusion & ACC 95.56\%, Sens.\ 92.5\%\fn{q} & Clinical\\
+\end{longtable}}
+
+\section*{Section B. Contextual evidence outside the eligible set (15 studies)}
+Five infringe CE(3) (exclusively non-facial data), three infringe the age criterion (exclusively adult participants) and six infringe CI(3) (venue without SJR quartile in the year of publication).
+
+{\footnotesize
+\begin{longtable}{rllllllll}
+\toprule
+\textbf{\#} & \textbf{Study} & \textbf{Clinical task} & \textbf{Dataset} & \textbf{Population} & \textbf{Setting} & \textbf{Architecture} & \textbf{Metrics} & \textbf{Data prov.}\\
+\midrule
+\endfirsthead
+\cont{9}
+\toprule
+\textbf{\#} & \textbf{Study} & \textbf{Clinical task} & \textbf{Dataset} & \textbf{Population} & \textbf{Setting} & \textbf{Architecture} & \textbf{Metrics} & \textbf{Data prov.}\\
+\midrule
+\endhead
+\contnext{9}
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{9}{l}{\textit{Adult participants (3 studies)}}\\
+C1 & El Rhatassi et al. (2024) & Emotion recogn. & FER-2013 + Kaggle autism & Autistic adults & Lab. & CNN vs ViT & ACC 65--74\% & Public gen.\\
+C2 & El Rhatassi et al. (2025) & Real-time recogn. & CK+ + HeyGen AI & Autistic adults & Lab. & CNN×3 + LSTM + CC & ACC val. 53\% & Mixed\\
+C3 & Levy et al. (2024) & Wearable system & FER-2013 & ASD adults ($N$=10) & Ecol. & CNN + HW wearable & Usability & Public gen.\\
+\multicolumn{9}{l}{\textit{Non-facial data only, CE(3) (6 studies)}}\\
+C4 & Nagae \& Lee (2022) & Therapy + EDA & Private EDA ($N$=11) & DD children & Robot th. & EDA + wavelet + SVM & Conf. matrix & Clinical\\
+C5 & Papaioannou et al. (2021) & EEG cogn. load & EEG ($N$=63) & ASD + ADHD adults & Clinical & MSE + PLSC & ANOVA & Clinical\\
+C6 & Xu \& Ju (2023) & VBM brain & ABIDE ($N$=203) & ASD 8--12 ($n$=98) & Clinical & VBM & GMV+ADOS corr. & Public cur.\\
+C7 & O'Sullivan et al. (2023) & Speaker diariz. & Clin. trial audio ($N$=72) & ASD 5--45 & Home & Pyannote + xvector & F1 76.5\% & Clinical\\
+C8 & Alsubai (2025) & ASD detect. (tab.) & Kaggle screening, text, clinical & 12--36 m; adults 60--96 & Screening & Transformer MDNCT & ACC 94.7\% & Web\\
+C15 & Cicceri et al. (2026) & Pointing gestures & Private ($N$=6) & ASC 23--63 m & Clinical & YOLOv5 + hand DNN & mAP 88.6\% & Clinical\\
+\multicolumn{9}{l}{\textit{Venue without SJR quartile in the year of publication, CI(3) (6 studies)}}\\
+C9 & Akın-Bülbül et al. (2024) & ET screening & Private ET & Infants 18--36 m & Clinical & KNN + features & ACC 81.45\% & Clinical\\
+C10 & Rudovic et al. (2018) & Affect / therapy & MIT private ($N$=35) & ASD children & Robot th. & PPA-net & ICC $\sim$60\% & Clinical\\
+C11 & Dapogny et al. (2019) & Facial expr. & JEMImE ($N$=157) & Children 6--11 & Clin. game & Rand. Forests + PCRF & ACC 81.9\% & Public cur.\\
+C12 & Rudovic et al. (2019) & Active learning & MIT private ($N$=35) & ASD children & Robot th. & 4 LSTMs + Deep RL & ACC 82.3\%, F1 52.6\%\fn{k} & Clinical\\
+C13 & Sholikah et al. (2024) & Real-time recogn. & FER-2013 & $N$=3 ASD (test)\fn{a} & Mobile & VGG-16 & ACC 91\%, F1 91\% & Public gen.\\
+C14 & Sariyanidi et al. (2025) & Autism pred. & CHOP clinical ($N$=42) & ASD + TD & Clinical & Dict. Learn. + SVM & Fig.\fn{c} & Clinical\\
+\end{longtable}}
+
+\section*{Section C. Longitudinal tracking audit and multi-label coding matrix}
+Section C.1 presents the systematic longitudinal tracking audit for all 30 eligible studies, evaluating the presence of intraindividual temporal series, progress outcomes, test-retest reliability, and responsiveness to change. Section C.2 presents the multi-label coding matrix, documenting the objective variable type, output class structure, and training representation for each study.
+
+The principal finding confirmed by the audit is that no study in the eligible corpus meets the operational definition of session-to-session longitudinal tracking. The closest, Silva et al. (2021), records in an automated way the correct answers and response time of each child across seven robot sessions and presents the evolution of five children descriptively, without quantifying change, test-retest reliability or responsiveness; the previous coding of one session was corrected against the full text. The other studies with multiple recorded sessions do not fill this gap: Hassan et al. (2025) (61 children and 3,121 sessions in DREAM, 54 children analysed) uses the session data to predict the ASD level and the ADOS score of each child and does not quantify intraindividual change trajectories, test-retest reliability, or responsiveness. Shi et al. (2022) (4 children, 19 in-home sessions in total) predict arousal and valence within each session with a chronological split by child, but do not quantify change across sessions. Lecciso et al. (2021), Voss et al. (2019), Fan et al. (2025) and Wall et al. (2025) use pre-post designs; they compare measurements before and after an intervention at group level, with an additional 6-week follow-up in Voss et al. (2019), but do not report intraindividual session-by-session series. Longitudinal therapeutic monitoring therefore remains an open gap.
+
+\clearpage
+\subsection*{C.1. Longitudinal tracking audit (30 eligible studies)}
+Columns: \textit{Sessions}: number of distinct measurement points or sessions in the study design; \textit{Subject unit}: unit of analysis (individual vs group); \textit{Intraindiv.\ series}: intraindividual temporal series across sessions (Yes / No); \textit{Progress outcomes}: session-to-session progress indicators (Yes / No); \textit{Test-retest}: test-retest reliability coefficient reported (Yes / No); \textit{Responsiveness}: sensitivity to change across time or intervention (Yes / No).
+
+{\footnotesize
+\begin{longtable}{rlllcccc}
+\toprule
+\textbf{\#} & \textbf{Study} & \textbf{Sessions} & \textbf{Subject unit} & \textbf{Intraindiv.\ series} & \textbf{Progress outcomes} & \textbf{Test-retest} & \textbf{Responsiveness}\\
+\midrule
+\endfirsthead
+\cont{8}
+\toprule
+\textbf{\#} & \textbf{Study} & \textbf{Sessions} & \textbf{Subject unit} & \textbf{Intraindiv.\ series} & \textbf{Progress outcomes} & \textbf{Test-retest} & \textbf{Responsiveness}\\
+\midrule
+\endhead
+\contnext{8}
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{8}{l}{\textit{Domain D1 (10 studies)}}\\
+1 & Johnson et al. (2025) & 1 (cross-sect.) & Group & No & No & No & No\\
+8 & Radočaj \& Mart. (2025) & 1 (cross-sect.) & Group & No & No & No & No\\
+9 & Washington et al. (2022) & 1 (cross-sect.) & Group & No & No & No & No\\
+21 & Aljbori et al. (2025) & 1 (cross-sect.) & Group & No & No & No & No\\
+28 & Leo et al. (2018) & 1 (cross-sect.) & Group ($N$=17) & No & No & No & No\\
+29 & Kiejdo et al. (2025) & 99 recordings & Group & No & No & No & No\\
+30 & Wang et al. (2025) & 1 (cross-sect.) & Group & No & No & No & No\\
+31 & Kurian \& Tripathi (2024) & 1 (web videos) & Group & No & No & No & No\\
+32 & Manelis-Baram et al. (2025) & 1 (ADOS session) & Group ($N$=100) & No & No & No & No\\
+48 & Kalantarian et al. (2019) & 1 (game session) & Group ($N$=8) & No & No & No & No\\
+\multicolumn{8}{l}{\textit{Domain D2 (3 studies)}}\\
+4 & Lecciso et al. (2021) & 2 (pre-post) & Individual & Pre-post only\fn{e} & No & ND & ND\\
+34 & Shi et al. (2022) & 19 in-home sessions\fn{r} & Individual ($N$=4) & No\fn{r} & No & No & No\\
+35 & Silva et al. (2021) & 7 robot sessions & Individual ($N$=6; 5 interpretable) & Yes (descriptive)\fn{u} & Yes (descriptive)\fn{u} & No & No\\
+\multicolumn{8}{l}{\textit{Domain D3 (6 studies)}}\\
+2 & He et al. (2019) & 1 (cross-sect.) & Individual & No & No & No & No\\
+39 & Voss et al. (2019) & 3 (intake, 6 wk, 12 wk; RCT) & Group ($N$=71) & Pre-post with follow-up\fn{e} & No & ND & ND\\
+40 & Fan et al. (2025) & 3--7 + pre/post (3 wk) & Group ($N$=12) & Pre-post only\fn{e} & No & ND & ND\\
+41 & Wall et al. (2025) & 2 (pre-post, 2 weeks) & Group ($N$=35) & Pre-post only\fn{e} & No & ND & ND\\
+45 & Carter Leno et al. (2020) & 1 (cross-sect.) & Group ($N$=46) & No & No & No & No\\
+51 & Bochet et al. (2021) & 1 (cross-sect.) & Group ($N$=46) & No & No & No & No\\
+\multicolumn{8}{l}{\textit{Domain D4 (11 studies)}}\\
+5 & Shaik et al. (2025) & 1 (cross-sect.) & Group & No & No & No & No\\
+13 & Hassan et al. (2025) & 3,121 sessions total & Group ($N$=54 of 61) & No\fn{f} & ND & ND & ND\\
+19 & Alam et al. (2025) & 1 (cross-sect.) & Group & No & No & No & No\\
+20 & Hwang et al. (2024) & 1 (screening) & Group ($N$=89) & No & No & No & No\\
+23 & Vedantham et al. (2025) & 1 (cross-sect.) & Group & No & No & No & No\\
+24 & Hosney et al. (2024) & 1 (cross-sect.) & Group & No & No & No & No\\
+33 & Chen et al. (2024) & 1 (cross-sect.) & Group ($N$=81) & No & No & No & No\\
+36 & Alvari et al. (2021) & 1 (home videos) & Group ($N$=33) & No & No & No & No\\
+37 & Carpenter et al. (2020) & 1 (screening) & Group ($N$=104) & No & No & No & No\\
+38 & Pliska et al. (2025) & 1 (screening) & Group ($N$=48) & No & No & No & No\\
+49 & Han et al. (2022) & 1 (cross-sect.) & Group ($N$=90) & No & No & No & No\\
+\end{longtable}}
+
+\subsection*{C.2. Multi-label coding matrix (30 eligible studies)}
+Columns: \textit{Obj.\ variable}: type of target variable; \textit{Output classes}: number of output categories; \textit{Training repr.}: primary training representation modality; \textit{Stratified val.}: stratified or subject-independent validation reported; \textit{Multi-label}: whether the study reports multi-label (simultaneous assignment of $\geq$2 non-exclusive labels) as opposed to multi-class or binary single-label classification.
+
+{\footnotesize
+\begin{longtable}{rlllllc}
+\toprule
+\textbf{\#} & \textbf{Study} & \textbf{Obj.\ variable} & \textbf{Output classes} & \textbf{Training repr.} & \textbf{Stratified val.} & \textbf{Multi-label}\\
+\midrule
+\endfirsthead
+\cont{7}
+\toprule
+\textbf{\#} & \textbf{Study} & \textbf{Obj.\ variable} & \textbf{Output classes} & \textbf{Training repr.} & \textbf{Stratified val.} & \textbf{Multi-label}\\
+\midrule
+\endhead
+\contnext{7}
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{7}{l}{\textit{Domain D1 (10 studies)}}\\
+1 & Johnson et al. (2025) & Multi-class emotion & 7 (basic emotions) & CNN / AffectNet+clinical & No & No\\
+8 & Radočaj \& Mart. (2025) & Multi-class emotion & 4 (natural, fear, joy, anger) & Transformer / FERAC & Yes\fn{j} & No\\
+9 & Washington et al. (2022) & Multi-class emotion & 7 (basic emotions) & CNN / CAFE subset & Yes & No\\
+21 & Aljbori et al. (2025) & Multi-class emotion & 6 (basic emotions) & 3D-CNN + LSTM / Kaggle & No & No\\
+28 & Leo et al. (2018) & Multi-class emotion & 7 + ASD prod. & HOG+CNN / CK+ + clinical & N/A & No\\
+29 & Kiejdo et al. (2025) & Multi-class emotion & 6 (basic emotions) & BiLSTM / FaceReader + biosignals & Yes (subject-disjoint) & No\\
+30 & Wang et al. (2025) & Multi-class emotion & 4 & CvT / face + speech & Yes (subject-wise) & No\\
+31 & Kurian \& Tripathi (2024) & Multi-class emotion & 4 (happy, sad, neutral, meltdown) & CNN + WGAN / SSBD + YouTube & No\fn{s} & No\\
+32 & Manelis-Baram et al. (2025) & Expression probabilities & N/A & Off-the-shelf FER / ADOS video & N/A & No\\
+48 & Kalantarian et al. (2019) & Multi-class emotion & 7 (6 emotions + neutral) & Commercial classifier ensemble / game frames & N/A & No\\
+\multicolumn{7}{l}{\textit{Domain D2 (3 studies)}}\\
+4 & Lecciso et al. (2021) & Continuous affect & N/A (AU intensity) & OpenFace / clinical & N/A & No\\
+34 & Shi et al. (2022) & Binary arousal; binary valence & 2 + 2 & XGBoost / multimodal features & Yes (session-wise) & No\\
+35 & Silva et al. (2021) & Multi-class emotion & 6 & SVM / 3D landmarks + AUs & ND\fn{o} & No\\
+\multicolumn{7}{l}{\textit{Domain D3 (6 studies)}}\\
+2 & He et al. (2019) & Correlation (continuous) & N/A & Eye-tracking & N/A & No\\
+39 & Voss et al. (2019) & Multi-class emotion & 8 & Embedded classifier / ND & N/A & No\\
+40 & Fan et al. (2025) & Multi-class emotion & 7 (FER-2013); 4 evaluated & CNN / CAFE + FER-2013 & No (image-level split) & No\\
+41 & Wall et al. (2025) & Group comparison (continuous) & N/A & Eye-tracking + ERP & N/A & No\\
+45 & Carter Leno et al. (2020) & Association (continuous) & N/A & Eye-tracking & N/A & No\\
+51 & Bochet et al. (2021) & Group comparison (continuous) & N/A & Eye-tracking & N/A & No\\
+\multicolumn{7}{l}{\textit{Domain D4 (11 studies)}}\\
+5 & Shaik et al. (2025) & Binary (ASD / TD) & 2 & CNN ensemble / Kaggle & Yes\fn{m} & No\\
+13 & Hassan et al. (2025) & ASD level\fn{f} & 2 (ASD, autism) & Boosted RF + VGG16 / DREAM & Yes\fn{f} & No\\
+19 & Alam et al. (2025) & Binary (ASD / TD) & 2 & CNN ensemble / Kaggle+YTUIA & Yes & No\\
+20 & Hwang et al. (2024) & Binary (DD / TD) & 2 & LSTM+2D-FAN / clinical & Yes & No\\
+23 & Vedantham et al. (2025) & Binary (ASD / TD)\fn{h} & 2 & CNN hybrid / Kaggle & No & No\\
+24 & Hosney et al. (2024) & Binary (ASD / TD) & 2 & YOLO+CNN / Kaggle & No & No\\
+33 & Chen et al. (2024) & Binary (ASD / TD) & 2 & LSTM + SENet / facial descriptors & Yes (by participant) & No\\
+36 & Alvari et al. (2021) & Group comparison (continuous) & N/A & OpenFace AUs & N/A & No\\
+37 & Carpenter et al. (2020) & Binary (ASD / non-ASD) & 2 & LASSO logistic / CV features & Yes (leave-one-out) & No\\
+38 & Pliska et al. (2025) & Binary (ASD / TD) & 2 & Decision trees / gaze + task & No\fn{t} & No\\
+49 & Han et al. (2022) & Binary (ASD / TD) & 2 & MMSDAE / EEG + eye-tracking & Yes (10-fold, subject-indep.) & No\\
+\end{longtable}}
+
+\textbf{Notes.}
+\begin{itemize}[itemsep=1pt,topsep=2pt,label={}]
+\item a.\ 3 ASD participants in Sholikah et al. (2024) involved in a usability test, not in metric computation.
+\item b.\ TP 85\% for Leo et al. (2018) corresponds to the CK+ public dataset of typically developing adults, not to the 17 ASD children.
+\item c.\ Fig.: metrics reported in graphical format only, without numerically extractable values. Applies to Sariyanidi et al. (2025).
+\item d.\ (co-auth.): Kaggle dataset created by a co-author of Hosney et al. (2024), constituting a documented conflict of interest.
+\item e.\ Lecciso et al. (2021) employs a pre-post design comparing two time points ($g$=0.52) but does not report intraindividual session-by-session series, test-retest reliability, or responsiveness. The same applies to the pre-post designs of Voss et al. (2019), a randomised controlled trial with 51\% adherence, Fan et al. (2025), whose 12 children had three to seven 30-minute sessions over three weeks and whose system logs compare the star rate of the first and last training days only (sections 4.2 and 4.4 of the article), and Wall et al. (2025).
+\item f.\ Hassan et al. (2025) use the 3,121 robot-enhanced therapy sessions of the 61 children in the DREAM dataset to predict the ASD level (classification) and the ADOS score (regression, RMSE 1.78, $R^2$ 0.74). Because the outcome is the severity of the condition and not engagement or affect during the session, the study is assigned to domain D4. After cleaning, 54 of the 61 children are analysed; 46 participants train the models and 8 are held out as unseen test data, and a stratified cross-validation generates the training scores (Result and Analysis section). Because DREAM contains no participant without an ASD diagnosis, the ADOS cut-offs yield two classified levels: ASD (Asperger syndrome and PDD) and autism (Data Pre-Processing and Segmentation section). The study does not quantify intraindividual change trajectories.
+\item g.\ Aljbori et al. (2025) report 99.01\% accuracy in their results table and 99.82\% in the abstract; the table value is retained here.
+\item h.\ Vedantham et al. (2025) classify autistic versus non-autistic facial images; an auxiliary facial expression dataset is relabelled into three classes (positive, negative, neutral) without a stated mapping to the autism labels.
+\item i.\ The 67.8\% reported by Johnson et al. (2025) corresponds to seven-class classification on the 4,000 AffectNet validation images (precision 67.9\%, recall 67.8\%; table 3 of the article), not to the 48 participants of the clinical study (15 with ASD, school and university students), who recognised expressions in original and enhanced images.
+\item j.\ Radočaj and Martinović (2025) state an 80/20 stratified train-validation split, while the image counts they report are inconsistent (691/79 in one section and 615/155 in another).
+\item k.\ Best values after adaptation in Rudovic et al. (2019): multimodal Q-learning with model-level fusion, three engagement levels (Tables 2 and 3 of the article), with training and test children kept separate.
+\item l.\ Hassan et al. (2025): the 84.0\% accuracy, 85\% precision, 86\% recall, 84\% F1-score and micro-averaged AUC of 0.93 correspond to the boosted 3D biomarker model on the 8 held-out participants (Table III of the article); the 95.6\% accuracy and 92.8\% F1-score previously coded are the training cross-validation scores (Table II); the majority vote with the gaze saliency maps reports 97.36\% accuracy and an F1-score of 95.56\% without stating the set on which it is computed (Table VI).
+\item m.\ Validation scheme verified in the full text: Shaik et al. (2025) use stratified 5-fold cross-validation together with a stratified 80/20 split.
+\item n.\ Kalantarian et al. (2019) label the frames of game videos of 8 boys with ASD (one session each) with commercial emotion classifiers combined in an ensemble, over 7 categories (6 emotions and neutral); the share of correctly labelled frames is 94\% for disgust, 81\% for neutral, 92\% for surprise and 56\% for scared, without significant improvement for angry and happy.
+\item o.\ Silva et al. (2021) train on 43 participants without ASD (11 adults and 32 typically developing children) and report 93.63\% with 10-fold cross-validation offline, without stating the partition unit, and 88.3\% in real time with adults; the six children with ASD took part in a pilot test.
+\item p.\ The 97.6\% of Fan et al. (2025) is the accuracy of the real-time feedback of the system judged by specialists on 330 clips; the classifier was trained on data from children without ASD.
+\item q.\ Han et al. (2022) report 86.67\% accuracy for eye-tracking and 81.11\% for EEG; the fused model reaches 95.56\% accuracy, 92.5\% sensitivity and 98\% specificity under 10-fold subject-independent stratified cross-validation.
+\item r.\ Shi et al. (2022) record 19 in-home sessions in total with a socially assistive robot and predict arousal and valence within each session with a chronological split by child; change across sessions is not quantified.
+\item s.\ Kurian and Tripathi (2024) report a test accuracy of 88.25\% on a hold-out set of 80 samples; separation of children between training and test is not reported.
+\item t.\ Pliska et al. (2025) report no cross-validation or hold-out set; the accuracy is computed on the study sample, and the authors warn of overfitting.
+\item u.\ Silva et al. (2021) apply the system with six children with ASD during seven sessions with the ZECA robot; the robot's facial expression recognition determines whether each imitation or production is correct, and the article plots the correct and incorrect answers and tabulates the response time of each child per session (Figures 6 to 10 and Tables 7 to 10). The series is descriptive: change is not quantified, and test-retest reliability and responsiveness are not evaluated.
+\end{itemize}
+\begin{enumerate}[itemsep=1pt,topsep=2pt]
+\item The internal \# column uses the corpus order shared with Supplementary Material S2 for eligible studies and the C prefix for contextual evidence. It does not correspond to bibliographic reference numbers, and gaps in the sequence are not numbering errors.
+\item Retracted or removed records do not appear, among them Güngör et al. (2025), Mahmood et al. (2025), Kumar et al. (2024) and Ahmad et al. (2024). Ahmad et al. (2024) was retracted on 17 August 2026 (\textit{Healthc Technol Lett} 2026;13(1):e70095). All eight retracted or removed records are listed in Supplementary Material S5 and documented in Section 2.7 of the manuscript.
+\item Bal.ACC for Washington et al. (2022): balanced accuracy 79.1\% on CAFE subset with human agreement $\geq$60\%; full CAFE set value is 66.9\%.
+\item Data prov.: Non-clinical marks a training set built by the authors with participants without ASD.
+\item Contextual studies in Section B were appraised with MMAT in Supplementary Material S2 (Section B) but do not participate in the aggregate MMAT distribution of the manuscript.
+\end{enumerate}
+
+\clearpage
+\section*{Section D. Studies added in V4.1 (58 studies)}
+The retrospective re-screening of the 827 records excluded by title and abstract added 42 studies and the update search of 27 November 2026 added 16 (Supplementary Material S5, Section H). The coding of these 58 studies is an extraction made with an AI tool (Claude, Anthropic) from the full text (57 studies) or the abstract (Farhah, 2024, whose journal server did not respond), recorded in \texttt{data/extraction\_update.csv}; it was verified by two authors against the full texts on 30 November 2026, with the tool's value in view (\texttt{data/verification\_coding\_authors.csv}). With them the eligible corpus has 88 studies: D1 21, D2 15, D3 8 and D4 44. Implementation level of the 58 studies: offline evaluation on workstation 48; evaluation with end users 7; prototype without deployment metrics 3. The column Sessions reports the sessions as described by each study; the seven dimensions of longitudinal monitoring are in Supplementary Material S7.
+
+{\footnotesize
+\begin{longtable}{rL{2.7cm}L{4.2cm}L{3.2cm}L{3.6cm}L{3.6cm}L{3.0cm}L{2.6cm}}
+\toprule
+\textbf{\#} & \textbf{Study} & \textbf{Sample} & \textbf{Modality} & \textbf{Model} & \textbf{Key metric} & \textbf{Sessions} & \textbf{Implementation}\\
+\midrule
+\endfirsthead
+\multicolumn{8}{l}{\textit{(Continued from previous page)}}\\
+\toprule
+\textbf{\#} & \textbf{Study} & \textbf{Sample} & \textbf{Modality} & \textbf{Model} & \textbf{Key metric} & \textbf{Sessions} & \textbf{Implementation}\\
+\midrule
+\endhead
+\multicolumn{8}{r}{\textit{(Continues on next page)}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{8}{l}{\textit{Domain D1: Automated facial expression (11 studies)}}\\
+52 & Kothare et al. (2025) & 40 ASD (mean 12.5) and 21 NT (mean 12.52) & Automated facial and vocal metrics during affect production with a virtual agent & Leave-one-out logistic regression & Accuracy above chance (tables) & Single session & Evaluation with end users\\
+53 & Talaat (2023) & Author's Kaggle set of autistic children's emotion images (758 train, 72 test); ages not stated & Facial emotion images & CNN tuned with genetic algorithm (EDL), U-Net, autoencoder; IoT and fog & Accuracy 99.99\% & Not applicable & Prototype without deployment metrics\\
+54 & Abirami et al. (2023) & Kaggle images (304 ASD, 390 non-ASD) and real-time ASD children & 68 facial landmarks & CNN with RNN (R-CNN) & Accuracy 91\% & Not applicable & Prototype without deployment metrics\\
+55 & Dantas and Nascimento (2022) & 8 children with ASD 6-12 years & Facial expressions in a serious game & Keypoints, HOG and MobileNet CNN & Accuracy 98.80\% on CK+; correct assessments in participants & Baseline, intervention and maintenance phases & Evaluation with end users\\
+56 & Grossard et al. (2020) & 36 children with ASD and 157 TD (6-11 years) & 49 facial landmarks, geometric and appearance features & Random forest & Accuracy per emotion (tables); ASD expressions more ambiguous & Single session & Offline evaluation on workstation\\
+57 & Rusli et al. (2020) & Autistic children 5-6 years with TD baseline 5-9 years & Thermal facial images (wavelet features) & Classifier on wavelet features & Accuracy 88\% & Single data collection session & Offline evaluation on workstation\\
+58 & Jarraya et al. (2020) & Autistic children in meltdown crisis (MeltdownCrisis video dataset) & Spatio-temporal facial geometric features & RNN, feed-forward and cascade networks; SVM baseline & Accuracy 85.8\% training, 67.4\% validation & Not applicable & Offline evaluation on workstation\\
+59 & Leo et al. (2019) & 17 children with ASD 6-13 years and 10 TD 26-35 months & Video facial expression (action units) & CNN face detector, CE-CLM landmarks, SVR action units, Bayesian network, GMM scoring & F1 0.84, precision 0.85, recall 0.83 vs human ratings & Single session & Offline evaluation on workstation\\
+60 & Said et al. (2026) & FERAC dataset, 770 images of autistic children's facial emotions (Kaggle-derived); ages not reported & Facial emotion images & YOLOv10 with CBAM and BiFPN; pruning and INT8 quantization & mAP 85.4\% & Not applicable & Offline evaluation on workstation\\
+61 & Sujatha and Bharamagoudra (2026) & Kaggle Autistic Children Emotions (Talaat), AffectNet and Young AffectNet HQ & Facial emotion images & Confidence-weighted ensemble (SVM, NB, KNN, DT, RF) with Shapley graph features & Reported per dataset (superior to SVM) & Not applicable & Offline evaluation on workstation\\
+62 & Kausch et al. (2026) & 42 children 7 months to 3 years (18 diagnosed ASD, 24 at familial risk); 154 images & Still facial images & KNN, logistic regression, CNN, MediaPipe blendshapes + DNN & CNN+DNN $>$93\% accuracy, precision, recall, F1 & Images from intervention sessions & Offline evaluation on workstation\\
+\multicolumn{8}{l}{\textit{Domain D2: Affect and therapeutic engagement (12 studies)}}\\
+63 & Faria and Ayrosa (2025) & 40 children 6-10 (25 with ADHD and 15 with ASD) & EEG and facial expressions & Multi-CNN for EEG; VGG16 features with SVM and logistic regression fused by DBMM for faces & EEG classifier 92\% test accuracy; facial temporal features 88 to 95\%; cross-dataset 75-78\% & Four weeks of sessions (engagement gains) & Evaluation with end users\\
+64 & Zhao et al. (2025) & Home videos of autistic children coded with FOS-R-III (counts in tables) & Audio-visual transformer with self-supervised learning & Audio-visual transformer with self-supervised learning & Clinically acceptable accuracy (values in full text) & Home recordings & Offline evaluation on workstation\\
+65 & Zhang et al. (2025) & 153 children 3-10 years analysed (45 ASD, 38 ADHD, 32 SLD, 58 TD planned) & EEG, ECG and eye tracking (Tobii Pro Spectrum) in AR lessons & Ensemble of SVM, CNN and random forest & Accuracy 89.3\% & Intervention over 12 months (attention +31.2\%) & Evaluation with end users\\
+66 & Alhakbani (2024) & Kaggle images of children with ASD aged 2-14 (1,333 images) & Facial emotion images (engagement) & CNN with cross-dataset transfer vs RF, SVM, DT & CNN best (value in tables) & Not applicable & Offline evaluation on workstation\\
+67 & Al-Nafjan et al. (2023) & 5 Arabic-speaking autistic children 4-11 (ADOS-2) & 68 facial landmarks from NAO robot camera & Custom CNN engagement classifier & Per-child engagement agreement with therapist (kappa not reported) & Three 20-minute sessions per child & Evaluation with end users\\
+68 & Prakash et al. (2023) & 300 videos of children with ASD aged 1-5 & Facial expression, joint attention gaze, pose and activity & Deep learning FER, joint attention and activity models & FER accuracy 95.1\%; gaze following 97\% & Play-based intervention sessions & Offline evaluation on workstation\\
+69 & Chong et al. (2020) & 103 subjects (57 ASD) 18-60 months for training; extra ASD group 5-13 years & Egocentric face crops from examiner-worn camera (eye contact) & ResNet-50 deep CNN & Precision 0.936, recall 0.943, F1 0.940 & Semi-structured sessions; correlation with BOSCC & Offline evaluation on workstation\\
+70 & Li et al. (2019) & 11 children with autism & Facial video; CNN-SVR with reinforcement learning & CNN-SVR with reinforcement learning & RMSE reduction & Five weeks of intermittent assisted therapy & Evaluation with end users\\
+71 & Yankowitz et al. (2026) & 380 adolescents 12-18 years (130 autistic); face-to-face sample 5-52 years in supplement & Head pose and facial expression during conversation (interpersonal coordination) & Self-supervised AI measure of coordination (concurrence) & Cohen's d 1.03 (autistic vs NT) & Single conversation & Offline evaluation on workstation\\
+72 & Alrowithi et al. (2026) & Kaggle Eye Tracking Autism dataset: 29 ASD and 30 TD, 2.7-12.3 years & Gaze features & Unsupervised clustering (several algorithms) & Cluster validity indices & Single recording & Offline evaluation on workstation\\
+73 & Banire et al. (2021) & 20 ASD and 26 TD, 7-11 years & Facial features (iMotions) during learning tasks & SVM on geometric features and CNN on spatial images & AUC 0.729 (generalised SVM) & Learning sessions & Offline evaluation on workstation\\
+74 & Banire et al. (2024) & 20 ASD and 26 TD, 7-11 years (same cohort as WOS-0038) & Face-based, gaze-based and hybrid attention features (webcam and eye tracker) & Person-specific and generalised ML models (SVM, RF and others) & Reported per model & Learning sessions & Offline evaluation on workstation\\
+\multicolumn{8}{l}{\textit{Domain D3: Emotion recognition by the child (2 studies)}}\\
+75 & Nag et al. (2020) & 16 ASD (mean 12.1) and 17 controls, 6-17 years & Gaze from wearable smart glasses during a FER task & Logistic regression and elastic net & Accuracy 0.71 & Single session & Offline evaluation on workstation\\
+76 & Jiang et al. (2020) & 60 participants 12-13 years mean (13 ASD, 8 ASD+ADHD, 3 ADHD, 36 TD) & Eye tracking and task performance in a facial emotion recognition paradigm & Random forest regressor & R2 0.325 for SRS-2 & Single session & Offline evaluation on workstation\\
+\multicolumn{8}{l}{\textit{Domain D4: Screening or diagnosis (33 studies)}}\\
+77 & Chen et al. (2025) & Children with ASD and TD about 4 years (own VR set) plus Saliency4ASD & VR eye tracking and head movement (gaze estimation) & Multi-scale CNN with lightweight transformer & Accuracy 85.88\% on Saliency4ASD & Single session & Prototype without deployment metrics\\
+78 & Andryani et al. (2025) & 17 children (9 girls, 8 boys); 4,120 thermal facial images (2,100 autistic, 2,020 TD) & Thermal facial images; Inception V3 & Inception V3 & Precision 90-91\% & Single 3-hour acquisition & Offline evaluation on workstation\\
+79 & Al-Adhaileh et al. (2025) & Public eye-tracking dataset: 29 ASD and 30 TD children (59 school-age) & Eye tracking (fixation features and scanpaths) & CNN-LSTM, LSTM; SVM baseline & Accuracy 99.78\% (CNN-LSTM) & Single session & Offline evaluation on workstation\\
+80 & Colonnese et al. (2024) & Saliency4ASD and Tobii T120 dataset of 14 ASD and 14 TD children & Eye-tracking gaze data & Deep neural network with data distillation and TracIn attribution (GBAC) & Test accuracy 94.35\%, F1 93.15\% & Not applicable & Offline evaluation on workstation\\
+81 & Ran et al. (2024) & 187 children (92 ASD 20-60 months, mean 33.4; 95 TD) ACFD dataset & Facial appearance, gaze concentration, name response, AU6 and AU12 expression & SVM, KNN, DT, LR, Bayes, RF, LDA & Bayes accuracy 94.1\%, F1 94.4\% & Single assessment & Offline evaluation on workstation\\
+82 & Joe (2024) & Kaggle 'Detect Autism' facial images of children & Facial images & Parameter-tuned CNN (robot-based visual strategy) & Accuracy 91\% (96\% in abstract) & Not applicable & Offline evaluation on workstation\\
+83 & Farhah (2024) & Kaggle dataset of 2,940 facial images of children & Facial images & VGG16, InceptionV3, EfficientNetB0 & Accuracy 95\% (improved VGG16) & Not applicable & Offline evaluation on workstation\\
+84 & Melinda et al. (2024) & 2,840 open-source facial images of children (ASD and non-ASD) & Facial images & ResNet-101, ResNet-50, VGG-16 with augmentation & Accuracy reported, ResNet-101 best & Not applicable & Offline evaluation on workstation\\
+85 & Sarwani et al. (2024) & Autistic Children Facial Dataset (Kaggle) & Facial images & VGG16, ResNet, Inception features with HOG, LBP, SIFT; random forest best & Accuracy 85\% (random forest) & Not applicable & Offline evaluation on workstation\\
+86 & Rashid and Alam (2024) & Kaggle 3,014 facial images of children 2-14 & Facial images with MTCNN alignment & ResNet50V2, Xception, MobileNet & Accuracy 93.97\%, AUC 96.33\% & Not applicable & Offline evaluation on workstation\\
+87 & Zhou et al. (2024) & Children with ASD and TD (Sichuan Guangyuan Mental Health Center) & Eye-tracking scanpaths on emotional faces (Tobii 4C) & LSTM variants vs classical ML & Accuracy 97\% & Single session & Offline evaluation on workstation\\
+88 & Cheekaty and Muneeswari (2024) & Public eye-tracking scanpath image dataset of children & Eye-tracking images & CNN with sparse Gaussian process Bayesian optimisation & Accuracy 97\% (testing 95\%) & Not applicable & Offline evaluation on workstation\\
+89 & Awaji et al. (2023) & Kaggle Autism\_Image\_Data, children 2-12 & Facial images & VGG16, ResNet101, MobileNet features with RF and XGBoost & Accuracy 98.8\%, AUC 99.25\% & Not applicable & Offline evaluation on workstation\\
+90 & Gaddala et al. (2023) & Kaggle web-scraped facial images of children & Facial images & VGG16, VGG19 & Accuracy 86.33\% & Not applicable & Offline evaluation on workstation\\
+91 & Babu et al. (2023) & 40 toddlers with ASD and 396 TD, 17-36 months & Facial landmarks from tablet camera while watching movies & Multiscale entropy features; decision tree and logistic regression & Accuracy, precision and recall per movie (tables) & Single visit & Offline evaluation on workstation\\
+92 & Iwauchi et al. (2023) & Children and adults with ASD, schizophrenia and controls & Eye movements on facial expressions (Tobii Pro Fusion) & Random forest and CNN on heat maps & ASD in children accuracy 66.7\% & Single session & Offline evaluation on workstation\\
+93 & Derbali et al. (2023) & Kaggle 2,536 facial images of autistic and TD children (3-10 years) & Facial expressions (video game context) & CNN & Accuracy 92.3\% & Not applicable & Offline evaluation on workstation\\
+94 & Liao et al. (2022) & 40 ASD and 40 TD children 3-6 years & Eye fixation (Tobii), facial expression (video CNN) and EEG (Emotiv) & Weighted naive Bayes hybrid fusion & Accuracy 87.50\% & Single task session & Offline evaluation on workstation\\
+95 & Saranya and Anandan (2022) & AffectNet and Kaggle Autistic Facial Dataset 2020 & Facial images (FACS) & FACS-integrated CNN with LSTM (DEEPFACENET) & Accuracy 92.5\% & Not applicable & Offline evaluation on workstation\\
+96 & Alcañíz et al. (2022) & 55 children 4-7 years (35 autistic, 20 TD) & VR eye-tracking features; supervised ML with recursive feature selection & Supervised ML with recursive feature selection & Accuracy up to 86\%, sensitivity 91\% & Single VR session & Offline evaluation on workstation\\
+97 & Lu and Perkowski (2021) & Clinically diagnosed children 2-12 (Elim Autism Rehabilitation Center) and TD & Facial images & VGG16 transfer learning & Accuracy 95\%, F1 0.95 & Not applicable & Offline evaluation on workstation\\
+99 & Chen et al. (2020) & 50 ASD and 50 TD children 3-6 years & Eye fixation, facial expression and cognitive level; optimised random forest & Optimised random forest with hybrid fusion & Accuracy 91\% & Single session & Offline evaluation on workstation\\
+100 & Liu et al. (2026) & 95 children (71 ASD, 24 TD), mean age about 2 years & Video of a structured paradigm: behaviour, gaze, head pose and facial emotion described as text & LLM agents (script-centric behaviour understanding) vs supervised baseline & F1 95.24\% (with emotion) & Single session & Offline evaluation on workstation\\
+101 & Ahmed et al. (2026) & Public eye-tracking dataset: 29 ASD and 30 TD children & Eye-tracking scanpath images & DenseNet169, VGG16, VGG19, MobileNet, ViT; ensemble & Accuracy 98\% (ensemble) & Single session & Offline evaluation on workstation\\
+102 & Xing and Ding (2026) & Kaggle Autistic Children Facial Image Dataset (2,936 images; 1,468 autistic and 1,468 non-autistic) & Facial images & Contrastive reconstruction ViT (CREViT) vs ResNet, ViT, MaxViT & AUC 0.968, accuracy 0.927, F1 0.925 & Not applicable & Offline evaluation on workstation\\
+103 & Khurana and Singh (2026) & Kaggle children facial dataset (about 2,940 images) & Facial images & ResNet50 features with optimised SVM (OPFSVM) & Accuracy 97\% & Not applicable & Offline evaluation on workstation\\
+104 & Dénes-Fazakas et al. (2026) & Public video datasets ComplexVideos (100 subjects, ASD and TD) and KinectStickman; Kaggle face images (Talaat; autistic children facial image dataset); ages not reported & Video motion, skeleton, facial expression and morphology & Random forest (feature fusion) & Accuracy 94.2\% motion, AUC 0.93; facial-only about 60\% & Single recordings & Offline evaluation on workstation\\
+105 & Kamal et al. (2026) & 458 children 2-12 years (ASD, other NDD, NT) in USA and Qatar & Gaze (Tobii glasses), facial video and audio during ADOS-2 & Random forest (developmental-group models) & Hold-out ASD vs NT sensitivity 72.1\%, specificity 88.6\% & Single ADOS-2 session & Evaluation with end users\\
+106 & Du et al. (2026) & 184 naturalistic video sessions from 99 children with ASD and 85 TD (3-10 years) & Spontaneous facial dynamics: OpenFace action units and CNN emotion recognition & SVM with nested cross-validation; PCA within folds & Accuracy 92.4\%, AUC 0.977 (fused features) & One naturalistic session per child & Offline evaluation on workstation\\
+107 & Poornima and Elakya (2026) & Multimodal Autism Dataset: about 1,500 facial images and 1,500 audio samples (ASD vs non-ASD); ages not reported & Facial images and audio & ResNet50 facial features with spiking neural network for audio (NeuroMimicNet) & Accuracy 0.9892 (paper also mentions EEG benchmark datasets; inconsistent) & Not applicable & Offline evaluation on workstation\\
+108 & Kay{\i}\c{s} et al. (2026) & 29 children with ASD and 27 without, 17-36 months & OpenFace and MediaPipe facial, gaze and head features; decision trees with AdaBoost & Decision trees with AdaBoost on OpenFace and MediaPipe features & Accuracy 91.07\%, sensitivity 89.65\% & Single semi-structured session & Offline evaluation on workstation\\
+109 & Zhang et al. (2026) & 44 children 4-7 years (18 ASD, 26 TD) & Eye tracking during emotion recognition task (Tobii Eye Tracker 5) & CNN-LSTM multiscale fusion; static feature models & Accuracy 0.78, AUC 0.76, F1 0.71 & Single session & Offline evaluation on workstation\\
+110 & Fernández-Lanvin et al. (2023) & 122 toddlers under 24 months (61 ASD matched to 61 TD) & Eye tracking (132 indicators reduced to 37) & Nine classifiers; random forest best & Accuracy 94.07\% (random forest) & Single session & Offline evaluation on workstation\\
+\end{longtable}
+}
+
+\end{document}

@@ -1,0 +1,27 @@
+Deduplication check
+Run (UTC): 2026-11-30 22:01
+Python: 3.10.12 (Linux)
+
+Source exports (SHA-256 of the repository content, LF line endings; a Windows checkout with CRLF gives other bytes):
+  40db2a20c8c45e87610660d6cd335f570275e24d8c03cf7612ba6c3822e74494  data/scopus-data.csv  (935 records)
+  ceafe91d6bf19e347fb55da681e99791f57bfafc606ef46683610d5d6b310528  data/web-of-science-data.csv  (942 records)
+  555b0d8862777d42e8a93b3cdc49b6058a6e52b438bf42024c19139d43702f08  data/IEEE-data.csv  (38 records)
+  39034bdc29fffccb22db8dc932d40cc6e19cce46b12b518d303947061d7707f3  data/ACM-data.csv  (5 records)
+
+Rules:
+  Precedence: Scopus, Web of Science, IEEE Xplore, ACM Digital Library; the first occurrence is kept.
+  DOI: first 10.xxxx/... pattern, lower case, trailing period removed.
+  Title and year: accents removed, lower case, only a-z and 0-9 kept, same publication year; applied only when the DOI does not match.
+  Records without DOI and without title are never matched.
+
+Records identified: 1920
+Duplicates by DOI: 524
+Duplicates by title and year: 0
+Unique records: 1396
+
+Compared with data/records_deduplicated.csv (1920 rows, fields: database, source_id, doi, title, year, document_type, duplicate_of, match_rule)
+  Missing record IDs: 0
+  Extra record IDs: 0
+  Field differences: 0
+Result: IDENTICAL
+Pairs written: results/duplicate_pairs.csv (524 rows)

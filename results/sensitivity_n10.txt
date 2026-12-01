@@ -1,0 +1,17 @@
+Sensitivity analysis: former N < 10 exclusions
+Studies re-included in V3.6 and removed in this scenario: SCO-0550, SCO-0659, SCO-0895
+
+Indicator                                Corpus    Without  Change
+Eligible studies                             88         85      -3
+With identifiable ML architecture            80         77      -3
+With supervised metrics                      77         74      -3
+Primary evidence (D1 or D2)                  36         33      -3
+Translational relevance                      51         49      -2
+Domain D1                                    21         20      -1
+Domain D2                                    15         13      -2
+Domain D3                                     8          8      +0
+Domain D4                                    44         44      +0
+Model family: CNN / Deep Learning            56         56      +0
+Model family: Traditional ML                 22         20      -2
+Model family: Computer Vision pipelines       2          1      -1
+Dataset: Kaggle ASD collections              21         21      +0

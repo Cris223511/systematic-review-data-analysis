@@ -31,15 +31,15 @@ CHALLENGES = [
 METRICS = [("acc", "ACC"), ("f1", "F1-score"), ("precision", "Precision"), ("recall", "Recall"), ("auc", "AUC")]
 
 EXPECTED = {
-    "eligible": 30,
-    "domains": {"D1": 10, "D2": 3, "D3": 6, "D4": 11},
-    "mmat_appraised": 30,
-    "ml_architecture": 22,
-    "supervised_metrics": 22,
-    "metrics_numeric": 22,
-    "primary_evidence": 13,
-    "translational": 17,
-    "challenge_any": 18,
+    "eligible": 88,
+    "domains": {"D1": 21, "D2": 15, "D3": 8, "D4": 44},
+    "mmat_appraised": 88,
+    "ml_architecture": 80,
+    "supervised_metrics": 77,
+    "metrics_numeric": 80,
+    "primary_evidence": 36,
+    "translational": 51,
+    "challenge_any": 29,
 }
 
 

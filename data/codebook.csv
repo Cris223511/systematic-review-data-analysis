@@ -1,0 +1,376 @@
+file,variable,definition,observed_values,counting_rule
+records_deduplicated.csv,record_id,"Record identifier: database prefix and row order in the export (SCO, WOS, IEEE, ACM)",Free text or identifier,One row per exported record
+records_deduplicated.csv,database,Database of origin,ACM Digital Library | IEEE Xplore | Scopus | Web of Science,
+records_deduplicated.csv,source_id,"Identifier in the source database (Scopus EID, WoS UT, IEEE arnumber, ACM DOI)",Free text or identifier,
+records_deduplicated.csv,doi,Normalised DOI (lower case),Free text or identifier,
+records_deduplicated.csv,title,Title as exported,Free text or identifier,
+records_deduplicated.csv,year,Publication year as exported,2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026,
+records_deduplicated.csv,document_type,Document type as exported,Free text or identifier,
+records_deduplicated.csv,duplicate_of,record_id of the kept record when this record is a duplicate; empty when kept,Free text or identifier,"Kept records = rows with empty duplicate_of (1,396)"
+records_deduplicated.csv,match_rule,"Rule that matched the duplicate: DOI, or Title and year",(empty) | DOI,
+records_deduplicated.csv,in_original_screening,Whether the kept record was in the V3.5 screening workbook,Excluded before screening | No | Yes,
+screening_log.csv,record_id,Record identifier (links to records_deduplicated.csv),Free text or identifier,"One row per kept record (1,396)"
+screening_log.csv,database,Database of origin,ACM Digital Library | IEEE Xplore | Scopus | Web of Science,
+screening_log.csv,doi,Normalised DOI,Free text or identifier,
+screening_log.csv,title,Title,Free text or identifier,
+screening_log.csv,year,Publication year,2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026,
+screening_log.csv,stage,Last stage reached: Title/abstract or Full text,Full text | Title/abstract,
+screening_log.csv,decision,Final decision,Contextual evidence | Excluded | Included | Retracted,Included = eligible corpus (30); Contextual evidence and Retracted never enter denominators
+screening_log.csv,criterion,Inclusion (CI) or exclusion (CE) criterion applied; Not recorded = V3.5 decision without recorded reason,(empty) | Adult sample | CE(1) | CE(2) | CE(3) | CI(1) | CI(3) | CI(4) | Not recorded | Retraction,
+screening_log.csv,reason,Short justification of the decision,Free text or identifier,
+screening_log.csv,round,Screening round in which the decision was made or last revised,Free text or identifier,
+extraction_master.csv,id,Study number in the manuscript tables,Free text or identifier,
+extraction_master.csv,study,Short citation,Free text or identifier,
+extraction_master.csv,cite_key,BibTeX key,Free text or identifier,
+extraction_master.csv,record_id,Record identifier (links to screening_log.csv),Free text or identifier,
+extraction_master.csv,doi,DOI,Free text or identifier,
+extraction_master.csv,year,Publication year,2018 | 2019 | 2020 | 2021 | 2022 | 2024 | 2025,
+extraction_master.csv,domain,Clinical domain: D1 automated facial expression; D2 affect and therapeutic engagement; D3 emotion recognition by the child; D4 screening or diagnosis,D1 | D2 | D3 | D4,Mutually exclusive; sum = 30
+extraction_master.csv,mmat_category,MMAT study category,2 | 3 | 4 | 5,One per study
+extraction_master.csv,mmat_representativeness,"MMAT judgement for the criterion named in the column (Y, N, ND = not determinable)",N | ND | Y,
+extraction_master.csv,mmat_measurements,MMAT judgement for the criterion named in the column,ND | Y,
+extraction_master.csv,mmat_intervention_sampling,MMAT judgement for the criterion named in the column,N | ND | Y,
+extraction_master.csv,mmat_confounding,MMAT judgement for the criterion named in the column,N | ND | Y,
+extraction_master.csv,mmat_outcome_completeness,MMAT judgement for the criterion named in the column,N | ND | Y,
+extraction_master.csv,ml_architecture,"Identifiable machine-learning architecture (1 = present, 0 = absent)",0 | 1,Denominator of the architecture figures (22)
+extraction_master.csv,model_family,Predominant model family (single value),CNN / Deep Learning | Computer Vision pipelines | Other designs (clinical / conceptual) | Traditional ML,Mutually exclusive among studies with ml_architecture = 1
+extraction_master.csv,ensemble,"Ensemble configuration (1 = yes, 0 = no, empty = no ML architecture)",(empty) | 0 | 1,
+extraction_master.csv,supervised_metrics,"Reports at least one supervised metric (1 = present, 0 = absent)",0 | 1,Denominator of the metrics figure (22)
+extraction_master.csv,metrics_numeric,"Reports at least one extractable numeric value (1 = present, 0 = absent)",0 | 1,
+extraction_master.csv,acc,"Reports accuracy (1 = present, 0 = absent)",0 | 1,Non-exclusive
+extraction_master.csv,f1,"Reports F1 (1 = present, 0 = absent)",0 | 1,Non-exclusive
+extraction_master.csv,precision,"Reports precision (1 = present, 0 = absent)",0 | 1,Non-exclusive
+extraction_master.csv,recall,"Reports recall or sensitivity (1 = present, 0 = absent)",0 | 1,Non-exclusive
+extraction_master.csv,auc,"Reports AUC (1 = present, 0 = absent)",0 | 1,Non-exclusive
+extraction_master.csv,dataset_category,Predominant dataset or data source (single value),CAFE | Clinical eye-tracking | DREAM | FER-2013 | FERAC | Kaggle ASD collections | Own clinical data | Own non-ASD training data | Robot therapy data | Web videos (SSBD and YouTube),Mutually exclusive
+extraction_master.csv,input_group,"Predominant input procedure (single value, Figure 7)",Capture format definition | End-to-end learning (CNN) | Facial descriptor extraction | Physiological signal derivation,"Mutually exclusive; non-exclusive coding in fulltext_coding.csv (acq_*, rep_*)"
+extraction_master.csv,ch_uncertainty,"Authors state classification uncertainty (1 = present, 0 = absent)",0 | 1,Non-exclusive
+extraction_master.csv,ch_generalization,"Authors state poor generalisation in small samples (1 = present, 0 = absent)",0 | 1,Non-exclusive
+extraction_master.csv,ch_multicollinearity,"Authors state multicollinearity in multimodal data (1 = present, 0 = absent)",0 | 1,Non-exclusive
+extraction_master.csv,ch_imbalance,"Authors state class imbalance or sampling bias (1 = present, 0 = absent)",0 | 1,Non-exclusive
+extraction_master.csv,ch_interpretability,"Authors state limited interpretability (1 = present, 0 = absent)",0 | 1,Non-exclusive
+extraction_master.csv,primary_evidence,"Study in domain D1 or D2 (1 = present, 0 = absent)",0 | 1,13 studies
+extraction_master.csv,translational,"Study counted as translationally relevant in the manuscript evidence table (1 = present, 0 = absent)",0 | 1,
+extraction_master.csv,lim_ecological,"Declared limitation: limited ecological representativeness (1 = present, 0 = absent)",0 | 1,Non-exclusive
+extraction_master.csv,lim_imbalance_sampling,"Declared limitation: class imbalance or sampling bias, including small samples (1 = present, 0 = absent)",0 | 1,Non-exclusive
+extraction_master.csv,lim_annotation,"Declared limitation: inconsistent recording or annotation (1 = present, 0 = absent)",0 | 1,Non-exclusive
+extraction_master.csv,lim_interpretability,"Declared limitation: limited clinical interpretability (1 = present, 0 = absent)",0 | 1,Non-exclusive
+extraction_master.csv,coding_notes,Free-text coding notes,Free text or identifier,
+fulltext_coding.csv,cite_key,BibTeX key,Free text or identifier,
+fulltext_coding.csv,record_id,Record identifier,Free text or identifier,
+fulltext_coding.csv,fulltext_source,Version of the full text read,"Europe PMC full text | IEEE Xplore HTML | IIETA PDF (pages 1-13) | JOWUA PDF (journal pages 433-) | MDPI HTML | MECS PDF (pages 1-16) | PMC HTML | Publisher PDF (open access, CC BY) | Publisher PDF (open access, CC BY-NC-ND) | Springer HTML | arXiv 2101.10580 (submitted version)",
+fulltext_coding.csv,partition_unit,Unit used to split training and test data,Image | ND | No partition | Not applicable | Subject,Not applicable = no ML model; ND = not determinable
+fulltext_coding.csv,partition_status,Whether the partition is reported or inferred,(empty) | Inferred | ND | Reported,
+fulltext_coding.csv,partition_source,Section or page that supports partition_unit,Free text or identifier,
+fulltext_coding.csv,leakage_risk,Risk of data leakage between training and test sets,ND | Not applicable | Potential | Potential (inferred),
+fulltext_coding.csv,leakage_source,Section or page that supports leakage_risk,Free text or identifier,
+fulltext_coding.csv,external_validation,Validation on an independent external dataset,ND | Not applicable | Yes,
+fulltext_coding.csv,n_test,Size of the test set or of the evaluated sample,Free text or identifier,
+fulltext_coding.csv,n_test_source,Section or page that supports n_test,Free text or identifier,
+fulltext_coding.csv,sessions,Number of recording sessions per child,Free text or identifier,
+fulltext_coding.csv,intraindividual_series,Repeated measurements of the same child across sessions,Free text or identifier,
+fulltext_coding.csv,progress_outcomes,Quantified change across sessions,Free text or identifier,
+fulltext_coding.csv,test_retest,Test-retest reliability reported,ND | No,
+fulltext_coding.csv,responsiveness,Responsiveness to change reported,ND | No,
+fulltext_coding.csv,longitudinal_source,Section or page that supports the longitudinal fields,Free text or identifier,
+fulltext_coding.csv,acq_static_images,"Acquisition: static images (1 = present, 0 = absent)",0 | 1,Non-exclusive; a study can mark several
+fulltext_coding.csv,acq_video_camera,"Acquisition: video camera (1 = present, 0 = absent)",0 | 1,Non-exclusive; a study can mark several
+fulltext_coding.csv,acq_mobile_device,"Acquisition: mobile device (1 = present, 0 = absent)",0 | 1,Non-exclusive; a study can mark several
+fulltext_coding.csv,acq_rgbd_sensor,"Acquisition: rgbd sensor (1 = present, 0 = absent)",0 | 1,Non-exclusive; a study can mark several
+fulltext_coding.csv,acq_eye_tracker,"Acquisition: eye tracker (1 = present, 0 = absent)",0 | 1,Non-exclusive; a study can mark several
+fulltext_coding.csv,acq_eeg,"Acquisition: eeg (1 = present, 0 = absent)",0 | 1,Non-exclusive; a study can mark several
+fulltext_coding.csv,acq_wearable_physio,"Acquisition: wearable physio (1 = present, 0 = absent)",0 | 1,Non-exclusive; a study can mark several
+fulltext_coding.csv,acq_audio,"Acquisition: audio (1 = present, 0 = absent)",0 | 1,Non-exclusive; a study can mark several
+fulltext_coding.csv,rep_end_to_end,"Representation: end to end (1 = present, 0 = absent)",0 | 1,Non-exclusive; a study can mark several
+fulltext_coding.csv,rep_landmarks,"Representation: landmarks (1 = present, 0 = absent)",0 | 1,Non-exclusive; a study can mark several
+fulltext_coding.csv,rep_action_units,"Representation: action units (1 = present, 0 = absent)",0 | 1,Non-exclusive; a study can mark several
+fulltext_coding.csv,rep_head_pose,"Representation: head pose (1 = present, 0 = absent)",0 | 1,Non-exclusive; a study can mark several
+fulltext_coding.csv,rep_gaze,"Representation: gaze (1 = present, 0 = absent)",0 | 1,Non-exclusive; a study can mark several
+fulltext_coding.csv,rep_expression_probs,"Representation: expression probs (1 = present, 0 = absent)",0 | 1,Non-exclusive; a study can mark several
+fulltext_coding.csv,rep_body_or_hand,"Representation: body or hand (1 = present, 0 = absent)",0 | 1,Non-exclusive; a study can mark several
+fulltext_coding.csv,rep_eeg,"Representation: eeg (1 = present, 0 = absent)",0 | 1,Non-exclusive; a study can mark several
+fulltext_coding.csv,rep_physio,"Representation: physio (1 = present, 0 = absent)",0 | 1,Non-exclusive; a study can mark several
+fulltext_coding.csv,rep_audio,"Representation: audio (1 = present, 0 = absent)",0 | 1,Non-exclusive; a study can mark several
+fulltext_coding.csv,rep_metadata,"Representation: metadata (1 = present, 0 = absent)",0 | 1,Non-exclusive; a study can mark several
+fulltext_coding.csv,model_deep_network,"Model: deep network (1 = present, 0 = absent)",0 | 1,Non-exclusive; a study can mark several
+fulltext_coding.csv,model_transformer,"Model: transformer (1 = present, 0 = absent)",0 | 1,Non-exclusive; a study can mark several
+fulltext_coding.csv,model_recurrent,"Model: recurrent (1 = present, 0 = absent)",0 | 1,Non-exclusive; a study can mark several
+fulltext_coding.csv,model_classical,"Model: classical (1 = present, 0 = absent)",0 | 1,Non-exclusive; a study can mark several
+fulltext_coding.csv,model_pretrained_tool,"Model: pretrained tool (1 = present, 0 = absent)",0 | 1,Non-exclusive; a study can mark several
+fulltext_coding.csv,temporal_operator,Model includes an explicit temporal operator,No | Yes,
+fulltext_coding.csv,n_modalities,Number of acquisition modalities,1 | 2 | 3,Multimodal = 2 or more
+fulltext_coding.csv,representation_source,"Section or page that supports acq_*, rep_* and model_*",Free text or identifier,
+fulltext_coding.csv,notes,Free-text notes,Free text or identifier,
+sjr_verification.csv,record_id,Record identifier,Free text or identifier,
+sjr_verification.csv,study,Study or venue label,Free text or identifier,
+sjr_verification.csv,venue,Journal or proceedings,Free text or identifier,
+sjr_verification.csv,publication_year,Year of online publication,2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026,
+sjr_verification.csv,sjr_edition,SJR edition(s) consulted,2018 | 2019 | 2020 | 2021 | 2022 | 2022; 2024 | 2022; 2024; 2025 | 2024 | 2025,
+sjr_verification.csv,source_type,SJR source type,conference and proceedings | journal | not indexed,
+sjr_verification.csv,best_quartile,Best SJR quartile in the edition consulted,Q1 | Q2 | Q3 | none,
+sjr_verification.csv,sjr,SJR indicator,Free text or identifier,
+sjr_verification.csv,meets_CI3,Meets inclusion criterion CI(3),no | yes,
+sjr_verification.csv,decision,Resulting decision,Contextual evidence | Contextual evidence (CE(3)) | Excluded | Excluded (CE3) | Included,
+retractions.csv,record_id,Record identifier,SCO-0013 | SCO-0026 | SCO-0036 | SCO-0037 | SCO-0190 | SCO-0244 | SCO-0271 | WOS-0252,
+retractions.csv,doi,DOI of the original article,10.1007/s00500-023-09477-y | 10.1016/j.rineng.2025.106989 | 10.1038/s41598-024-77549-6 | 10.1038/s41598-025-96014-6 | 10.1038/s41598-025-97708-7 | 10.1049/htl2.12073 | 10.1155/2022/2247675 | 10.1371/journal.pone.0338701,
+retractions.csv,reference,Short reference,Free text or identifier,
+retractions.csv,status,"Retracted, or Removed (Elsevier removal); content removed when the publisher withdrew the text",Free text or identifier,
+retractions.csv,notice_date,Date of the publisher notice (YYYY-MM-DD),2023-09-14 | 2025-11-16 | 2025-12-08 | 2025-12-16 | 2025-12-26 | 2026-03-14 | 2026-08-17,
+retractions.csv,notice,DOI or location of the notice,10.1016/j.rineng.2026.110095 | 10.1049/htl2.70095 | 10.1155/2023/9878709 | 10.1371/journal.pone.0340338 | Retraction note on the article page,
+retractions.csv,reason,Reason stated in the notice,Free text or identifier,
+retractions.csv,authors_position,Authors' position stated in the notice,Authors agreed | Authors did not agree | El-Rashidy did not agree | Mahmood and Jamel did not agree | Not stated,
+retractions.csv,shared_issue,Common cause shared with other records,Kaggle facial images of children | None (different reason) | Not stated,
+retractions.csv,verified_on,Date of verification,2026-11-27,
+retractions.csv,sources,Sources used for verification,Free text or identifier,
+n10_reassessment.csv,record_id,Record identifier,SCO-0550 | SCO-0659 | SCO-0895 | WOS-0400,
+n10_reassessment.csv,study,Short citation,Kalantarian et al. (2019) | Shi et al. (2022) | Silva et al. (2021) | Vahabzadeh et al. (2018),
+n10_reassessment.csv,doi,DOI,10.1016/j.artmed.2019.06.004 | 10.1145/3526111 | 10.2196/mental.9631 | 10.3390/mti5100057,
+n10_reassessment.csv,children_with_asd,Children with ASD reported in the study,"4 | 6 | 8 | 8 (children, adolescents and young adults)",
+n10_reassessment.csv,decision_v35,Decision in V3.5,Excluded at full text,
+n10_reassessment.csv,criterion_v35,Criterion used in V3.5,Free text or identifier,
+n10_reassessment.csv,decision_v36_v4,Decision since V3.6 (unchanged in V4),Excluded | Included,
+n10_reassessment.csv,criterion_v36_v4,Criterion since V3.6,(empty) | CI(1),
+n10_reassessment.csv,reason_v36_v4,Reason since V3.6,Free text or identifier,
+n10_reassessment.csv,reassessed_in,Round and date of reassessment,Free text or identifier,
+n10_reassessment.csv,domain,Clinical domain when included,(empty) | D1 | D2,
+n10_reassessment.csv,in_ml_subset,In the ML architecture subset,(empty) | Yes,
+n10_reassessment.csv,in_metrics_subset,In the supervised metrics subset,(empty) | Yes,
+n10_reassessment.csv,primary_evidence,Counted as primary evidence,(empty) | Yes,
+fulltext_audit.csv,record_id,Record identifier,Free text or identifier,One row per report assessed in full text (99)
+fulltext_audit.csv,doi,DOI,Free text or identifier,
+fulltext_audit.csv,title,Title,Free text or identifier,
+fulltext_audit.csv,year,Publication year,2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026,
+fulltext_audit.csv,decision,Full-text decision (as in screening_log.csv),Contextual evidence | Excluded | Included | Retracted,
+fulltext_audit.csv,criterion,Criterion applied,(empty) | Adult sample | CE(1) | CE(2) | CE(3) | CI(1) | CI(3) | CI(4) | Retraction,
+fulltext_audit.csv,reason,Short justification,Free text or identifier,
+fulltext_audit.csv,fulltext_source,"Version of the full text read, or publisher notice",Free text or identifier,
+fulltext_audit.csv,evidence_location,"Section, page or document that supports the decision; Pending when not yet recorded",Free text or identifier,
+fulltext_audit.csv,round,Screening round of the decision,Free text or identifier,
+fulltext_audit.csv,first_reviewer,Reviewer who made the decision (initials) or Not recorded,C.A.P.S. | Not recorded (V3.5),
+fulltext_audit.csv,second_reviewer,Reviewer who verified the decision (initials) or Not recorded,J.M.C.M. (verification) | Not recorded (V3.5),
+fulltext_audit.csv,v41_second_check,Status of the V4.1 double verification,Not required (publisher notice) | Declared by the authors on 2026-11-30,
+fulltext_audit.csv,v41_result,"Result of the V4.1 double verification (confirmed or changed, with reason)",(empty),
+sjr_contextual_coding.csv,record_id,Record identifier,SCO-0160 | SCO-0325 | SCO-0879 | SCO-0880 | WOS-0236 | WOS-0437,The six studies moved to contextual evidence only by CI(3)
+sjr_contextual_coding.csv,study,Short citation,Akın-Bülbül et al. (2024) | Dapogny et al. (2019) | Rudovic et al. (2018) | Rudovic et al. (2019) | Sariyanidi et al. (2025) | Sholikah et al. (2024),
+sjr_contextual_coding.csv,domain,Clinical domain (D1 to D4),D1 | D2 | D4,
+sjr_contextual_coding.csv,ml_architecture,"Identifiable ML architecture (1 = present, 0 = absent)",1,
+sjr_contextual_coding.csv,model_family,Predominant model family,CNN / Deep Learning | Computer Vision pipelines | Traditional ML,
+sjr_contextual_coding.csv,ensemble,"Ensemble configuration (1 = yes, 0 = no)",0 | 1,
+sjr_contextual_coding.csv,supervised_metrics,Reports at least one supervised metric (1/0),0 | 1,
+sjr_contextual_coding.csv,acc,Reports accuracy (1/0),0 | 1,
+sjr_contextual_coding.csv,f1,Reports F1 (1/0),0 | 1,
+sjr_contextual_coding.csv,precision,Reports precision (1/0),0,
+sjr_contextual_coding.csv,recall,Reports recall (1/0),0,
+sjr_contextual_coding.csv,auc,Reports AUC (1/0),0,
+sjr_contextual_coding.csv,dataset_category,Predominant dataset or data source,Clinical eye-tracking | FER-2013 | Robot therapy data | Semi-public on request,
+sjr_contextual_coding.csv,primary_evidence,Domain D1 or D2 (1/0),0 | 1,
+sjr_contextual_coding.csv,translational,"Translational relevance (1/0, ND = not coded)",0 | 1 | ND,
+sjr_contextual_coding.csv,longitudinal_series,Intraindividual series across sessions,No (single assessment) | No (single game session) | No (single robot session per child) | No (single screening session) | No (usability test with 3 children),
+sjr_contextual_coding.csv,coding_source,Origin of the coding,Free text or identifier,
+study_validity_coding.csv,record_id,Record identifier,Free text or identifier,One row per eligible study (30)
+study_validity_coding.csv,study,Short citation,Free text or identifier,
+study_validity_coding.csv,clinical_criterion,"Relation of the facial or gaze measure to an external clinical criterion: Diagnostic label only, Correlated with clinical scale, Correlated with clinician rating, Change in clinical scale, None, or Pending",Free text or identifier,
+study_validity_coding.csv,therapeutic_decision,"Whether a clinician, therapist or caregiver used the system output to adjust an intervention: Yes, Proposed only, No, or Pending",Free text or identifier,
+study_validity_coding.csv,tuning_set,"Data used to tune hyperparameters or select the model, or Pending",Free text or identifier,
+study_validity_coding.csv,implementation_level,"Implementation and validation category (nominal, non-cumulative; rule in README)",Free text or identifier,One category per study
+study_validity_coding.csv,implementation_source,Document that records implementation_level,Free text or identifier,
+study_validity_coding.csv,evidence,Section and short quote that support the coding,Free text or identifier,
+study_validity_coding.csv,sources,Full text read (PMC identifier or URL),Free text or identifier,
+study_validity_coding.csv,status,"Coded, Partly coded or Pending",Coded | Partly coded | Pending,
+update_search_candidates.csv,record_id,"Record identifier (UPD- update search, SEN- sensitivity set)",Free text or identifier,Update search: new open-access records within 2018-2026 from the Scopus searches of 2026-11-27
+update_search_candidates.csv,search,Scopus search that retrieved the record,2018 and 2026 | Without open access filter,
+update_search_candidates.csv,eid,Scopus EID,Free text or identifier,
+update_search_candidates.csv,doi,Normalised DOI,Free text or identifier,
+update_search_candidates.csv,title,Title,Free text or identifier,
+update_search_candidates.csv,year,Publication year,2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026,
+update_search_candidates.csv,source_title,Journal or proceedings,Free text or identifier,
+update_search_candidates.csv,document_type,Document type,Article | Conference paper,
+update_search_candidates.csv,open_access,Scopus open access label (No when empty),Free text or identifier,
+update_search_candidates.csv,abstract,Abstract as exported,Free text or identifier,
+update_search_candidates.csv,reviewer_a_decision,Screening field: reviewer a decision,(empty),
+update_search_candidates.csv,reviewer_a_criterion,Screening field: reviewer a criterion,(empty),
+update_search_candidates.csv,reviewer_a_evidence,Screening field: reviewer a evidence,(empty),
+update_search_candidates.csv,reviewer_a_date,Screening field: reviewer a date,(empty),
+update_search_candidates.csv,reviewer_b_decision,Screening field: reviewer b decision,(empty),
+update_search_candidates.csv,reviewer_b_criterion,Screening field: reviewer b criterion,(empty),
+update_search_candidates.csv,reviewer_b_evidence,Screening field: reviewer b evidence,(empty),
+update_search_candidates.csv,reviewer_b_date,Screening field: reviewer b date,(empty),
+update_search_candidates.csv,agreement,Screening field: agreement,(empty),
+update_search_candidates.csv,adjudicator,Screening field: adjudicator,(empty),
+update_search_candidates.csv,final_decision,Screening field: final decision,(empty),
+update_search_candidates.csv,final_criterion,Screening field: final criterion,(empty),
+update_search_candidates.csv,final_date,Screening field: final date,(empty),
+sensitivity_non_oa.csv,record_id,"Record identifier (UPD- update search, SEN- sensitivity set)",Free text or identifier,Sensitivity set: new subscription-only records from the Scopus search without the open access filter
+sensitivity_non_oa.csv,search,Scopus search that retrieved the record,Without open access filter,
+sensitivity_non_oa.csv,eid,Scopus EID,Free text or identifier,
+sensitivity_non_oa.csv,doi,Normalised DOI,Free text or identifier,
+sensitivity_non_oa.csv,title,Title,Free text or identifier,
+sensitivity_non_oa.csv,year,Publication year,2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025,
+sensitivity_non_oa.csv,source_title,Journal or proceedings,Free text or identifier,
+sensitivity_non_oa.csv,document_type,Document type,Article | Conference paper,
+sensitivity_non_oa.csv,open_access,Scopus open access label (No when empty),No,
+sensitivity_non_oa.csv,abstract,Abstract as exported,Free text or identifier,
+sensitivity_non_oa.csv,reviewer_a_decision,Screening field: reviewer a decision,(empty),
+sensitivity_non_oa.csv,reviewer_a_criterion,Screening field: reviewer a criterion,(empty),
+sensitivity_non_oa.csv,reviewer_a_evidence,Screening field: reviewer a evidence,(empty),
+sensitivity_non_oa.csv,reviewer_a_date,Screening field: reviewer a date,(empty),
+sensitivity_non_oa.csv,reviewer_b_decision,Screening field: reviewer b decision,(empty),
+sensitivity_non_oa.csv,reviewer_b_criterion,Screening field: reviewer b criterion,(empty),
+sensitivity_non_oa.csv,reviewer_b_evidence,Screening field: reviewer b evidence,(empty),
+sensitivity_non_oa.csv,reviewer_b_date,Screening field: reviewer b date,(empty),
+sensitivity_non_oa.csv,agreement,Screening field: agreement,(empty),
+sensitivity_non_oa.csv,adjudicator,Screening field: adjudicator,(empty),
+sensitivity_non_oa.csv,final_decision,Screening field: final decision,(empty),
+sensitivity_non_oa.csv,final_criterion,Screening field: final criterion,(empty),
+sensitivity_non_oa.csv,final_date,Screening field: final date,(empty),
+ai_prescreening.csv,set,"Record set pre-screened: rescreening_827, update_search_candidates or sensitivity_non_oa",3 sets,One row per record
+ai_prescreening.csv,record_id,Record identifier in its source set,"RES, UPD, SEN or database prefixes",Unique within set
+ai_prescreening.csv,ai_decision,Title and abstract decision proposed by the AI pre-screening,"Include, Unsure, Exclude",Include and Unsure go to full text or verification
+ai_prescreening.csv,ai_criterion,Eligibility criterion that fails for an Exclude decision,"CI(1) to CI(5), CE(1) to CE(5) with label",Empty for Include and Unsure
+ai_prescreening.csv,ai_note,"Short evidence from title and abstract, or keyword rule applied",Free text,Free text
+ai_prescreening.csv,ai_method,How the decision was made,"Keyword rule, Title and abstract read","Keyword rule excludes records without autism terms, without face or gaze terms, or without machine learning terms (sensitivity set)"
+ai_prescreening.csv,batch,Pre-screening batch number,1 to 9,Batches run 2026-11-27 and 2026-11-28
+ai_prescreening.csv,date,Date of the AI decision,ISO date,Date
+ai_prescreening.csv,tool,AI tool and model used,"Claude (Anthropic), model claude-opus-5-5",Declared under the DCID AI policy
+fulltext_new_candidates.csv,record_id,Record identifier,"UPD, SCO, WOS",One row per Include or Unsure record of the pre-screening (157)
+fulltext_new_candidates.csv,doi,Digital Object Identifier,DOI,Lower case
+fulltext_new_candidates.csv,year,Publication year,2018 to 2026,Year of the record
+fulltext_new_candidates.csv,venue,Journal or proceedings,Text,As indexed
+fulltext_new_candidates.csv,title,Title,Text,As indexed
+fulltext_new_candidates.csv,ft_status,Full-text eligibility decision,"Eligible, Excluded, Retracted, Not verified","Not verified means pending (SJR 2023, PDF or team decision)"
+fulltext_new_candidates.csv,ft_criterion,"First failing criterion, or reason for pending status","CI(1) to CI(5), CE(1) to CE(5), All criteria met, Team decision",Criteria applied in the protocol order
+fulltext_new_candidates.csv,sjr_quartile,Best SJR quartile in the publication year (2026 uses SJR 2025),"Q1 to Q4, no quartile, SJR 2023 pending",SCImago annual files in latex/scimagojr
+fulltext_new_candidates.csv,open_access,Open access status,OpenAlex status or route,"gold, hybrid, green, bronze, diamond, closed"
+fulltext_new_candidates.csv,sample,"Sample with ASD, ages and provenance",Free text,As reported
+fulltext_new_candidates.csv,modality_model,Facial or gaze input and machine learning model,Free text,As reported
+fulltext_new_candidates.csv,key_metric,Main performance metric,Free text,As reported
+fulltext_new_candidates.csv,source_url,URL read for the decision,URL,Primary source
+fulltext_new_candidates.csv,kaggle_dataset,Use of Kaggle or web-scraped child face images,"Yes, Probable, empty",Risk flag
+fulltext_new_candidates.csv,method,How the decision was made,Full text read by AI; Abstract read by AI; Metadata checked by AI; Pending,Christopher verifies every Eligible record
+fulltext_new_candidates.csv,date,Date of the decision,ISO date,Date
+fulltext_new_candidates.csv,tool,AI tool and model,"Claude (Anthropic), model claude-opus-5-5",Declared under the DCID AI policy
+sensitivity_non_oa_sjr.csv,record_id,Subscription-only record (SEN) marked Include or Unsure by the AI pre-screening,SEN-xxxx,243 rows
+sensitivity_non_oa_sjr.csv,ai_decision,AI title and abstract decision,"Include, Unsure",From ai_prescreening.csv
+sensitivity_non_oa_sjr.csv,year,Publication year,2018 to 2026,As indexed
+sensitivity_non_oa_sjr.csv,sjr_edition,SCImago edition used,2018 to 2025,Publication year; years after 2025 use 2025
+sensitivity_non_oa_sjr.csv,venue,Source title,Text,As indexed in Scopus
+sensitivity_non_oa_sjr.csv,document_type,Scopus document type,"Article, Conference paper",As indexed
+sensitivity_non_oa_sjr.csv,sjr_quartile,Best SJR quartile in that edition,"Q1 to Q4, -, not indexed","Matched by ISSN from OpenAlex, else by title"
+sensitivity_non_oa_sjr.csv,meets_CI3,Whether the record would pass CI(3),"yes, no",yes if Q1 to Q4
+extraction_update.csv,record_id,Record identifier,See file,One row per eligible record of data/fulltext_new_candidates.csv
+extraction_update.csv,doi,DOI,See file,One row per eligible record of data/fulltext_new_candidates.csv
+extraction_update.csv,study,First author and year,See file,One row per eligible record of data/fulltext_new_candidates.csv
+extraction_update.csv,year,Publication year,See file,One row per eligible record of data/fulltext_new_candidates.csv
+extraction_update.csv,venue,Journal or proceedings,See file,One row per eligible record of data/fulltext_new_candidates.csv
+extraction_update.csv,sjr_quartile,Best SJR quartile in the publication year,See file,One row per eligible record of data/fulltext_new_candidates.csv
+extraction_update.csv,domain,Clinical domain D1 to D4 as defined in the README (provisional),See file,One row per eligible record of data/fulltext_new_candidates.csv
+extraction_update.csv,sample,"Participants or dataset with ASD, ages",See file,One row per eligible record of data/fulltext_new_candidates.csv
+extraction_update.csv,dataset_category,"Own clinical data, Public dataset, Kaggle, combinations, or Not accessed",See file,One row per eligible record of data/fulltext_new_candidates.csv
+extraction_update.csv,kaggle_dataset,Use of Kaggle or web-scraped child face images,See file,One row per eligible record of data/fulltext_new_candidates.csv
+extraction_update.csv,modality,Facial or gaze input analysed,See file,One row per eligible record of data/fulltext_new_candidates.csv
+extraction_update.csv,model,Machine learning model,See file,One row per eligible record of data/fulltext_new_candidates.csv
+extraction_update.csv,validation,Validation scheme as reported,See file,One row per eligible record of data/fulltext_new_candidates.csv
+extraction_update.csv,partition_unit,"Unit at which train and test are separated (Subject, Image, Sample, Session)",See file,One row per eligible record of data/fulltext_new_candidates.csv
+extraction_update.csv,key_metric,Main performance metric,See file,One row per eligible record of data/fulltext_new_candidates.csv
+extraction_update.csv,ethics_consent,Ethics approval and consent as reported,See file,One row per eligible record of data/fulltext_new_candidates.csv
+extraction_update.csv,deployment,Deployment context,See file,One row per eligible record of data/fulltext_new_candidates.csv
+extraction_update.csv,sessions,Number of sessions or follow-up,See file,One row per eligible record of data/fulltext_new_candidates.csv
+extraction_update.csv,implementation_level,Category by the README rule (provisional),See file,One row per eligible record of data/fulltext_new_candidates.csv
+extraction_update.csv,evidence_source,Source read for the extraction,See file,One row per eligible record of data/fulltext_new_candidates.csv
+extraction_update.csv,coding_status,Status of the extraction,See file,One row per eligible record of data/fulltext_new_candidates.csv
+extraction_update.csv,date,Date of extraction,See file,One row per eligible record of data/fulltext_new_candidates.csv
+extraction_update.csv,tool,AI tool and model used,See file,One row per eligible record of data/fulltext_new_candidates.csv
+extraction_update.csv,mmat_category,MMAT 2018 design category (3 = quantitative nonrandomised),See file,AI appraisal verified by two authors on 2026-11-30
+extraction_update.csv,mmat_representativeness,"MMAT criterion 3.1, representativeness (Y, N, ND)",See file,AI appraisal verified by two authors on 2026-11-30
+extraction_update.csv,mmat_measurements,"MMAT criterion 3.2, appropriate measurements (Y, N, ND)",See file,AI appraisal verified by two authors on 2026-11-30
+extraction_update.csv,mmat_intervention_sampling,"MMAT criterion 3.5, intervention as intended (Y, N, ND)",See file,AI appraisal verified by two authors on 2026-11-30
+extraction_update.csv,mmat_confounding,"MMAT criterion 3.4, control of confounders (Y, N, ND); the partition unit is not part of the judgement",See file,AI appraisal verified by two authors on 2026-11-30
+extraction_update.csv,mmat_outcome_completeness,"MMAT criterion 3.3, complete outcome data (Y, N, ND)",See file,AI appraisal verified by two authors on 2026-11-30
+extraction_update.csv,leakage_risk,"Risk of data leakage from the partition unit (Low, High, Unclear, Not applicable)",See file,AI appraisal verified by two authors on 2026-11-30
+extraction_update.csv,mmat_basis,Rules applied for the provisional appraisal,See file,AI appraisal verified by two authors on 2026-11-30
+screening_log.csv,decision_v41,Decision after the V4.1 retrospective re-screening and full-text check,"Included, Contextual evidence, Excluded, Retracted",Original columns keep the V3.6 decision; the _v41 columns hold the current one
+screening_log.csv,criterion_v41,Criterion or reason in V4.1,Free text,Original columns keep the V3.6 decision; the _v41 columns hold the current one
+screening_log.csv,stage_v41,Stage of the V4.1 decision,"Title/abstract, Full text",Original columns keep the V3.6 decision; the _v41 columns hold the current one
+screening_log.csv,source_v41,Origin of the V4.1 decision,Unchanged from V3.6; Retrospective re-screening V4.1 (file),Original columns keep the V3.6 decision; the _v41 columns hold the current one
+corpus_v41.csv,record_id,Record identifier,"SCO, WOS, IEEE, UPD",One row per study of the V4.1 corpus (89)
+corpus_v41.csv,study,First author and year,Text,One row per study of the V4.1 corpus (89)
+corpus_v41.csv,cite_key,BibTeX key,Text,One row per study of the V4.1 corpus (89)
+corpus_v41.csv,domain,Clinical domain,D1 to D4,One row per study of the V4.1 corpus (89)
+corpus_v41.csv,source,Where the study comes from,V3.6 corpus; Retrospective re-screening V4.1; Update search V4.1,One row per study of the V4.1 corpus (89)
+corpus_v41.csv,verification,Verification status,As in V3.6; Pending verification by the authors,One row per study of the V4.1 corpus (89)
+longitudinal_update.csv,record_id,Record identifier of the study,See file,One row per study added in V4.1 that describes more than one session (10 studies)
+longitudinal_update.csv,study,Short reference,See file,One row per study added in V4.1 that describes more than one session (10 studies)
+longitudinal_update.csv,domain,Clinical domain (D1 to D4),See file,One row per study added in V4.1 that describes more than one session (10 studies)
+longitudinal_update.csv,sessions,Sessions as described in the full text,See file,One row per study added in V4.1 that describes more than one session (10 studies)
+longitudinal_update.csv,intraindividual_series,Dimension 1: same child measured across sessions and reported per child,See file,One row per study added in V4.1 that describes more than one session (10 studies)
+longitudinal_update.csv,change_quantified,Dimension 3: change across sessions quantified,See file,One row per study added in V4.1 that describes more than one session (10 studies)
+longitudinal_update.csv,test_retest,Dimension 4: test-retest reliability of the facial or gaze measure reported,See file,One row per study added in V4.1 that describes more than one session (10 studies)
+longitudinal_update.csv,responsiveness,Dimension 5: responsiveness to change analysed,See file,One row per study added in V4.1 that describes more than one session (10 studies)
+longitudinal_update.csv,clinical_criterion,Dimension 6: relation of the facial or gaze measure to an external clinical criterion,See file,One row per study added in V4.1 that describes more than one session (10 studies)
+longitudinal_update.csv,therapeutic_decision,Dimension 7: use of the output in therapeutic decisions,See file,One row per study added in V4.1 that describes more than one session (10 studies)
+longitudinal_update.csv,evidence,Location of the evidence in the full text,See file,One row per study added in V4.1 that describes more than one session (10 studies)
+longitudinal_update.csv,coding_status,Who coded the row and its verification status,See file,One row per study added in V4.1 that describes more than one session (10 studies)
+longitudinal_update.csv,date,Date of coding,See file,One row per study added in V4.1 that describes more than one session (10 studies)
+longitudinal_update.csv,tool,AI tool and model used,See file,One row per study added in V4.1 that describes more than one session (10 studies)
+development_coding_update.csv,record_id,Record identifier of the study,See file,One row per study added in V4.1 (58 studies)
+development_coding_update.csv,study,Short reference,See file,One row per study added in V4.1 (58 studies)
+development_coding_update.csv,partition_technique,Internal partition technique used to estimate performance,See file,One row per study added in V4.1 (58 studies)
+development_coding_update.csv,hyperparameter_search,"Method used to set the hyperparameters, as declared by the study",See file,One row per study added in V4.1 (58 studies)
+development_coding_update.csv,hyperparameter_evidence,Statement that supports the hyperparameter code,See file,One row per study added in V4.1 (58 studies)
+development_coding_update.csv,imbalance_technique,Technique declared to mitigate class imbalance,See file,One row per study added in V4.1 (58 studies)
+development_coding_update.csv,imbalance_evidence,Statement that supports the imbalance code,See file,One row per study added in V4.1 (58 studies)
+development_coding_update.csv,coding_basis,How the row was coded,See file,One row per study added in V4.1 (58 studies)
+development_coding_update.csv,coding_status,Who coded the row and its verification status,See file,One row per study added in V4.1 (58 studies)
+development_coding_update.csv,date,Date of coding,See file,One row per study added in V4.1 (58 studies)
+development_coding_update.csv,tool,AI tool and model used,See file,One row per study added in V4.1 (58 studies)
+verification_authors.csv,record_id,Record identifier,See file,One row per decision verified by the authors (169 decisions)
+verification_authors.csv,sheet,Sheet of the verification workbook,See file,One row per decision verified by the authors (169 decisions)
+verification_authors.csv,stage,Stage of the decision (title and abstract or full text),See file,One row per decision verified by the authors (169 decisions)
+verification_authors.csv,ai_decision,Decision of the AI tool shown to the reviewer,See file,One row per decision verified by the authors (169 decisions)
+verification_authors.csv,author_answer,Answer of the reviewer (Agree or Disagree),See file,One row per decision verified by the authors (169 decisions)
+verification_authors.csv,comment,Reason given when the reviewer disagrees,See file,One row per decision verified by the authors (169 decisions)
+verification_authors.csv,reviewers,Initials of the reviewers who filled the workbook,See file,One row per decision verified by the authors (169 decisions)
+verification_authors.csv,imported_on,Date of import,See file,One row per decision verified by the authors (169 decisions)
+input_feature_update.csv,record_id,Record identifier of the study,See file,One row per study added in V4.1 (58 studies)
+input_feature_update.csv,cite_key,Citation key of the study,See file,One row per study added in V4.1 (58 studies)
+input_feature_update.csv,input_group,Predominant procedure by which the study derives the representation its model consumes (same categories as extraction_master.csv),See file,One row per study added in V4.1 (58 studies)
+input_feature_update.csv,specific_feature,"Specific feature category within the input group, used for the table of specific features",See file,One row per study added in V4.1 (58 studies)
+input_feature_update.csv,basis,Evidence used for the assignment,See file,One row per study added in V4.1 (58 studies)
+input_feature_update.csv,coding_status,Status of the coding,See file,One row per study added in V4.1 (58 studies)
+input_feature_update.csv,date,Date of the coding,See file,One row per study added in V4.1 (58 studies)
+input_feature_update.csv,tool,Tool used for the coding,See file,One row per study added in V4.1 (58 studies)
+input_feature_update.csv,acquisition,Acquisition modality (one category per study),See file,One row per study added in V4.1 (58 studies)
+input_feature_update.csv,temporal_modelling,Temporal modelling (one category per study),See file,One row per study added in V4.1 (58 studies)
+input_feature_update.csv,fusion,Number of data source types combined by the model,See file,One row per study added in V4.1 (58 studies)
+input_feature_update.csv,execution_platform,Predominant execution platform; inferred when the article does not state the hardware,See file,One row per study added in V4.1 (58 studies)
+verification_coding_authors.csv,record_id,Record identifier of the study,See file,One row per study added in V4.1 (58 studies)
+verification_coding_authors.csv,study,Short reference,See file,One row per study added in V4.1 (58 studies)
+verification_coding_authors.csv,decision,Decision of the authors on the row of the verification workbook: Agree or Correct,See file,One row per study added in V4.1 (58 studies)
+verification_coding_authors.csv,comment,"Correction written by the authors, if any",See file,One row per study added in V4.1 (58 studies)
+verification_coding_authors.csv,fields_verified,Fields shown to the authors in the verification workbook,See file,One row per study added in V4.1 (58 studies)
+verification_coding_authors.csv,reviewers,Initials of the authors who verified,See file,One row per study added in V4.1 (58 studies)
+verification_coding_authors.csv,procedure,How the verification was done,See file,One row per study added in V4.1 (58 studies)
+verification_coding_authors.csv,date,Date of the verification,See file,One row per study added in V4.1 (58 studies)
+rescreening_827.csv,record_id,Record identifier,See file,One row per record excluded by title and abstract in the original screening (827)
+rescreening_827.csv,database,Database of origin,See file,One row per record excluded by title and abstract in the original screening (827)
+rescreening_827.csv,source_id,Identifier of the record in its database,See file,One row per record excluded by title and abstract in the original screening (827)
+rescreening_827.csv,doi,Digital object identifier,See file,One row per record excluded by title and abstract in the original screening (827)
+rescreening_827.csv,title,Title of the record,See file,One row per record excluded by title and abstract in the original screening (827)
+rescreening_827.csv,year,Publication year,See file,One row per record excluded by title and abstract in the original screening (827)
+rescreening_827.csv,abstract,Abstract used for the re-screening,See file,One row per record excluded by title and abstract in the original screening (827)
+rescreening_827.csv,abstract_source,File from which the abstract was taken,See file,One row per record excluded by title and abstract in the original screening (827)
+rescreening_827.csv,original_decision,Decision of the original screening,See file,One row per record excluded by title and abstract in the original screening (827)
+rescreening_827.csv,original_round,Screening round in which the original decision was taken,See file,One row per record excluded by title and abstract in the original screening (827)
+rescreening_827.csv,reviewer_a_decision,Screening field: reviewer a decision,(empty),Not used in V4.1: the re-screening was an AI pre-screening verified by the authors on a sample; see final_decision and adjudicator
+rescreening_827.csv,reviewer_a_criterion,Screening field: reviewer a criterion,(empty),Not used in V4.1: the re-screening was an AI pre-screening verified by the authors on a sample; see final_decision and adjudicator
+rescreening_827.csv,reviewer_a_evidence,Screening field: reviewer a evidence,(empty),Not used in V4.1: the re-screening was an AI pre-screening verified by the authors on a sample; see final_decision and adjudicator
+rescreening_827.csv,reviewer_a_date,Screening field: reviewer a date,(empty),Not used in V4.1: the re-screening was an AI pre-screening verified by the authors on a sample; see final_decision and adjudicator
+rescreening_827.csv,reviewer_b_decision,Screening field: reviewer b decision,(empty),Not used in V4.1: the re-screening was an AI pre-screening verified by the authors on a sample; see final_decision and adjudicator
+rescreening_827.csv,reviewer_b_criterion,Screening field: reviewer b criterion,(empty),Not used in V4.1: the re-screening was an AI pre-screening verified by the authors on a sample; see final_decision and adjudicator
+rescreening_827.csv,reviewer_b_evidence,Screening field: reviewer b evidence,(empty),Not used in V4.1: the re-screening was an AI pre-screening verified by the authors on a sample; see final_decision and adjudicator
+rescreening_827.csv,reviewer_b_date,Screening field: reviewer b date,(empty),Not used in V4.1: the re-screening was an AI pre-screening verified by the authors on a sample; see final_decision and adjudicator
+rescreening_827.csv,agreement,Screening field: agreement,(empty),Not used in V4.1: the re-screening was an AI pre-screening verified by the authors on a sample; see final_decision and adjudicator
+rescreening_827.csv,adjudicator,Screening field: adjudicator,(empty),One row per record excluded by title and abstract in the original screening (827)
+rescreening_827.csv,final_decision,Screening field: final decision,(empty),One row per record excluded by title and abstract in the original screening (827)
+rescreening_827.csv,final_criterion,Screening field: final criterion,(empty),One row per record excluded by title and abstract in the original screening (827)
+rescreening_827.csv,final_date,Screening field: final date,(empty),One row per record excluded by title and abstract in the original screening (827)

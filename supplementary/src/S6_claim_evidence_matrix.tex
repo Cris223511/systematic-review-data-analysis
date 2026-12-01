@@ -1,0 +1,145 @@
+\documentclass[10pt,a4paper,landscape]{article}
+\usepackage[landscape,margin=1.8cm]{geometry}
+\input{common.tex}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{Supplementary Material S6\quad Castañeda Alban et al.}
+\fancyfoot[C]{\thepage}
+\newcommand{\cont}[1]{\multicolumn{#1}{l}{\textit{(Continued from previous page)}}\\}
+\newcommand{\contnext}[1]{\multicolumn{#1}{r}{\textit{(Continues on next page)}}\\}
+\setlength{\tabcolsep}{4pt}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\begin{document}
+\begin{center}
+{\large\bfseries Supplementary Material S6}\\[4pt]
+{\large\bfseries Claim, Citation and Evidence Matrix}\\[8pt]
+\ttitle
+\end{center}
+
+This document responds to observation I-08 of the advisory review of 4 November 2026, which asks for every substantive claim of the Discussion and the Conclusions to be traced to its citation and to the evidence that supports it. Each row gives the section of the manuscript, the claim as stated before this audit, the citations or tables it rests on, the evidence located in the repository or in the manuscript, and the status.
+
+The audit covers every sentence of Sections 6 and 7 that states a number, cites a study or uses evaluative, causal or transferability wording, and the one sentence of Section 1 with confirmatory wording. Evidence is located in the extraction matrix (\texttt{data/extraction\_master.csv}, column named in each row), in the tables of the manuscript and in Supplementary Materials S3 and S4. In the revisions of 12 and 13 November 2026 every row was checked again against the full text of the cited studies (Johnson et al.\ and Fan et al.\ on 13 November), whose section or page is recorded in \texttt{data/fulltext\_coding.csv}; this check also moved Cicceri et al.\ (2026) to contextual evidence under CE(3), so the counts below refer to 30 eligible studies.
+
+Status: \textit{Supported}, the evidence matches the claim; \textit{Corrected}, the wording or the citations were changed in the manuscript so that the claim matches the evidence, and the evidence column states the change; \textit{Fit check pending}, the claim is consistent with the extracted data but the fit of a citation or a page-level source still has to be checked against the full text.
+
+Totals: 52 claims; 17 supported and 35 corrected. No row is pending: the last two (rows 29 and 34) were checked against the full texts on 15 November 2026 and corrected in the manuscript.
+
+\section*{Section A. Audit of the previous version (30 eligible studies)}
+
+{\footnotesize
+\begin{longtable}{rlL{7.4cm}L{4.2cm}L{8.2cm}l}
+\toprule
+\textbf{\#} & \textbf{Sec.} & \textbf{Claim} & \textbf{Citations or table} & \textbf{Evidence and location} & \textbf{Status}\\
+\midrule
+\endfirsthead
+\cont{6}
+\toprule
+\textbf{\#} & \textbf{Sec.} & \textbf{Claim} & \textbf{Citations or table} & \textbf{Evidence and location} & \textbf{Status}\\
+\midrule
+\endhead
+\contnext{6}
+\endfoot
+\bottomrule
+\endlastfoot
+1 & 6.1 & CNN / Deep Learning is the family of 69.6\% of the 23 studies with an identifiable ML architecture. & Table 10 & \texttt{model\_family}: CNN / Deep Learning in 15 of 22 (68.2\%) after Cicceri et al.\ left the corpus under CE(3); percentage and denominator corrected. & Corrected\\
+2 & 6.1 & The predominance of CNN reflects the convergence of practical accessibility and methodological maturity. & None & No extracted variable supports an explanation. Reworded as a hypothesis that the corpus cannot test. & Corrected\\
+3 & 6.1 & The highest accuracies ($>$95\%) come from hybrid or ensemble CNN configurations on images without clinical traceability. & Aljbori2025, Hosney2024, Vedantham2025, Alam2025 & Table 12: 99.01\%, 97.2\%, 96.5\%, 96.0\%. \texttt{dataset\_category}: Kaggle ASD collections. S4 C.2: 3D-CNN + LSTM, YOLO + CNN, CNN hybrid with GWO, CNN ensemble. & Supported\\
+4 & 6.1 & Hassan et al.\ report 95.6\% (ASD level, DREAM) and Hwang et al.\ 88.0\% (developmental disability screening, own clinical data), both in D4. & Hassan2025, Hwang2024 & Full text of Hassan et al.: 95.6\% is the training cross-validation score (table II of the article); on the 8 held-out participants the accuracy is 84.0\% (table III of the article). Corrected to 84.0\%. Hwang et al.: 88.0\% confirmed (Results, stratified 5-fold CV). & Corrected\\
+5 & 6.1 & 17 of the 31 eligible studies are from 2024 and 2025; none is from 2023. & Table 21 & \texttt{year}: 2024 (4), 2025 (13), 2023 (0), 2026 (0 after Cicceri et al.\ left the corpus); denominator corrected to 30. & Corrected\\
+6 & 6.1 & The studies with the highest documented ecological validity integrate temporal modelling or multimodal fusion in real therapeutic contexts. & Hwang2024, Hassan2025, Kiejdo2025 & \texttt{lim\_ecological} = 0 in the three. S4 C.2: LSTM + 2D-FAN, RF + XGBoost on DREAM (three or more sources, Table 16), late fusion of BiLSTM in robot sessions. Hwang et al.\ is a screening context, not a therapeutic one: reworded to clinical or therapeutic contexts. & Corrected\\
+7 & 6.2 & The six studies on web repositories without ethical oversight report 99.01\%, 97.2\%, 96.5\%, 96.0\%, 88.3\% and 84.0\%. & Aljbori2025, Hosney2024, Vedantham2025, Alam2025, Kurian2024, Shaik2025 & Table 12; \texttt{dataset\_category}: Kaggle ASD collections (5) and Web videos (1). & Supported\\
+8 & 6.2 & Clinical-origin studies report lower values within each domain: 79.1\% (66.9\% on full CAFE), 90.7\% with 33 children, AUROC 0.86 to 0.92 with 4 children, 88.0\% with 89 children and 88.7\% with 81 children. & Washington2022, Wang2025, Shi2022, Hwang2024, Chen2024 & Table 12 and its notes (Sub.\ A, f, i); S4 Section A, note 3. & Supported\\
+9 & 6.2 & The 67.8\% of Johnson et al.\ is measured on AffectNet, not on the participants with ASD. & Johnson2025 & Table 12, note a; S4 note i. & Supported\\
+10 & 6.2 & Of the five highest accuracies, four come from web repositories and the fifth (Fan et al.) measures specialist-reviewed feedback. & Fan2025, Shaik2025, Hwang2024, Chen2024 & Table 12 ranking: 99.01\%, 97.6\%, 97.2\%, 96.5\%, 96.0\%; S4 note p. & Supported\\
+11 & 6.2 & Hassan et al.\ reach 95.6\% on DREAM, a public dataset curated with ADOS diagnosis and documented parental consent. & Hassan2025 & Corrected to 84.0\% on 8 held-out participants (table III of the article); 95.6\% is the training cross-validation score. Han et al.\ (95.6\%, subject-independent CV) becomes the clinical exception named in the text. & Corrected\\
+12 & 6.2 & Han et al.\ reach 95.6\% with 90 children by fusing EEG and eye-tracking in a laboratory. & Han2022 & Table 12; S4 note q. & Supported\\
+13 & 6.2 & Aljbori et al.\ report 99.01\% in the results table and 99.82\% in the abstract; Hosney et al.\ use a dataset created by a co-author; El Rhatassi et al.\ fall from 94.5\% to 53.0\%. & Aljbori2025, Hosney2024, Rhatassi2025 & S4 notes g and d; Table 12 note; S4 Section B. & Supported\\
+14 & 6.2 & ACC is reported numerically in 20 of 22 studies with supervised metrics (91\%), F1 in 11, Recall in 9, AUC in 7 and Precision in 6. & Table 11 & Full texts show metrics missing from the matrix: precision and recall of Radočaj and Martinović (table 2 of the article) and Hassan et al.\ (table III of the article), recall of Hwang et al.\ (Results) and Silva et al.\ (sensitivity, table 4 of the article), AUC of Hassan et al.\ and Silva et al., and F1, precision and recall of Johnson et al.\ (table 3 of the article). Corrected: ACC 20, Recall 14, F1 12, AUC 9, Precision 9. & Corrected\\
+15 & 6.2 & This distribution can be explained by researchers' familiarity with standard metrics. & None & No study states this reason. Reworded as a hypothesis that the review does not test. & Corrected\\
+16 & 6.2 & AUC improves on accuracy but is insufficient alone under severe class imbalance. & Radocaj2025, Hosney2024 & Methodological argument of Section 4.2; both studies recognise class imbalance (Table 8, row 5). & Supported\\
+17 & 6.2 & The most used public dataset is the Kaggle autism collections; the earlier text also named FER-2013. & Table 13 & \texttt{dataset\_category}: Kaggle ASD collections 5 of 31; FER-2013, FERAC, CAFE, DREAM and web videos 1 each. FER-2013 is not among the most used: corrected. & Corrected\\
+18 & 6.2 & Private datasets account for 67.7\% of the eligible corpus. & Table 13 & \texttt{dataset\_category}: own clinical 12, clinical eye-tracking 5, robot therapy 2, own non-ASD 1; 20 of 30 (66.7\%) after Cicceri et al.\ left the corpus. & Corrected\\
+19 & 6.2 & No public dataset with Latin American paediatric ASD population was identified in the retrieved evidence. & None & S3 Sections 2 to 12: no dataset documents a Latin American population. The claim is limited to the retrieved evidence. & Supported\\
+20 & 6.2 & Declared limitations: imbalance and sampling 27 of 31, recording and annotation 11 of 31, ecological 10 of 31. & Table 17 & \texttt{lim\_imbalance\_sampling} 26, \texttt{lim\_annotation} 11, \texttt{lim\_ecological} 9, of 30. & Corrected\\
+21 & 6.2 & Recording inconsistency is due to annotation errors, non-standard protocols and inter-rater variability. & None & Causal wording without extracted evidence. Reworded as the definition of the category declared by the studies. & Corrected\\
+22 & 6.2 & Negative or not determinable MMAT judgements concentrate in representativeness (17 of 31) and confounding (18 of 31). & Figure 2 & \texttt{mmat\_representativeness}: N 9, ND 8; \texttt{mmat\_confounding}: N 7, ND 10; 17 of 30 in each. & Corrected\\
+23 & 6.2 & Four studies are negative in both domains: three on web repositories and Fan et al. & Aljbori2025, Hosney2024, Vedantham2025, Fan2025 & N in both MMAT columns for exactly these four. & Supported\\
+24 & 6.2 & Seven studies meet the five domains of their category. & He2019, Washington2022, Radocaj2025, Hwang2024, Hassan2025, Leo2018, Wang2025 & Y in the five MMAT columns for exactly these seven. & Supported\\
+25 & 6.2 & Values from web-repository studies have no evidence supporting transferability to clinical practice. & Aljbori2025, Hosney2024 & MMAT N in representativeness and confounding; Table 5 (no consent, no verified diagnosis). & Supported\\
+26 & 6.3 & Representation: facial or gaze descriptors 16 of 31, end-to-end CNN 12, physiological signals 2, capture format 1. & Tables 14 and 15 & \texttt{input\_group}: 16, 12, 1, 1 of 30; the second physiological study, Cicceri et al., analysed only hand keypoints and left the corpus under CE(3). & Corrected\\
+27 & 6.3 & Two further studies combine face or gaze with electrodermal activity or EEG. & Kiejdo2025, Han2022 & Table 16 note (bimodal list); S4 C.2. & Supported\\
+28 & 6.3 & No study reports session-to-session tracking; Hassan et al.\ (61 children, 3,121 sessions), Shi et al.\ (4 children, 19 sessions) and four pre-post designs do not meet the definition. & Hassan2025, Shi2022, Silva2021, Lecciso2021, Voss2019, Fan2025, Wall2025 & Full text of Silva et al.: seven robot sessions with per-session correct answers and response time for five children (figures 6 to 10 and tables 7 to 10 of the article); S4 coded one session. Voss et al.\ measure at intake, 6 and 12 weeks (Study Design). Corrected: Silva et al.\ is the closest study, descriptive and without change quantification; Voss et al.\ adds a follow-up. & Corrected\\
+29 & 6.3 & No study declares which error it prioritises or reports performance disaggregated by skin tone, sex, severity or comorbidity. & Voss2019, ManelisBaram2025 & Checked against the full texts on 15 November 2026. Voss et al.\ (2019), Results, primary analysis: moderator analyses of the Emotion Guessing Game by IQ, age and sex, with a moderation effect for sex (girls improved more, likelihood ratio test $P=.004$; eTable~2). Manelis-Baram et al.\ (2025), Results: no significant differences between boys and girls, and the quantity of facial expressions did not correlate with ADOS-2 CSS severity. No study found with results by skin tone, ethnic origin or comorbidity. Manuscript changed to: subgroup analysis is exceptional (Voss by sex; Manelis-Baram by sex and severity) and no study was found with results by skin tone, ethnic origin or comorbidity. & Corrected\\
+30 & 6.3 & Table 22 synthesises the 18 eligible studies with verifiable data provenance. & Table 22 & \texttt{translational} = 1 in 17 after Cicceri et al.\ left the corpus. & Corrected\\
+31 & 6.3 & The absence of tools designed for monitoring during interventions is the most significant gap for the Latin American context. & Shaik2025, Hassan2025 & S4 C.2: binary ASD/TD and ASD level, examples of the diagnostic orientation. & Supported\\
+32 & 7.1 & None of the 31 studies reports the variables that operationally define therapeutic monitoring. & Section 1, Silva2021 & Corrected to: none of the 30 meets the full operational definition; Silva et al.\ records per-session performance descriptively for five children (see row 28). & Corrected\\
+33 & 7.1 & Primary evidence: 14 studies (D1 10, D2 4); D3 and D4 (17) are comparative context. & Section 2.8 & \texttt{domain}: D1 10, D2 3, D3 6, D4 11; \texttt{primary\_evidence} = 1 in 13. & Corrected\\
+34 & 7.1 & Hybrid CNN + LSTM and fusion architectures appear mainly in clinical, robot-therapy and mobile studies; single CNN with transfer learning predominates on public benchmarks. & Johnson2025, Washington2022, Fan2025 & Hybrid part: S4 C.2 lists Hwang, Chen, Kiejdo (clinical, mobile or robot) and Aljbori (web), 3 of 4. Transfer-learning part, checked against the full texts of the 11 non-ensembled CNN studies on 15 November 2026: ImageNet weights in Washington et al.\ (2022), Model training (ResNet-152 with ImageNet weights) and Johnson et al.\ (2025), Section 3 (pretrained EfficientNet-V2-S whose 1000-output layer is replaced, fine-tuned on AffectNet); training on facial expression databases in Fan et al.\ (2025), Section 3.1 (CAFE and FER2013) and Chen et al.\ (2024), Section 4.2 (RAF-DB); no stated pretraining in Wang et al.\ (2025); Han et al.\ (2022) uses EEG and eye tracking. Transfer learning is frequent but not predominant. Manuscript changed in Sections 4 and 7.1: pretraining on external data (ImageNet or facial expression databases) is frequent but not uniform; the sentence of Section 4 now cites Johnson2025, Washington2022 and Fan2025. & Corrected\\
+35 & 7.1 & The highest accuracies of the corpus ($>$95\%) come from web-repository studies. & Fan2025 & Han et al.\ (95.6\%) and Fan et al.\ (97.6\%) also exceed 95\% (the 95.6\% of Hassan et al.\ is a training cross-validation score, row 4). Corrected to four of the five highest, with Fan et al.\ named. & Corrected\\
+36 & 7.1 & Clinical-origin reference ranges: D1 68.0\% to 90.7\%, D2 AUROC 0.86 to 0.92, D4 88.0\% to 95.6\%. & Pliska2025 & Table 12: Pliska et al.\ (D4, clinical) reports 81.3\% without validation on unseen data. Corrected: the D4 range is stated for studies with validation and the 81.3\% is named. & Corrected\\
+37 & 7.1 & These models face critical interpretability and phenotypic-heterogeneity challenges. & Hassan2025, Shi2022 replaced by Alam2025, Shi2022, Chen2024 & Table 8: interpretability recognised by Alam et al.; generalisation in small samples by Shi and Chen, among others. Hassan et al.\ recognise neither. The full text of Johnson et al.\ does not discuss model interpretability (its interpretability refers to how people read expressions, Abstract and Section 1), so Johnson et al.\ was removed from this sentence and from Table 8, row 2. & Corrected\\
+38 & 7.1 & Only two studies report balanced accuracy and only two report confidence intervals. & Washington2022, Kiejdo2025, Wang2025, Carpenter2020 & Table 12 notes e, f and m; Sub.\ A. & Supported\\
+39 & 7.1 & No evidence allows metric standards for session-to-session monitoring to be set. & Radocaj2025 removed & Full text of Radocaj and Martinović does not address metric standards for monitoring; the citation is replaced by a reference to S4 Section C. & Corrected\\
+40 & 7.1 & DREAM: 61 children aged 3 to 6 with ADOS diagnosis, 3,121 sessions, 306 hours, CC BY-NC-SA 4.0, without facial images. & Hassan2025 & S3 Section 7. & Supported\\
+41 & 7.1 & 74.2\% of the corpus is unimodal and 3 of 31 integrate three or more sources. & Table 16 & Full text of Cicceri et al.: one video stream with hand keypoints, not three sources; after its move under CE(3), 76.7\% unimodal and 2 of 30 (Hassan et al., Shi et al.) with three or more sources. & Corrected\\
+42 & 7.1 & Fusion of video, physiological and contextual data could improve robustness. & Leo2018, Hassan2025; Han2022 added & Han et al.\ report 86.67\% (eye-tracking) and 81.11\% (EEG) against 95.56\% fused (S4 note q). Leo et al.\ integrate AU intensities, head pose and gaze in one facial pipeline (Section 2 of the article): partial fit for the multidimensional nature of facial analysis, not for multimodal fusion. & Corrected\\
+43 & 7.1 & Balancing and partition practice: 2 of 23 declare a balancing technique and 17 omit it; fixed split 12, K-fold 6, no partition 2; 10 of 23 declare no hyperparameter strategy. & Tables 19 and 20 & Recomputed on 22: 3 declare a balancing technique and 15 omit it (augmentation over CAFE and FER-2013 to balance expressions in Fan et al., section 3.2.1 of the article); hold-out 13 (Hassan et al.\ added, 46/8 participants; Johnson et al., AffectNet validation set, sections 3.6.3 and 3.7 of the article), K-fold 6, no partition 2; 9 of 22 declare no hyperparameter strategy. & Corrected\\
+44 & 7.1 & Appropriate balancing can generate substantial improvements in Recall and F1 without changing the architecture. & Chawla2002, He2008 added & No corpus study quantifies it. Reworded as an improvement on the minority class and supported with the methodological sources of SMOTE and ADASYN. & Corrected\\
+45 & 7.2 & Early intervention is the stage in which intensive support has the greatest long-term impact. & None & Uncited clinical claim outside the scope of the review. Reworded as a recognised priority, stating that the review does not assess that evidence. & Corrected\\
+46 & 7.2 & Method repertoire: LIME, SHAP, Grad-CAM, MRMR, SMOTE and ADASYN. & Ribeiro2016, Lundberg2017, Selvaraju2017, Peng2005, Chawla2002, He2008 & Primary methodological sources of each method. & Supported\\
+47 & 7.2 & Transcultural validation in Latin American paediatric populations is required. & Shaik2025, Washington2022 replaced by Vedantham2025, Radocaj2025 & Vedantham et al.\ state that the Kaggle images are from children in the United States and Europe (p.~8); Radočaj and Martinović warn that classifiers may underperform on diverse ASD populations (Introduction). Shaik et al.\ and Washington et al.\ do not support the statement. & Corrected\\
+48 & 7.2 & Longitudinal ecological momentary assessment could provide unprecedented information. & Johnson2025, Shi2022 & "Unprecedented" removed. Full texts: Johnson et al.\ name longitudinal studies as future work (Conclusion) and Shi et al.\ run month-long in-home deployments (section 3 of the article); neither uses ecological momentary assessment, which is now presented as an example and not attributed to them. & Corrected\\
+49 & 7.2 & XAI systems should support, not replace, clinical judgement. & Radocaj2025 replaced by Hwang2024, Hassan2025 & Radočaj and Martinović do not address explainability; Hwang et al.\ apply SHAP (Model interpretation) and Hassan et al.\ apply Grad-CAM (Saliency Map Approach Findings). & Corrected\\
+50 & 7.2 & Reinforcement learning could enable truly personalised intervention trajectories. & None & "Truly" removed; prospective statement without a corpus claim. & Corrected\\
+51 & 7.2 & Multimodal Transformers can capture subtle patterns undetectable by unimodal analysis. & Washington2022 replaced by Radocaj2025 & Reworded as a hypothesis. Washington et al.\ is unimodal; Radočaj and Martinović propose integrating speech, posture, gaze and physiological signals as future work (Conclusions). & Corrected\\
+52 & 1 & The review by Baños et al.\ confirms that the face is the predominant modality. & Banos2024 & "Confirms" replaced by "reports": the statement summarises another review and is not verified by this one. & Corrected\\
+\end{longtable}}
+
+
+\section*{Section B. Update to V4.1 (corpus of 88 studies)}
+
+Section A above audits the manuscript of the previous version (30 eligible studies) and is kept unchanged. This section lists the claims of that audit whose numbers or scope changed when the 58 studies of V4.1 were added, and two claims that are new. The first column gives the row of Section A that each entry updates. Status: \textit{Updated}, recomputed on the 88 studies; \textit{Scoped}, the claim is now limited to the 30 studies of the previous version because the dimension was not coded in the 58 added; \textit{Added}, a claim that did not exist. The values of the 58 added studies come from extraction and coding made with an AI tool (Claude, Anthropic); the extraction, the appraisal and the development coding were verified by two authors on 30 November 2026, and the \texttt{coding\_status} column of each file records what was and was not verified.
+
+{\footnotesize
+\begin{longtable}{L{1.4cm}L{1.3cm}L{9.2cm}L{10.6cm}l}
+\toprule
+\textbf{Row} & \textbf{Sec.} & \textbf{Claim in V4.1} & \textbf{Evidence and location} & \textbf{Status}\\
+\midrule
+\endfirsthead
+\cont{5}
+\toprule
+\textbf{Row} & \textbf{Sec.} & \textbf{Claim in V4.1} & \textbf{Evidence and location} & \textbf{Status}\\
+\midrule
+\endhead
+\contnext{5}
+\endfoot
+\bottomrule
+\endlastfoot
+1 & 6.1 & CNN / Deep Learning is the family of 70.0\% of the 80 studies with an identifiable ML architecture. & \texttt{model\_family}: 56 of 80; Traditional ML 22, computer vision pipelines 2. & Updated\\
+5 & 6.1 & 50 of the 88 eligible studies are from 2024, 2025 and 2026; every year from 2018 to 2026 has at least one study. & \texttt{year}: 1, 5, 9, 6, 7, 10, 15, 20, 15. The statements that 2023 is empty and that the series ends in 2025 were removed; 2026 is covered up to the update search of 27 November 2026. & Updated\\
+7, 10, 35 & 6.2, 7.1 & The six web-repository studies and the ranking of the five highest accuracies refer to the studies of the previous version; among the studies added, the highest values of D1 and D4 also come from web collections or public sets (99.99\% and 99.8\%). & New table of the 55 added studies with metrics (label \texttt{tab9b} in the manuscript), built from \texttt{key\_metric} and \texttt{partition\_unit} of \texttt{data/extraction\_update.csv}. & Scoped\\
+14, 38 & 6.2, 7.1 & ACC in 71 of 77 studies with supervised metrics (92\%), Recall in 53, Precision in 40, F1 in 38, AUC in 35; eight studies report confidence intervals; balanced accuracy is stated for the previous version only. & Columns \texttt{acc}, \texttt{recall}, \texttt{precision}, \texttt{f1}, \texttt{auc} with \texttt{supervised\_metrics} = 1. Confidence intervals of the added studies located by keyword search of the full text; balanced accuracy not coded in the 58. & Updated\\
+17, 18 & 6.2, 7.1 & Kaggle autism collections are the main source of 21 of 88 studies; private datasets account for 61.4\%. & \texttt{dataset\_category}: Kaggle 21, public eye-tracking 5, FERAC 2, six categories with 1; private 54 of 88 (own clinical 33, clinical eye-tracking 17, robot therapy 3, own non-ASD 1). & Updated\\
+20 & 6.2, 6.3, 7.1 & Declared limitations: imbalance and sampling 37 of 88 (42.0\%), recording and annotation 14 (15.9\%), ecological 10 (11.4\%), interpretability 3 (3.4\%), stated as a lower bound. & \texttt{lim\_} columns. In the 58 added studies the flags come from a keyword search checked sentence by sentence, stricter than the directed reading of the 30; the manuscript states that the percentages are not comparable with the previous version. & Updated\\
+22 to 24 & 6.2 & MMAT judgements other than met: representativeness 53 of 88, confounding 64 of 88; five studies negative in both; 16 studies meet the five domains. & \texttt{mmat\_representativeness} and \texttt{mmat\_confounding}; N in both for the four of the previous version and Dantas and Nascimento (2022); Y in the five columns for the seven of the previous version and nine added studies. & Updated\\
+26, 27 & 6.3, 7.1 & Representation: facial or gaze descriptors 48 of 88, end-to-end learning 36, physiological signals 3, capture format 1; three further studies combine face or gaze with electrodermal activity or EEG. & \texttt{input\_group}; \texttt{data/input\_feature\_update.csv} for the 58 added studies. Five added studies were moved from descriptors to end-to-end learning after checking the full text. & Updated\\
+28, 32 & 6.3, 7.1 & None of the 88 studies meets the operational definition of session-to-session tracking; ten added studies record several sessions, phases or recordings per participant and none assesses test-retest reliability or responsiveness. & Supplementary Material S7 and \texttt{data/longitudinal\_update.csv} (seven dimensions for the ten studies). & Updated\\
+29 & 6.3 & The statements on error prioritisation, subgroup analysis and governance frameworks are limited to the 30 studies of the previous version. & These dimensions were not coded in the 58 added studies; the manuscript says so. & Scoped\\
+30 & 6.3 & Table of studies with verifiable data provenance: 17 of the previous version in the table and 34 added (D1 7, D2 11, D4 16) in S4 Section D; 51 of 88 in total. & \texttt{translational} = 1 in 51 (D1 15, D2 13, D4 23). & Updated\\
+33 & 7.1 & Primary evidence: 36 studies (D1 21, D2 15); D3 and D4 (52) are comparative context. & \texttt{domain}: D1 21, D2 15, D3 8, D4 44; \texttt{primary\_evidence} = 1 in 36. & Updated\\
+36 & 7.1 & The clinical-origin reference ranges are stated for the studies of the previous version; the ranges of the added studies are given in the new table. & Table \texttt{tab9b} of the manuscript. & Scoped\\
+41 & 7.1 & 81.8\% of the corpus is unimodal and 6 of 88 integrate three or more sources. & \texttt{fusion} in \texttt{data/input\_feature\_update.csv} for the 58 added studies (unimodal 49, bimodal 5, three or more 4) plus the 30 of the previous version (23, 5, 2). & Updated\\
+43 & 7.1 & Of the 80 ML studies, 11 declare a balancing technique and 63 omit the question; fixed split 37, K-fold 24, leave-one-out 15, no partition 6; 41 declare no hyperparameter strategy. & \texttt{data/development\_coding\_update.csv} for the 58 added studies plus the manuscript tables of the previous version. SMOTE is used by one added study. & Updated\\
+44 & 7.1 & No study identified in the coding quantifies the effect of balancing by a controlled comparison. & Not checked study by study in the 58 added; reworded from ``no study of the corpus''. & Scoped\\
+49 to 51 & 7.2 & SHAP and Grad-CAM are used by studies of the corpus, without a count; reinforcement learning is already explored by Li et al.\ (2019); audio-visual transformers and language-model agents by Zhao et al.\ (2025) and Liu et al.\ (2026). & Abstracts and coded \texttt{model} field of \texttt{data/extraction\_update.csv}. & Updated\\
+New & RQ6 & At least seven studies report a quantitative deployment metric; two report run-time memory, measured on a workstation. & Full texts of Said et al.\ (2026): 55 frames per second and 110 MB; Sujatha et al.\ (2026): 24 ms per image and 425 MB; Zhang et al.\ (2025): 94 ms. Coded \texttt{deployment} field for Dénes-Fazakas et al.\ (2026). Keyword search, not a complete reading of the 58. & Added\\
+New & RQ6 & Implementation evidence: no implementation 8, offline evaluation 62, prototype without deployment metrics 6, on-device measurement 0, evaluation with end users 12, longitudinal clinical validation 0. & \texttt{implementation\_level} of \texttt{data/extraction\_update.csv} plus the 30 of the previous version. & Added\\
+\end{longtable}}
+
+\textbf{Notes.}
+\begin{itemize}[itemsep=1pt,topsep=2pt,label={}]
+\item Section numbers follow the manuscript: 1, Introduction; 6.1 to 6.3, Discussion; 7.1 and 7.2, Conclusions and future research.
+\item Citation keys are those of the bibliography of the manuscript. Every citation added or replaced in this audit is named in the citations column of its row.
+\item On 13 November 2026 every citation group of the manuscript was sorted by reference number. In the running text and notes, groups that support a statement have at most two references; groups that enumerate every study of a stated set (for example, the studies of a domain) keep the complete list.
+\item Rows 29 and 34 were the last with a fit check pending; they were resolved on 15 November 2026 against the full texts of the cited studies.
+\end{itemize}
+\end{document}

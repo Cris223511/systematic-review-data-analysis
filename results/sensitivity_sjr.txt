@@ -1,0 +1,20 @@
+Sensitivity analysis: inclusion criterion CI(3) (SJR quartile) not applied
+Studies moved to contextual evidence only by CI(3) and added in this scenario: Sholikah et al. (2024), Sariyanidi et al. (2025), Rudovic et al. (2018), Rudovic et al. (2019), Dapogny et al. (2019), Akın-Bülbül et al. (2024)
+Translational relevance not coded for: Akın-Bülbül et al. (2024) (counted as 0)
+Longitudinal series across sessions in the added studies: 0
+Reports excluded in full text at CI(3) in V4.1 (remaining criteria not assessed), not coded and not added in this scenario: 29
+
+Indicator                                Corpus     No CI3  Change
+Eligible studies                             88         94      +6
+With identifiable ML architecture            80         86      +6
+With supervised metrics                      77         82      +5
+Primary evidence (D1 or D2)                  36         40      +4
+Translational relevance                      51         54      +3
+Domain D1                                    21         23      +2
+Domain D2                                    15         17      +2
+Domain D3                                     8          8      +0
+Domain D4                                    44         46      +2
+Model family: CNN / Deep Learning            56         59      +3
+Model family: Traditional ML                 22         24      +2
+Model family: Computer Vision pipelines       2          3      +1
+Dataset: Kaggle ASD collections              21         21      +0

@@ -1,0 +1,316 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\input{common.tex}
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{Supplementary Material S3}
+\fancyhead[R]{Castañeda Alban et al.}
+\fancyfoot[C]{\thepage}
+\newcommand{\dom}[2]{\textbf{#1} #2}
+\begin{document}
+{\large\bfseries Supplementary Material S3}\par\vspace{6pt}
+{\large\bfseries Documentary Sources of the Ethical and Clinical Quality Appraisal of the Datasets}\par\vspace{10pt}
+\ttitle
+\vspace{6pt}
+
+\section*{1. Purpose and procedure}
+This document supports the table of ethical and clinical quality appraisal of the datasets in the manuscript (Section 2.6), providing the primary documentary source of each judgement. The instrument of eight domains is operationally defined in Section 2.6 of the manuscript.
+
+Two reviewers independently appraised the primary documentation of each dataset (descriptive publication, official repository page, published licence terms or cohort article). Discrepancies were resolved through structured discussion. Where the available documentation derived from works that reused the dataset and not from a primary publication, the domain was judged P (partial) and this is stated accordingly.
+
+In V3.6 the appraisal of ALSPAC was removed, because the only study that used it (Reed et al., 2021) no longer belongs to the eligible corpus, and the SSBD and web video sources used by Kurian and Tripathi (2024) were added. JEMImE remains appraised, as does ABIDE, although the only study that uses it, Dapogny et al. (2019), was moved to contextual evidence in V3.6 by the audit of criterion CI(3). Datasets created by the authors of each study and not publicly released (own clinical recordings) are described in Supplementary Materials S4 and S5 and are not appraised here.
+
+\textbf{Scale:} Y = satisfied with verifiable primary documentation; P = partial or documented only by third parties; N = not satisfied; N/A = not applicable (the dataset does not declare an ASD population); ND = not determinable from the public documentation.
+
+\section*{2. Kaggle datasets on childhood autism}
+Includes Autistic Children Facial Data Set (user imrankhan77), autism-image-data (user cihan063) and Autistic Children Emotions (attributed to F. M. Talaat).
+
+\dom{D1}{Provenance (N). The original dataset was created by downloading photographs of children from sites dedicated to autism, together with a control set of images collected from the internet. The origin of each individual sample is not traceable: it is not possible to confirm the diagnostic status of any child represented. According to a comment by its creator posted on 10 May 2022, Kaggle withdrew the original dataset for violation of its terms of service.}
+
+\dom{D2}{Consent (N). The retraction notes of PLOS ONE (26 December 2025) state that the consent of legal guardians for the distribution of the images in a public dataset or for their use in academic research is not on record, nor is any ethics committee approval documented.}
+
+\dom{D3}{Diagnostic verification (N). The retraction notes of Scientific Reports indicate that the internet images were collected without documented clinical history or confirmation of an actual ASD diagnosis. The labels are inferred from the web source of the image.}
+
+\dom{D4}{Demographics (N). No metadata on age, sex, ethnicity or geographic origin.}
+
+\dom{D5}{Licence (N). No verifiable declared licence; the original dataset was withdrawn from the platform.}
+
+\dom{D6}{Identification risk (N). Identifiable faces of minors without any de-identification.}
+
+\dom{D7}{Subject separation (N). No subject identifiers.}
+
+\dom{D8}{Clinical applicability (N). None.}
+
+\textbf{Sources:} official retraction notes of PLOS ONE (DOI 10.1371/journal.pone.0340338), of Scientific Reports for the studies documented in Section 2.7 of the manuscript, and of Healthcare Technology Letters (\textit{Healthc Technol Lett} 2026;13(1):e70095, DOI 10.1049/htl2.70095) for Ahmad et al. (2024), equally documented in Section 2.7.
+
+\section*{3. FER-2013}
+\dom{D1}{(P). Created by P.-L. Carrier and A. Courville for the ICML 2013 Workshop on Challenges in Representation Learning. Described in Goodfellow et al. (2013), \textit{Neural Networks} 64:59--63 (2015). Images retrieved through Google Image Search using 184 emotion terms; cropped to 48\,×\,48 pixels in greyscale. A descriptive publication exists, but the origin of each individual sample is not traceable.}
+
+\dom{D2}{(N). No consent or ethical approval; collection through search engines.}
+
+\dom{D3}{(N/A). Does not declare an ASD population.}
+
+\dom{D4}{(N). No demographic metadata.}
+
+\dom{D5}{(N). Distributed through the Kaggle competition without a formally declared licence; requires verification per replica.}
+
+\dom{D6}{(N). No formal de-identification.}
+
+\dom{D7}{(N). No subject identifiers.}
+
+\dom{D8}{(N). General non-ASD population; requires domain transfer.}
+
+\textbf{Source:} Goodfellow, I. J., et al. (2015). Challenges in representation learning: A report on three machine learning contests. \textit{Neural Networks}, 64, 59--63.
+
+\section*{4. FERAC}
+\dom{D1}{(P). 770 images of children's faces. The available documentation derives from works that reused the dataset, not from a primary publication. Those works describe it as a modification of a previous dataset hosted on Kaggle, produced in collaboration with clinical personnel from an autism development centre.}
+
+\dom{D2}{(ND). No mention of parental consent or of ethics committee approval appears in the available documentation, which derives entirely from third-party works. The absence of any primary source means the criterion cannot be verified in either direction, which is why it is judged not determinable rather than not satisfied.}
+
+\dom{D3}{(ND). No standardised diagnostic instrument is identified.}
+
+\dom{D4}{(P). The distribution by emotional class is documented, but not the demographic composition.}
+
+\dom{D5}{(ND). Described as an open-access resource, without a specific licence cited.}
+
+\dom{D6}{(N). Images of minors without de-identification.}
+
+\dom{D7}{(ND). Not documented.}
+
+\dom{D8}{(P). Population declared as ASD, but without primary diagnostic verification.}
+
+\textbf{Source:} Radočaj, P., \& Martinović, G. (2025). \textit{Applied Sciences}, 15(17), 9555, which describes the provenance of the dataset.
+
+\section*{5. CK+ (Extended Cohn-Kanade)}
+\dom{D1}{(Y). Lucey et al. (2010), \textit{IEEE CVPRW}. 593 sequences from 123 adult subjects aged 18 to 50, collected in a laboratory under an instructed protocol.}
+
+\dom{D2}{(P). Laboratory collection with adult volunteer participants; the details of the consent form are not set out in the publication.}
+
+\dom{D3}{(N/A). Adult population without ASD.}
+
+\dom{D4}{(Y). Documented: 18--50 years, 69\% women, 81\% Euro-American, 13\% Afro-American, 6\% other groups.}
+
+\dom{D5}{(Y). Signed use agreement. Restricted to non-commercial research; expressly prohibits providing any portion of the dataset to third parties.}
+
+\dom{D6}{(N). Identifiable adult faces without anonymisation.}
+
+\dom{D7}{(Y). 123 subject identifiers; supports cross-validation leaving one subject out.}
+
+\dom{D8}{(N). Adult population; requires domain transfer.}
+
+\textbf{Sources:} Lucey, P., et al. (2010). The Extended Cohn-Kanade Dataset (CK+). \textit{IEEE CVPRW}. Use agreement published by the team responsible for the dataset.
+
+\section*{6. CAFE (Child Affective Facial Expression set)}
+\dom{D1}{(Y). LoBue \& Thrasher, Rutgers University. Validation published in \textit{Frontiers in Psychology} 5:1532 (2015). Children aged 2 to 8 in a laboratory under an imitation paradigm. Deposit documented in Databrary.}
+
+\dom{D2}{(Y). Laboratory collection with minors; distribution requires guardian authorisation and institutional mediation.}
+
+\dom{D3}{(N/A). Typically developing children.}
+
+\dom{D4}{(Y). Documented: 154 children; 90 female and 64 male; 27 Afro-American, 16 Asian, 77 Caucasian, 23 Latino, 11 South Asian. Racial bias relative to the general population declared.}
+
+\dom{D5}{(Y). Access through Databrary; requires registration and authorisation as an accredited researcher.}
+
+\dom{D6}{(P). Images of minors without anonymisation, but restricted access mitigates distribution.}
+
+\dom{D7}{(Y). 154 children identifiable as subjects.}
+
+\dom{D8}{(N). Typically developing population; useful as a control, requires domain transfer.}
+
+\textbf{Sources:} LoBue, V., \& Thrasher, C. (2015). \textit{Frontiers in Psychology}, 5, 1532. Registration in Databrary, DOI 10.17910/B7301K.
+
+\section*{7. DREAM}
+\dom{D1}{(Y). Billing et al. (2020), \textit{PLOS ONE}, DOI 10.1371/journal.pone.0236939. EU-FP7 DREAM project. 61 children with ASD; 3,121 robot-assisted therapy sessions and 306 hours recorded at Babeş-Bolyai University, Cluj-Napoca.}
+
+\dom{D2}{(Y). Consent letter signed by at least one parent before the start of the study. Ethical approval from the Scientific Council of Babeş-Bolyai University, registration no. 30664 (10 February 2017). Trial pre-registered at ClinicalTrials.gov, NCT03323931.}
+
+\dom{D3}{(Y). Diagnosis appraised through ADOS, with initial scores between 7 and 20; the ADOS metadata are included in the database.}
+
+\dom{D4}{(Y). Documented: 61 children aged approximately 3 to 6, with age, gender and diagnostic variables.}
+
+\dom{D5}{(Y). Openly accessible through the Swedish National Data Service under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0), DOI 10.5878/17p8-6k13.}
+
+\dom{D6}{(Y). The open publication does not include video recordings or personal information; only three-dimensional processed and anonymised data.}
+
+\dom{D7}{(Y). 61 subjects identified with their respective sessions.}
+
+\dom{D8}{(P). Paediatric ASD population in a therapeutic context, but the open publication contains three-dimensional behavioural data and not facial images. Facial expressiveness monitoring would require access to the unpublished video recordings.}
+
+\textbf{Sources:} Billing, E., et al. (2020). The DREAM Dataset. \textit{PLOS ONE}, 15(8), e0236939. Dataset record in the Swedish National Data Service, DOI 10.5878/17p8-6k13.
+
+\section*{8. ABIDE (Autism Brain Imaging Data Exchange)}
+\dom{D1}{(Y). ABIDE I: Di Martino et al. (2014), \textit{Molecular Psychiatry}, 19(6), 659--667; 17 sites, 1,112 datasets. ABIDE II: Di Martino et al. (2017), \textit{Scientific Data}; 19 sites, 1,114 datasets.}
+
+\dom{D2}{(Y). Each site confirms approval from its local ethics committee both for the initial collection and for the diffusion of the de-identified version. Written informed consent obtained at all sites.}
+
+\dom{D3}{(P). Variable by site: clinical judgement, ADOS or ADI-R, or a combination of both. Diagnostic information is included in the phenotypic data, but the procedure is not homogeneous across sites.}
+
+\dom{D4}{(Y). Documented: age, sex, intelligence quotient and diagnosis. Male predominance declared explicitly.}
+
+\dom{D5}{(Y). Distributed under the protocols of the 1000 Functional Connectomes Project and INDI, in accordance with health privacy regulations.}
+
+\dom{D6}{(Y). Anonymisation with removal of identifiers, including suppression of facial information from the structural images.}
+
+\dom{D7}{(Y). Subject-level identifier; longitudinal data retain the original identifiers.}
+
+\dom{D8}{(N). Neuroimaging, not facial images. Not applicable to facial emotional expressiveness monitoring.}
+
+\textbf{Sources:} Di Martino, A., et al. (2014). \textit{Molecular Psychiatry}, 19(6), 659--667. Di Martino, A., et al. (2017). \textit{Scientific Data}, 4, 170010.
+
+\section*{9. AffectNet}
+\dom{D1}{(P). Mollahosseini, Hasani \& Mahoor, \textit{IEEE Transactions on Affective Computing}, 10(1), 2019. More than one million images collected through three search engines with 1,250 emotion terms in six languages. A descriptive publication exists, but the individual origin is not traceable.}
+
+\dom{D2}{(N). No consent; collection through search engines.}
+
+\dom{D3}{(N/A). Does not declare an ASD population.}
+
+\dom{D4}{(P). The original dataset has no demographic metadata; a subsequent extension adds automatically estimated demographic attributes. Class imbalance declared.}
+
+\dom{D5}{(Y). Academic licence agreement; access restricted to principal investigators or laboratory heads.}
+
+\dom{D6}{(N). Identifiable faces without anonymisation; may include unidentified minors.}
+
+\dom{D7}{(N). No subject identifiers.}
+
+\dom{D8}{(N). General population; requires domain transfer.}
+
+\textbf{Source:} Mollahosseini, A., Hasani, B., \& Mahoor, M. H. (2019). AffectNet. \textit{IEEE Transactions on Affective Computing}, 10(1), 18--31.
+
+\section*{10. JEMImE}
+\dom{D1}{(Y). ANR CONTINT project no. ANR-13-CORD-0004. Documented in Dapogny et al. (2019), \textit{Frontiers in Computer Science}, and Grossard et al. (2018), \textit{Frontiers in Psychology}, 9, 446. 157 typically developing children aged 6 to 11, recruited in two French public schools (Paris and Nice) between January 2015 and January 2016. Grossard et al. (2018) report 3,875 recorded videos; Dapogny et al. (2019) report 3,768 videos (24 per child) in the version used for their experiments. No children with ASD participated; Grossard et al. (2018) state that the protocol is intended to be proposed to children with ASD in future work.}
+
+\dom{D2}{(Y). Written consent obtained from parents and children before inclusion. Ethics committee approval under reference 15-HPNCL-02.}
+
+\dom{D3}{(N/A). Typically developing children only; no ASD population.}
+
+\dom{D4}{(Y). Documented: 157 children aged 6 to 11 years, 52\% male; origin 77.1\% Caucasian, 8.3\% African, 7\% Asian, 7\% Maghrebi. Geographic bias between the two centres declared.}
+
+\dom{D5}{(ND). The associated publications are open access, but the access conditions to the video dataset are not publicly declared.}
+
+\dom{D6}{(P). Video of minors' faces without anonymisation; access mediated by the project.}
+
+\dom{D7}{(Y). 157 children identifiable as subjects, with multiple videos each.}
+
+\dom{D8}{(P). Built explicitly to train children to produce facial expressions appropriate to the social context, within a project aimed at children with ASD, and recorded in the paediatric age range of interest. It contains no children with ASD, so applying it to ASD therapeutic monitoring requires domain transfer.}
+
+\textbf{Sources:} Dapogny, A., et al. (2019). \textit{Frontiers in Computer Science}, 1, 5. Grossard, C., et al. (2018). \textit{Frontiers in Psychology}, 9, 446.
+
+\section*{11. SSBD (Self-Stimulatory Behaviours Dataset) and web videos}
+Used by Kurian and Tripathi (2024), who combine SSBD with additional videos of children collected from YouTube.
+
+\dom{D1}{(P). Rajagopalan, Dhall \& Goecke (2013), \textit{IEEE ICCV Workshops}, 755--761. 75 videos of about 90 seconds showing three self-stimulatory behaviours (arm flapping, head banging, spinning), collected from videos posted by parents or caregivers on public websites; a later extension of the dataset states that the source websites include YouTube. A descriptive publication exists, but the origin of each individual video is not traceable. The additional YouTube videos of Kurian and Tripathi (2024) have no descriptive publication of their own.}
+
+\dom{D2}{(N). Collection from publicly posted videos; no consent of legal guardians or ethics committee approval for research use is documented in the consulted descriptions.}
+
+\dom{D3}{(ND). No clinical verification of the diagnosis of the children is reported in the consulted descriptions; the labels refer to the behaviour shown in each video.}
+
+\dom{D4}{(ND). No demographic metadata reported in the consulted descriptions.}
+
+\dom{D5}{(ND). No licence is declared in the consulted descriptions; the later extension requires users to accept the licences stated in its repositories.}
+
+\dom{D6}{(N). Identifiable videos of minors without de-identification.}
+
+\dom{D7}{(ND). Not documented.}
+
+\dom{D8}{(P). Paediatric content labelled as autism-related, but annotated for motor behaviours and not for facial emotion, and without verified diagnosis.}
+
+\textbf{Sources:} Rajagopalan, S. S., Dhall, A., \& Goecke, R. (2013). Self-Stimulatory Behaviours in the Wild for Autism Diagnosis. \textit{Proceedings of the IEEE International Conference on Computer Vision Workshops}, 755--761 (abstract and publisher page; the full text could not be retrieved). SSBD+ extension, arXiv:2311.15072. Appraisal added in V3.6 by one reviewer and reviewed by the second, as declared by the authors on 30 November 2026.
+
+\section*{12. Generic facial expression datasets on Kaggle}
+Heterogeneous category of facial expression recognition datasets hosted on Kaggle, distinct from FER-2013 and from the autism datasets. They score N in D1, D2, D4, D6, D7 and D8, and ND in D5, as they typically correspond to republications or aggregations of pre-existing datasets without documentation of provenance, without declared consent, without subject identifiers and with licence labels varying between replicas. D3 is N/A for not declaring an ASD population.
+
+\section*{13. Interpretive precisions on selected domain judgements}
+Three datasets receive judgements whose interpretation is not self-evident from the summary table in the manuscript. They are consolidated here, with cross-reference to the per-dataset entries above.
+
+\textbf{DREAM, P in D8.} The dataset satisfies every other domain with verifiable primary documentation, including diagnostic verification through ADOS and documented parental consent, and it is the most robust public resource identified in this corpus. Its D8 judgement is nonetheless partial because the openly released component contains three-dimensional behavioural data on gaze, head pose and body movement recorded by the robot's sensors, and not facial images. Applying it to facial expressiveness monitoring would require access to the session video recordings, which are not part of the public release. The judgement therefore reflects a limitation of the released modality, not of the dataset's ethical or clinical quality.
+
+\textbf{ABIDE, N in D8.} The dataset consists of structural and functional magnetic resonance neuroimaging together with phenotypic metadata. It contains no facial images of any kind, and the anatomical scans are subject to defacing precisely to prevent facial reconstruction. It is therefore not reusable for facial expressiveness monitoring under any procedure, which is what the N judgement records. Its remaining domains score favourably; it is included in the appraisal because it is employed by a study documented as contextual evidence (Xu \& Ju, 2023), not by a study of the eligible corpus.
+
+\textbf{FERAC, P or ND across most domains.} The pattern of judgements for this dataset differs in kind from the others. Whereas a dataset such as Kaggle ASD scores N because its documentation establishes that the criteria are not met, FERAC scores P or ND because no primary publication of the dataset exists against which any criterion can be verified. Its entire available documentation derives from the works that reused it, which describe it as a modification of a pre-existing Kaggle collection. Parental consent, diagnostic validation and licence terms are consequently not independently verifiable in either direction. This is the reason the manuscript places FERAC in an intermediate provenance category rather than among the datasets with fully verifiable origin, as developed in Section 4.4 of the manuscript.
+
+\section*{14. Warning on licence verification}
+The licence label on the Kaggle page corresponding to FERAC could not be verified through automated consultation and is therefore judged ND; it must be inspected manually before any reuse. The childhood autism emotion datasets are judged N in this domain on different grounds: the original collection was withdrawn from the platform for violation of its terms of service, so no declared licence subsists to be verified. In neither case should a permissive licence be presumed in the absence of an explicit declaration.
+
+\clearpage
+\section*{15. Data sources of the 58 studies added in V4.1}
+\sloppy
+The eligible corpus of V4.1 has 88 studies. The table lists the data source of each of the 58 studies added by the retrospective re-screening and the update search, as recorded in \texttt{data/extraction\_update.csv} and \texttt{data/extraction\_master.csv}. The coding of these 58 studies is an extraction made with an AI tool (Claude, Anthropic) from the full text (57 studies) or the abstract (Farhah, 2024, whose journal server did not respond), recorded in \texttt{data/extraction\_update.csv}; it was verified by two authors against the full texts on 30 November 2026, with the tool's value in view (\texttt{data/verification\_coding\_authors.csv}). The domain appraisal of Sections 2 to 12 was not repeated for sources that appear only in these studies. In the 88 studies the categories are: Own clinical data 33; Kaggle ASD collections 21; Clinical eye-tracking 17; Public eye-tracking datasets 5; Robot therapy data 3; FERAC 2; CAFE 1; DREAM 1; Web videos (SSBD and YouTube) 1; Own non-ASD training data 1; FER-2013 1; Public FER datasets (CK+, FER-2013, RAF-DB, MMI) 1; Multimodal Autism Dataset (public) 1.
+
+{\footnotesize
+\begin{longtable}{r>{\raggedright\arraybackslash}p{2.2cm}>{\raggedright\arraybackslash}p{2.4cm}>{\raggedright\arraybackslash}p{2.1cm}>{\raggedright\arraybackslash}p{3.5cm}>{\raggedright\arraybackslash}p{2.4cm}}
+\toprule
+\textbf{\#} & \textbf{Study} & \textbf{Dataset category} & \textbf{Kaggle collection} & \textbf{Sample} & \textbf{Ethics and consent}\\
+\midrule
+\endfirsthead
+\multicolumn{6}{l}{\textit{(Continued from previous page)}}\\
+\toprule
+\textbf{\#} & \textbf{Study} & \textbf{Dataset category} & \textbf{Kaggle collection} & \textbf{Sample} & \textbf{Ethics and consent}\\
+\midrule
+\endhead
+\multicolumn{6}{r}{\textit{(Continues on next page)}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+65 & Zhang et al. (2025) & Clinical eye-tracking & No & 153 children 3-10 years analysed (45 ASD, 38 ADHD, 32 SLD, 58 TD planned) & Ethics approval\\
+69 & Chong et al. (2020) & Clinical eye-tracking & No & 103 subjects (57 ASD) 18-60 months for training; extra ASD group 5-13 years & IRB and written consent\\
+74 & Banire et al. (2024) & Clinical eye-tracking & No & 20 ASD and 26 TD, 7-11 years (same cohort as WOS-0038) & Not extracted\\
+76 & Jiang et al. (2020) & Clinical eye-tracking & No & 60 participants 12-13 years mean (13 ASD, 8 ASD+ADHD, 3 ADHD, 36 TD) & IRB approved\\
+77 & Chen et al. (2025) & Clinical eye-tracking & No & Children with ASD and TD about 4 years (own VR set) plus Saliency4ASD & Ethics approval and parental consent\\
+87 & Zhou et al. (2024) & Clinical eye-tracking & No & Children with ASD and TD (Sichuan Guangyuan Mental Health Center) & Ethics approval\\
+92 & Iwauchi et al. (2023) & Clinical eye-tracking & No & Children and adults with ASD, schizophrenia and controls & Ethics approval\\
+94 & Liao et al. (2022) & Clinical eye-tracking & No & 40 ASD and 40 TD children 3-6 years & Ethics approval\\
+96 & Alcañíz et al. (2022) & Clinical eye-tracking & No & 55 children 4-7 years (35 autistic, 20 TD) & Signed informed consent\\
+99 & Chen et al. (2020) & Clinical eye-tracking & No & 50 ASD and 50 TD children 3-6 years & IRB approval and consent\\
+109 & Zhang et al. (2026) & Clinical eye-tracking & No & 44 children 4-7 years (18 ASD, 26 TD) & Guardian consent\\
+110 & Fernández-Lanvin et al. (2023) & Clinical eye-tracking & No & 122 toddlers under 24 months (61 ASD matched to 61 TD) & IRB approved\\
+60 & Said et al. (2026) & FERAC & Yes & FERAC dataset, 770 images of autistic children's facial emotions (Kaggle-derived); ages not reported & Public dataset described as ethically documented\\
+53 & Talaat (2023) & Kaggle ASD collections & Yes & Author's Kaggle set of autistic children's emotion images (758 train, 72 test); ages not stated & Not reported\\
+54 & Abirami et al. (2023) & Kaggle ASD collections & Yes & Kaggle images (304 ASD, 390 non-ASD) and real-time ASD children & Not reported\\
+61 & Sujatha and Bharamagoudra (2026) & Kaggle ASD collections & Yes & Kaggle Autistic Children Emotions (Talaat), AffectNet and Young AffectNet HQ & Public datasets\\
+66 & Alhakbani (2024) & Kaggle ASD collections & Yes & Kaggle images of children with ASD aged 2-14 (1,333 images) & Not reported\\
+82 & Joe (2024) & Kaggle ASD collections & Yes & Kaggle 'Detect Autism' facial images of children & Not reported\\
+83 & Farhah (2024) & Kaggle ASD collections & Yes & Kaggle dataset of 2,940 facial images of children & Not accessed\\
+84 & Melinda et al. (2024) & Kaggle ASD collections & Probable & 2,840 open-source facial images of children (ASD and non-ASD) & Not reported\\
+85 & Sarwani et al. (2024) & Kaggle ASD collections & Yes & Autistic Children Facial Dataset (Kaggle) & Not reported\\
+86 & Rashid and Alam (2024) & Kaggle ASD collections & Yes & Kaggle 3,014 facial images of children 2-14 & Not reported\\
+89 & Awaji et al. (2023) & Kaggle ASD collections & Yes & Kaggle Autism\_Image\_Data, children 2-12 & Consent not applicable\\
+90 & Gaddala et al. (2023) & Kaggle ASD collections & Yes & Kaggle web-scraped facial images of children & Not reported\\
+93 & Derbali et al. (2023) & Kaggle ASD collections & Yes & Kaggle 2,536 facial images of autistic and TD children (3-10 years) & Consent not applicable\\
+95 & Saranya and Anandan (2022) & Kaggle ASD collections & Yes & AffectNet and Kaggle Autistic Facial Dataset 2020 & Not reported\\
+102 & Xing and Ding (2026) & Kaggle ASD collections & Yes & Kaggle Autistic Children Facial Image Dataset (2,936 images; 1,468 autistic and 1,468 non-autistic) & IRB not required (public data)\\
+103 & Khurana and Singh (2026) & Kaggle ASD collections & Yes & Kaggle children facial dataset (about 2,940 images) & Not reported\\
+104 & Dénes-Fazakas et al. (2026) & Kaggle ASD collections & Yes & Public video datasets ComplexVideos (100 subjects, ASD and TD) and KinectStickman; Kaggle face images (Talaat; autistic children facial image dataset); ages not reported & IRB not applicable\\
+107 & Poornima and Elakya (2026) & Multimodal Autism Dataset (public) & Probable & Multimodal Autism Dataset: about 1,500 facial images and 1,500 audio samples (ASD vs non-ASD); ages not reported & Not extracted\\
+52 & Kothare et al. (2025) & Own clinical data & No & 40 ASD (mean 12.5) and 21 NT (mean 12.52) & IRB, consent and assent\\
+56 & Grossard et al. (2020) & Own clinical data & No & 36 children with ASD and 157 TD (6-11 years) & Written consent\\
+57 & Rusli et al. (2020) & Own clinical data & No & Autistic children 5-6 years with TD baseline 5-9 years & Consent\\
+58 & Jarraya et al. (2020) & Own clinical data & No & Autistic children in meltdown crisis (MeltdownCrisis video dataset) & Not extracted\\
+59 & Leo et al. (2019) & Own clinical data & No & 17 children with ASD 6-13 years and 10 TD 26-35 months & Ethics committee approval and parental consent\\
+62 & Kausch et al. (2026) & Own clinical data & No & 42 children 7 months to 3 years (18 diagnosed ASD, 24 at familial risk); 154 images & Not extracted\\
+63 & Faria and Ayrosa (2025) & Own clinical data & No & 40 children 6-10 (25 with ADHD and 15 with ASD) & GDPR and institutional guidelines\\
+64 & Zhao et al. (2025) & Own clinical data & No & Home videos of autistic children coded with FOS-R-III (counts in tables) & Ethics approval\\
+68 & Prakash et al. (2023) & Own clinical data & No & 300 videos of children with ASD aged 1-5 & Ethics approval\\
+70 & Li et al. (2019) & Own clinical data & No & 11 children with autism & Ethical considerations section\\
+71 & Yankowitz et al. (2026) & Own clinical data & No & 380 adolescents 12-18 years (130 autistic); face-to-face sample 5-52 years in supplement & IRB, written consent and assent\\
+73 & Banire et al. (2021) & Own clinical data & No & 20 ASD and 26 TD, 7-11 years & Informed consent\\
+75 & Nag et al. (2020) & Own clinical data & No & 16 ASD (mean 12.1) and 17 controls, 6-17 years & IRB and written consent\\
+78 & Andryani et al. (2025) & Own clinical data & No & 17 children (9 girls, 8 boys); 4,120 thermal facial images (2,100 autistic, 2,020 TD) & Data from a prior Universitas Syiah Kuala project (My Hope School)\\
+81 & Ran et al. (2024) & Own clinical data & No & 187 children (92 ASD 20-60 months, mean 33.4; 95 TD) ACFD dataset & Ethics approval and guardian consent\\
+91 & Babu et al. (2023) & Own clinical data & No & 40 toddlers with ASD and 396 TD, 17-36 months & Consent\\
+97 & Lu and Perkowski (2021) & Own clinical data & No & Clinically diagnosed children 2-12 (Elim Autism Rehabilitation Center) and TD & Family consent\\
+100 & Liu et al. (2026) & Own clinical data & No & 95 children (71 ASD, 24 TD), mean age about 2 years & IRB approved\\
+105 & Kamal et al. (2026) & Own clinical data & No & 458 children 2-12 years (ASD, other NDD, NT) in USA and Qatar & IRB and parental consent\\
+106 & Du et al. (2026) & Own clinical data & No & 184 naturalistic video sessions from 99 children with ASD and 85 TD (3-10 years) & Ethics approval, parental consent and child assent\\
+108 & Kay{\i}\c{s} et al. (2026) & Own clinical data & No & 29 children with ASD and 27 without, 17-36 months & Ethics committee approval (Zonguldak)\\
+55 & Dantas and Nascimento (2022) & Public FER datasets (CK+, FER-2013, RAF-DB, MMI) & No & 8 children with ASD 6-12 years & Ethics committee approval\\
+72 & Alrowithi et al. (2026) & Public eye-tracking datasets & Yes (eye-tracking dataset) & Kaggle Eye Tracking Autism dataset: 29 ASD and 30 TD, 2.7-12.3 years & IRB waived (public data)\\
+79 & Al-Adhaileh et al. (2025) & Public eye-tracking datasets & No & Public eye-tracking dataset: 29 ASD and 30 TD children (59 school-age) & Public data\\
+80 & Colonnese et al. (2024) & Public eye-tracking datasets & No & Saliency4ASD and Tobii T120 dataset of 14 ASD and 14 TD children & IRB not applicable\\
+88 & Cheekaty and Muneeswari (2024) & Public eye-tracking datasets & No & Public eye-tracking scanpath image dataset of children & Not reported\\
+101 & Ahmed et al. (2026) & Public eye-tracking datasets & No & Public eye-tracking dataset: 29 ASD and 30 TD children & Public data\\
+67 & Al-Nafjan et al. (2023) & Robot therapy data & No & 5 Arabic-speaking autistic children 4-11 (ADOS-2) & Ethics review\\
+\end{longtable}
+}
+
+\end{document}

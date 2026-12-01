@@ -1,0 +1,89 @@
+record_id,study,cite_key,domain,source,verification
+SCO-0022,Johnson et al. (2025),Johnson2025,D1,V3.6 corpus,As in V3.6
+SCO-0930,He et al. (2019),He2019,D3,V3.6 corpus,As in V3.6
+SCO-0681,Lecciso et al. (2021),Lecciso2021,D2,V3.6 corpus,As in V3.6
+SCO-0050,Shaik et al. (2025),Shaik2025,D4,V3.6 corpus,As in V3.6
+SCO-0064,Radočaj and Martinović (2025),Radocaj2025,D1,V3.6 corpus,As in V3.6
+SCO-0584,Washington et al. (2022),Washington2022,D1,V3.6 corpus,As in V3.6
+IEEE-0008,Hassan et al. (2025),Hassan2025,D4,V3.6 corpus,As in V3.6
+SCO-0078,Alam et al. (2025),Alam2025,D4,V3.6 corpus,As in V3.6
+WOS-0684,Hwang et al. (2024),Hwang2024,D4,V3.6 corpus,As in V3.6
+SCO-0063,Aljbori et al. (2025),Aljbori2025,D1,V3.6 corpus,As in V3.6
+SCO-0119,Vedantham et al. (2025),Vedantham2025,D4,V3.6 corpus,As in V3.6
+SCO-0235,Hosney et al. (2024),Hosney2024,D4,V3.6 corpus,As in V3.6
+WOS-0157,Leo et al. (2018),Leo2018,D1,V3.6 corpus,As in V3.6
+SCO-0012,Kiejdo et al. (2025),Kiejdo2025,D1,V3.6 corpus,As in V3.6
+SCO-0113,Wang et al. (2025),Wang2025,D1,V3.6 corpus,As in V3.6
+SCO-0137,Kurian and Tripathi (2024),Kurian2024,D1,V3.6 corpus,As in V3.6
+SCO-0021,Manelis-Baram et al. (2025),ManelisBaram2025,D1,V3.6 corpus,As in V3.6
+SCO-0210,Chen et al. (2024),Chen2024,D4,V3.6 corpus,As in V3.6
+SCO-0550,Shi et al. (2022),Shi2022,D2,V3.6 corpus,As in V3.6
+SCO-0659,Silva et al. (2021),Silva2021,D2,V3.6 corpus,As in V3.6
+SCO-0710,Alvari et al. (2021),Alvari2021,D4,V3.6 corpus,As in V3.6
+SCO-0717,Carpenter et al. (2020),Carpenter2020,D4,V3.6 corpus,As in V3.6
+WOS-0254,Pliska et al. (2025),Pliska2025,D4,V3.6 corpus,As in V3.6
+SCO-0898,Voss et al. (2019),Voss2019,D3,V3.6 corpus,As in V3.6
+SCO-0087,Fan et al. (2025),Fan2025,D3,V3.6 corpus,As in V3.6
+SCO-0162,Wall et al. (2025),Wall2025,D3,V3.6 corpus,As in V3.6
+SCO-0657,Carter Leno et al. (2020),CarterLeno2020,D3,V3.6 corpus,As in V3.6
+SCO-0895,Kalantarian et al. (2019),Kalantarian2019,D1,V3.6 corpus,As in V3.6
+IEEE-0014,Han et al. (2022),Han2022,D4,V3.6 corpus,As in V3.6
+WOS-0611,Bochet et al. (2021),Bochet2021,D3,V3.6 corpus,As in V3.6
+SCO-0117,Kothare et al. (2025),Kothare2025,D1,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0426,Talaat (2023),Talaat2023,D1,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0509,Abirami et al. (2023),Abirami2023,D1,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0626,Dantas and Nascimento (2022),Dantas2022,D1,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0833,Grossard et al. (2020),Grossard2020,D1,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0842,Rusli et al. (2020),Rusli2020,D1,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0847,Jarraya et al. (2020),Jarraya2020,D1,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0873,Leo et al. (2019),Leo2019,D1,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+UPD-0045,Said et al. (2026),Said2026,D1,Update search V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+UPD-0090,Sujatha and Bharamagoudra (2026),Sujatha2026,D1,Update search V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+UPD-0139,Kausch et al. (2026),Kausch2026,D1,Update search V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0077,Faria and Ayrosa (2025),Faria2025,D2,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0128,Zhao et al. (2025),Zhao2025,D2,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0139,Zhang et al. (2025),Zhang2025,D2,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0331,Alhakbani (2024),Alhakbani2024,D2,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0409,Al-Nafjan et al. (2023),AlNafjan2023,D2,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0498,Prakash et al. (2023),Prakash2023,D2,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0747,Chong et al. (2020),Chong2020,D2,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0882,Li et al. (2019),Li2019,D2,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+UPD-0069,Yankowitz et al. (2026),Yankowitz2026,D2,Update search V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+UPD-0170,Alrowithi et al. (2026),Alrowithi2026,D2,Update search V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+WOS-0038,Banire et al. (2021),Banire2021,D2,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+WOS-0166,Banire et al. (2024),Banire2024,D2,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0823,Nag et al. (2020),Nag2020,D3,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+UPD-0318,Jiang et al. (2020),Jiang2020,D3,Update search V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0015,Chen et al. (2025),Chen2025,D4,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0090,Andryani et al. (2025),Andryani2025,D4,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0149,Al-Adhaileh et al. (2025),AlAdhaileh2025,D4,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0188,Colonnese et al. (2024),Colonnese2024,D4,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0189,Ran et al. (2024),Ran2024,D4,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0283,Joe (2024),Joe2024,D4,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0316,Farhah (2024),Farhah2024,D4,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0318,Melinda et al. (2024),Melinda2024,D4,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0320,Sarwani et al. (2024),Sarwani2024,D4,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0334,Rashid and Alam (2024),Rashid2024,D4,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0341,Zhou et al. (2024),Zhou2024,D4,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0342,Cheekaty and Muneeswari (2024),Cheekaty2024,D4,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0400,Awaji et al. (2023),Awaji2023,D4,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0422,Gaddala et al. (2023),Gaddala2023,D4,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0444,Babu et al. (2023),Babu2023,D4,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0502,Iwauchi et al. (2023),Iwauchi2023,D4,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0503,Derbali et al. (2023),Derbali2023,D4,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0621,Liao et al. (2022),Liao2022,D4,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0622,Saranya and Anandan (2022),Saranya2022,D4,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0630,Alcañíz et al. (2022),Alcaniz2022,D4,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0650,Lu and Perkowski (2021),Lu2021,D4,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+SCO-0773,Chen et al. (2020),Chen2020,D4,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+UPD-0002,Liu et al. (2026),Liu2026,D4,Update search V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+UPD-0016,Ahmed et al. (2026),Ahmed2026,D4,Update search V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+UPD-0031,Xing and Ding (2026),Xing2026,D4,Update search V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+UPD-0049,Khurana and Singh (2026),Khurana2026,D4,Update search V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+UPD-0053,Dénes-Fazakas et al. (2026),DenesFazakas2026,D4,Update search V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+UPD-0059,Kamal et al. (2026),Kamal2026,D4,Update search V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+UPD-0075,Du et al. (2026),Du2026,D4,Update search V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+UPD-0153,Poornima and Elakya (2026),Poornima2026,D4,Update search V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+UPD-0154,Kayış et al. (2026),Kays2026,D4,Update search V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+UPD-0193,Zhang et al. (2026),Zhang2026,D4,Update search V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)
+WOS-0132,Fernández-Lanvin et al. (2023),FernandezLanvin2023,D4,Retrospective re-screening V4.1,Extraction verified by two authors on 2026-11-30 (data/verification_coding_authors.csv)

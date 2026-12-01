@@ -1,0 +1,10 @@
+Agreement between the AI decisions and the authors' verification (V4.1)
+Verified rows: 169
+  1_Elegibles: 59 verified, 59 agree (100.0%)
+  2_Excluidos_texto: 10 verified, 10 agree (100.0%)
+  3_Excluidos_cribado: 100 verified, 100 agree (100.0%)
+Observed agreement: 100.0%
+Cohen's kappa: 1.00
+Contingency (AI / authors):
+  Eligible / Eligible: 59
+  Excluded / Excluded: 110

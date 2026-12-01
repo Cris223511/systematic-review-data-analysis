@@ -47,7 +47,7 @@ p <- ggplot(df_input, aes(x = Studies, y = Group)) +
   ) +
   scale_x_continuous(
     limits = c(0, x_upper),
-    breaks = seq(0, x_upper - 1, 2),
+    breaks = seq(0, x_upper, 10),
     expand = c(0, 0)
   ) +
   labs(

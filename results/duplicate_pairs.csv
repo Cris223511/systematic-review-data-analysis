@@ -1,0 +1,525 @@
+duplicate_id,duplicate_database,kept_id,kept_database,match_rule,doi,title
+WOS-0001,Web of Science,SCO-0823,Scopus,DOI,10.2196/13810,Toward Continuous Social Phenotyping: Analyzing Gaze Patterns in an Emotion Recognition Task for Children With Autism Through Wearable Smart Glasses
+WOS-0002,Web of Science,SCO-0045,Scopus,DOI,10.3390/bioengineering12111225,Evaluating the Severity of Autism Spectrum Disorder from EEG: A Multidisciplinary Approach Using Statistical and Artificial Intelligence Frameworks
+WOS-0003,Web of Science,SCO-0509,Scopus,DOI,10.32604/iasc.2023.027562,Emotion Exploration in Autistic Children as an Early Biomarker through R-CNN
+WOS-0004,Web of Science,SCO-0584,Scopus,DOI,10.2196/26760,Improved Digital Therapy for Developmental Pediatrics Using Domain-Specific Artificial Intelligence: Machine Learning Study
+WOS-0005,Web of Science,SCO-0064,Scopus,DOI,10.3390/app15179555,Emotion Recognition in Autistic Children Through Facial Expressions Using Advanced Deep Learning Architectures
+WOS-0006,Web of Science,SCO-0337,Scopus,DOI,10.7717/peerj-cs.1792,SENSES-ASD: a social-emotional nurturing and skill enhancement system for autism spectrum disorder
+WOS-0007,Web of Science,SCO-0831,Scopus,DOI,10.1007/s10462-019-09686-8,Can autism be catered with artificial intelligence-assisted intervention technology? A comprehensive survey
+WOS-0009,Web of Science,SCO-0650,Scopus,DOI,10.3390/brainsci11111446,Deep Learning Approach for Screening Autism Spectrum Disorder in Children with Facial Images and Analysis of Ethnoracial Factors in Model Development and Application
+WOS-0010,Web of Science,SCO-0012,Scopus,DOI,10.3390/s25247485,Late Fusion Model for Emotion Recognition from Facial Expressions and Biosignals in a Dataset of Children with Autism Spectrum Disorder
+WOS-0011,Web of Science,SCO-0271,Scopus,DOI,10.1007/s00500-023-09477-y,Real-time facial emotion recognition model based on kernel autoencoder and convolutional neural network for autism children
+WOS-0012,Web of Science,SCO-0498,Scopus,DOI,10.1109/access.2023.3269027,"Computer Vision-Based Assessment of Autistic Children: Analyzing Interactions, Emotions, Human Pose, and Life Skills"
+WOS-0013,Web of Science,SCO-0383,Scopus,DOI,10.3390/math11194208,Deep Learning Algorithms for Behavioral Analysis in Diagnosing Neurodevelopmental Disorders
+WOS-0014,Web of Science,SCO-0713,Scopus,DOI,10.2196/24754,"RETRACTED: Diagnostic Classification and Prognostic Prediction Using Common Genetic Variants in Autism Spectrum Disorder: Genotype-Based Deep Learning (Retracted article. See vol. 13, 2025)"
+WOS-0015,Web of Science,SCO-0622,Scopus,DOI,10.32604/iasc.2022.023445,Facial Action Coding and Hybrid Deep Learning Architectures for Autism Detection
+WOS-0017,Web of Science,SCO-0637,Scopus,DOI,10.1038/s41598-021-94067-x,Neural network modeling of altered facial expression recognition in autism spectrum disorders based on predictive processing framework
+WOS-0018,Web of Science,SCO-0137,Scopus,DOI,10.1109/access.2024.3403087,m_AutNet-A Framework for Personalized Multimodal Emotion Recognition in Autistic Children
+WOS-0019,Web of Science,SCO-0301,Scopus,DOI,10.3389/fpsyt.2024.1512818,Proximity-based solutions for optimizing autism spectrum disorder treatment: integrating clinical and process data for personalized care
+WOS-0021,Web of Science,SCO-0769,Scopus,DOI,10.3390/children7100182,An Autoencoder-Based Deep Learning Classifier for Efficient Diagnosis of Autism
+WOS-0023,Web of Science,SCO-0456,Scopus,DOI,10.3390/s23031672,Fusion-Based Body-Worn IoT Sensor Platform for Gesture Recognition of Autism Spectrum Disorder Children
+WOS-0024,Web of Science,SCO-0538,Scopus,DOI,10.1007/s10209-021-00818-y,Using emotion recognition technologies to teach children with autism spectrum disorder how to identify and express emotions
+WOS-0026,Web of Science,SCO-0334,Scopus,DOI,10.31436/iiumej.v25i1.2838,POWER OF ALIGNMENT: EXPLORING THE EFFECT OF FACE ALIGNMENT ON ASD DIAGNOSIS USING FACIAL IMAGES
+WOS-0027,Web of Science,SCO-0568,Scopus,DOI,10.1016/j.bpsc.2021.03.015,Facial Emotions Are Accurately Encoded in the Neural Signal of Those With Autism Spectrum Disorder: A Deep Learning Approach
+WOS-0028,Web of Science,SCO-0804,Scopus,DOI,10.1109/tg.2018.2877325,A Mobile Game for Automatic Emotion-Labeling of Images
+WOS-0030,Web of Science,SCO-0026,Scopus,DOI,10.1016/j.rineng.2025.106989,ERAnet: Emotion Recognition based Assistive learning network for autistic children
+WOS-0031,Web of Science,SCO-0087,Scopus,DOI,10.1016/j.ijhcs.2025.103486,"EmoLand: Utilizing narrative animations, multilevel games, and affective computing to foster emotional development in children with autism spectrum disorder"
+WOS-0032,Web of Science,SCO-0066,Scopus,DOI,10.1002/aur.70082,Is the Association Between Emotion Recognition and Social Functioning Mediated by Cognitive Empathy and Emotional Language? An Examination of School-Aged Autistic Children
+WOS-0033,Web of Science,SCO-0349,Scopus,DOI,10.1080/20473869.2023.2190139,Self-facial expression recognition training for children with autism spectrum disorders can improve their other-facial expression recognition
+WOS-0034,Web of Science,SCO-0500,Scopus,DOI,10.2196/39917,Training and Profiling a Pediatric Facial Expression Classifier for Children on Mobile Devices: Machine Learning Study
+WOS-0035,Web of Science,SCO-0444,Scopus,DOI,10.1109/taffc.2021.3113876,Exploring Complexity of Facial Dynamics in Autism Spectrum Disorder
+WOS-0036,Web of Science,SCO-0630,Scopus,DOI,10.1002/aur.2636,Eye gaze as a biomarker in the recognition of autism spectrum disorder using virtual reality and machine learning: A proof of concept for diagnosis
+WOS-0037,Web of Science,SCO-0915,Scopus,DOI,10.1007/s10803-018-3712-9,Task Dependency When Evaluating Association Between Facial Emotion Recognition and Facial Emotion Expression in Children with ASD
+WOS-0039,Web of Science,SCO-0206,Scopus,DOI,10.1038/s41398-024-02802-5,Machine learning classification of autism spectrum disorder based on reciprocity in naturalistic social interactions
+WOS-0040,Web of Science,SCO-0873,Scopus,DOI,10.3390/app9214542,Computational Analysis of Deep Visual Data for Quantifying Facial Expression Production
+WOS-0041,Web of Science,SCO-0177,Scopus,DOI,10.1017/s0954579425000100,"Autistic traits, alexithymia, and emotion recognition of human and anime faces"
+WOS-0042,Web of Science,SCO-0842,Scopus,DOI,10.1109/access.2020.3006004,Implementation of Wavelet Analysis on Thermal Images for Affective States Recognition of Children With Autism Spectrum Disorder
+WOS-0043,Web of Science,SCO-0659,Scopus,DOI,10.3390/mti5100057,Fostering Emotion Recognition in Children with Autism Spectrum Disorder
+WOS-0044,Web of Science,SCO-0036,Scopus,DOI,10.1038/s41598-025-97708-7,A multi-filter deep transfer learning framework for image-based autism spectrum disorder detection
+WOS-0045,Web of Science,SCO-0621,Scopus,DOI,10.1155/2022/9340027,Application of Machine Learning Techniques to Detect the Children with Autism Spectrum Disorder
+WOS-0046,Web of Science,SCO-0076,Scopus,DOI,10.3390/brainsci15070684,TFSNet: A Time-Frequency Synergy Network Based on EEG Signals for Autism Spectrum Disorder Classification
+WOS-0048,Web of Science,SCO-0415,Scopus,DOI,10.3390/s23146572,In-the-Wild Affect Analysis of Children with ASD Using Heart Rate
+WOS-0049,Web of Science,SCO-0552,Scopus,DOI,10.1111/1460-6984.12731,Detecting autism from picture book narratives using deep neural utterance embeddings
+WOS-0050,Web of Science,SCO-0833,Scopus,DOI,10.1186/s13229-020-0312-2,Children with autism spectrum disorder produce more ambiguous and less socially meaningful facial expressions: an experimental study using random forest classifiers
+WOS-0051,Web of Science,SCO-0328,Scopus,DOI,10.3389/fnint.2024.1364249,Level of autistic traits in neurotypical adults predicts kinematic idiosyncrasies in their biological movements
+WOS-0052,Web of Science,SCO-0125,Scopus,DOI,10.32598/bcn.2023.3978.1,Effect of Bumetanide on Neural Correlates of Emotion Recognition in Youth With Autism Spectrum Disorder: An Event-related Potential Study
+WOS-0053,Web of Science,SCO-0368,Scopus,DOI,10.1038/s41598-023-35371-6,Inferential Emotion Tracking reveals impaired context-based emotion processing in individuals with high Autism Quotient scores
+WOS-0054,Web of Science,SCO-0303,Scopus,DOI,10.12963/csd.240075,Affective Perception Characteristics in School-aged Children with High-functioning Autism Spectrum Disorder according to Prosody and Semantic Consistency
+WOS-0056,Web of Science,SCO-0387,Scopus,DOI,10.1371/journal.pone.0292325,Syntactic and affective prosody recognition: Schizophrenia vs. Autism spectrum disorders
+WOS-0057,Web of Science,SCO-0765,Scopus,DOI,10.1177/1362361320932727,"Facial emotion recognition in autistic adult females correlates with alexithymia, not autism"
+WOS-0059,Web of Science,SCO-0161,Scopus,DOI,10.2196/72115,Data Mining-Based Model for Computer-Aided Diagnosis of Autism and Gelotophobia: Mixed Methods Deep Learning Approach
+WOS-0060,Web of Science,SCO-0578,Scopus,DOI,10.3389/fpsyg.2022.869452,Emotion Facial Processing in Children With Autism Spectrum Disorder: A Pilot Study of the Impact of Service Dogs
+WOS-0061,Web of Science,SCO-0165,Scopus,DOI,10.1177/20552076251347105,Online coding of the Brief Observation of Social Communication Change (BOSCC) to capture treatment response in minimally verbal children with autism spectrum disorder
+WOS-0063,Web of Science,SCO-0586,Scopus,DOI,10.1007/s10803-021-05083-9,Differences Between Autistic and Non-Autistic Adults in the Recognition of Anger from Facial Motion Remain after Controlling for Alexithymia
+WOS-0064,Web of Science,SCO-0440,Scopus,DOI,10.1002/aur.2896,Emotion recognition in autism spectrum disorder across age groups: A cross-sectional investigation of various visual and auditory communicative domains
+WOS-0065,Web of Science,SCO-0149,Scopus,DOI,10.3389/fmed.2025.1690177,Diagnosing autism spectrum disorder based on eye tracking technology using deep learning models
+WOS-0066,Web of Science,SCO-0191,Scopus,DOI,10.1038/s41598-024-79547-0,The influence of body posture on facial expression perception in Autism
+WOS-0067,Web of Science,SCO-0773,Scopus,DOI,10.34768/amcs-2020-0032,AN INTELLIGENT MULTIMODAL FRAMEWORK FOR IDENTIFYING CHILDRENWITH AUTISM SPECTRUM DISORDER
+WOS-0069,Web of Science,SCO-0669,Scopus,DOI,10.1007/s10803-020-04781-0,Effects of Emotional Music on Facial Emotion Recognition in Children with Autism Spectrum Disorder (ASD)
+WOS-0070,Web of Science,SCO-0571,Scopus,DOI,10.1016/j.psycom.2022.100045,Atypical cognitive vergence responses in children with attention deficit hyperactivity disorder but not with autism spectrum disorder in a facial emotion recognition task
+WOS-0071,Web of Science,SCO-0098,Scopus,DOI,10.5829/ije.2025.38.04a.10,Deep Learning-based Classification of Autism Spectrum Disorder Using Resting State fMRI Data
+WOS-0072,Web of Science,SCO-0205,Scopus,DOI,10.1186/s40359-024-01590-3,Comparative analysis of emotional facial expression recognition and empathy in children with prader-willi syndrome and autism spectrum disorder
+WOS-0073,Web of Science,SCO-0070,Scopus,DOI,10.3390/app15169214,Machine Learning-Based Prediction of Autism Spectrum Disorder and Discovery of Related Metagenomic Biomarkers with Explainable AI
+WOS-0075,Web of Science,SCO-0426,Scopus,DOI,10.1007/s00521-023-08372-9,Real-time facial emotion recognition system among children with autism based on deep learning and IoT
+WOS-0077,Web of Science,SCO-0664,Scopus,DOI,10.1016/j.ridd.2021.104034,Autonomic responses to facial expression tasks in children with autism spectrum disorders: Cross-section study
+WOS-0078,Web of Science,SCO-0039,Scopus,DOI,10.1038/s41598-025-93802-y,Two-tier nature inspired optimization-driven ensemble of deep learning models for effective autism spectrum disorder diagnosis in disabled persons
+WOS-0080,Web of Science,SCO-0755,Scopus,DOI,10.1002/aur.2334,Computer Vision Analysis of Reduced Interpersonal Affect Coordination in Youth With Autism Spectrum Disorder
+WOS-0081,Web of Science,SCO-0389,Scopus,DOI,10.1016/j.ijchp.2023.100409,Supervised machine learning: A new method to predict the outcomes following exercise intervention in children with autism spectrum disorder
+WOS-0082,Web of Science,SCO-0699,Scopus,DOI,10.1037/abn0000621,Face Perception Predicts Affective Theory of Mind in Autism Spectrum Disorder but Not Schizophrenia or Typical Development
+WOS-0083,Web of Science,SCO-0405,Scopus,DOI,10.1007/s10803-022-05631-x,Discovery of eQTL Alleles Associated with Autism Spectrum Disorder: A Case-Control Study
+WOS-0084,Web of Science,SCO-0921,Scopus,DOI,10.1007/s10803-018-3681-z,The Relation Between Vocal Pitch and Vocal Emotion Recognition Abilities in People with Autism Spectrum Disorder and Typical Development
+WOS-0085,Web of Science,SCO-0635,Scopus,DOI,10.3390/ijerph182413273,Morphing Task: The Emotion Recognition Process in Children with Attention Deficit Hyperactivity Disorder and Autism Spectrum Disorder
+WOS-0086,Web of Science,SCO-0722,Scopus,DOI,10.1109/access.2021.3103501,Deep Learning (DL)-Enabled System for Emotional Big Data
+WOS-0087,Web of Science,SCO-0384,Scopus,DOI,10.3390/jpm13101513,Predicting Problematic Behavior in Autism Spectrum Disorder Using Medical History and Environmental Data
+WOS-0088,Web of Science,SCO-0437,Scopus,DOI,10.3390/s23073524,Semi-Supervised Behavior Labeling Using Multimodal Data during Virtual Teamwork-Based Collaborative Activities
+WOS-0089,Web of Science,SCO-0687,Scopus,DOI,10.2196/24543,The Impact of a Novel Mimicry Task for Increasing Emotion Recognition in Adults with Autism Spectrum Disorder and Alexithymia: Protocol for a Randomized Controlled Trial
+WOS-0090,Web of Science,SCO-0655,Scopus,DOI,10.1111/jcpp.13395,Examining the bidirectional association between emotion recognition and social autistic traits using observational and genetic analyses
+WOS-0091,Web of Science,SCO-0502,Scopus,DOI,10.3389/fdgth.2023.952433,Eye-movement analysis on facial expression for identifying children and adults with neurodevelopmental disorders
+WOS-0093,Web of Science,SCO-0246,Scopus,DOI,10.1016/j.rasd.2024.102400,The role of emotional factors in face processing abilities in autism spectrum conditions
+WOS-0094,Web of Science,SCO-0132,Scopus,DOI,10.1109/access.2025.3531979,A Quantum-Based Machine Learning Approach for Autism Detection Using Common Spatial Patterns of EEG Signals
+WOS-0095,Web of Science,SCO-0892,Scopus,DOI,10.1007/s10803-017-3091-7,Impaired Recognition of Basic Emotions from Facial Expressions in Young People with Autism Spectrum Disorder: Assessing the Importance of Expression Intensity
+WOS-0096,Web of Science,SCO-0878,Scopus,DOI,10.1080/20473869.2019.1656384,Using technology-based learning tool to train facial expression recognition and emotion understanding skills of Chinese pre-schoolers with ASD
+WOS-0097,Web of Science,SCO-0096,Scopus,DOI,10.1016/j.eswa.2024.126295,Introducing 3DCNN ResNets for ASD full-body kinematic assessment: A comparison with hand-crafted features
+WOS-0098,Web of Science,SCO-0185,Scopus,DOI,10.3390/s24248133,Dynamic Emotion Recognition and Expression Imitation in Neurotypical Adults and Their Associations with Autistic Traits
+WOS-0101,Web of Science,SCO-0602,Scopus,DOI,10.3390/brainsci12020283,Eye Tracking Research on the Influence of Spatial Frequency and Inversion Effect on Facial Expression Processing in Children with Autism Spectrum Disorder
+WOS-0102,Web of Science,SCO-0350,Scopus,DOI,10.1080/20473869.2023.2170005,Development and validation of the social-emotional rating scale for autism spectrum disorder (SERA) in an Indian sample
+WOS-0103,Web of Science,SCO-0022,Scopus,DOI,10.1016/j.chbr.2025.100800,Assistive facial expression recognition for children with autism using re-enactment
+WOS-0104,Web of Science,SCO-0326,Scopus,DOI,10.1109/access.2024.3396869,Transfer Learning and Hybrid Deep Convolutional Neural Networks Models for Autism Spectrum Disorder Classification From EEG Signals
+WOS-0105,Web of Science,SCO-0854,Scopus,DOI,10.1016/j.schres.2019.11.008,Autistic symptoms predict social cognitive performance in patients with schizophrenia
+WOS-0107,Web of Science,SCO-0275,Scopus,DOI,10.1002/aur.3124,Investigating implicit emotion processing in autism spectrum disorder across age groups: A cross-modal emotional priming study
+WOS-0108,Web of Science,SCO-0771,Scopus,DOI,10.1016/j.ridd.2020.103730,"Executive function, motivation, and emotion recognition in high-functioning autism spectrum disorder"
+WOS-0109,Web of Science,SCO-0188,Scopus,DOI,10.3390/s24237792,Enhancing Autism Detection Through Gaze Analysis Using Eye Tracking Sensors and Data Attribution with Distillation in Deep Neural Networks
+WOS-0110,Web of Science,SCO-0696,Scopus,DOI,10.3389/fpsyt.2021.637022,Identifying Subgroups of Patients With Autism by Gene Expression Profiles Using Machine Learning Algorithms
+WOS-0111,Web of Science,SCO-0868,Scopus,DOI,10.1016/j.bandc.2019.103616,Autistic and alexithymic traits modulate distinct aspects of face perception
+WOS-0112,Web of Science,SCO-0517,Scopus,DOI,10.1186/s13229-022-00520-7,Facial expression recognition is linked to clinical and neurofunctional differences in autism
+WOS-0113,Web of Science,SCO-0171,Scopus,DOI,10.3389/fmed.2025.1569464,Application of artificial intelligence in modern healthcare for diagnosis of autism spectrum disorder
+WOS-0114,Web of Science,SCO-0340,Scopus,DOI,10.3389/fpsyt.2024.1249000,Self-administered questionnaires enhance emotion estimation of individuals with autism spectrum disorders in a robotic interview setting
+WOS-0115,Web of Science,SCO-0443,Scopus,DOI,10.1007/s00521-021-06592-5,Emo-mirror: a proposal to support emotion recognition in children with autism spectrum disorders
+WOS-0117,Web of Science,SCO-0142,Scopus,DOI,10.1007/s10803-025-07120-3,"Facial Emotion Recognition in Neurodevelopmental Disorders: A Comparative Study in Children and Adolescents With and Without Autism, ADHD and Specific Learning Disorders"
+WOS-0120,Web of Science,SCO-0400,Scopus,DOI,10.3390/diagnostics13182948,Hybrid Techniques of Facial Feature Image Analysis for Early Detection of Autism Spectrum Disorder Based on Combined CNN Features
+WOS-0121,Web of Science,SCO-0651,Scopus,DOI,10.1093/jpepsy/jsab067,Face Processing and Social Functioning in Pediatric Brain Tumor Survivors
+WOS-0122,Web of Science,SCO-0432,Scopus,DOI,10.1002/aur.2922,Investigating the impact of disposable surgical face-masks on face identity and emotion recognition in adults with autism spectrum disorder
+WOS-0123,Web of Science,SCO-0573,Scopus,DOI,10.1002/ijop.12834,An exploration of the impact of contextual information on the emotion recognition ability of autistic adults
+WOS-0124,Web of Science,SCO-0359,Scopus,DOI,10.1038/s41598-023-49048-7,Enhancing autism spectrum disorder classification in children through the integration of traditional statistics and classical machine learning techniques in EEG analysis
+WOS-0126,Web of Science,SCO-0476,Scopus,DOI,10.12963/csd.23988,Characteristics of Facial Emotion Recognition in Children Aged 7-8 with High-Functioning ASD Using an Eye-Tracker
+WOS-0127,Web of Science,SCO-0147,Scopus,DOI,10.3389/fpsyt.2025.1674615,Recognizing emotions in music through a computerized method: a novel way of evaluating social maturity
+WOS-0128,Web of Science,SCO-0407,Scopus,DOI,10.1016/j.neuroimage.2023.120263,Differential responses in the mirror neuron system during imitation of individual emotional facial expressions and association with autistic traits
+WOS-0129,Web of Science,SCO-0653,Scopus,DOI,10.1093/cercor/bhab142,Cross-Diagnosis Structural Correlates of Autistic-Like Social Communication Differences
+WOS-0130,Web of Science,SCO-0693,Scopus,DOI,10.1111/jnp.12221,Emotional face recognition in autism and in cerebral visual impairments: In search for specificity
+WOS-0133,Web of Science,SCO-0539,Scopus,DOI,10.1016/j.biopsych.2022.02.005,"Robust, Generalizable, and Interpretable Artificial Intelligence-Derived Brain Fingerprints of Autism and Social Communication Symptom Severity"
+WOS-0134,Web of Science,SCO-0594,Scopus,DOI,10.1007/s10803-021-05015-7,Difficulties in Recognising Dynamic but not Static Emotional Body Movements in Autism Spectrum Disorder
+WOS-0135,Web of Science,SCO-0176,Scopus,DOI,10.1007/s10803-024-06709-4,Digital Horizons: Enhancing Autism Support with Augmented Reality
+WOS-0138,Web of Science,SCO-0618,Scopus,DOI,10.1155/2022/9213526,FECTS: A Facial Emotion Cognition and Training System for Chinese Children with Autism Spectrum Disorder
+WOS-0139,Web of Science,SCO-0273,Scopus,DOI,10.1016/j.pnpbp.2024.110948,Female mice prenatally exposed to valproic acid exhibit complex and prolonged social behavior deficits
+WOS-0140,Web of Science,SCO-0565,Scopus,DOI,10.1371/journal.pone.0269773,Identifying neuroanatomical and behavioral features for autism spectrum disorder diagnosis in children using machine learning
+WOS-0141,Web of Science,SCO-0767,Scopus,DOI,10.1016/j.neucom.2020.05.078,"Artificial intelligence within the interplay between natural and artificial computation: Advances in data science, trends and applications"
+WOS-0142,Web of Science,SCO-0798,Scopus,DOI,10.1186/s13229-020-00336-3,Sex differences in the first impressions made by girls and boys with autism
+WOS-0143,Web of Science,SCO-0809,Scopus,DOI,10.1186/s13229-020-00327-4,Automated recognition of spontaneous facial expression in individuals with autism spectrum disorder: parsing response variability
+WOS-0144,Web of Science,SCO-0459,Scopus,DOI,10.3389/frobt.2022.1053115,Energetic optimization of an autonomous mobile socially assistive robot for autism spectrum disorder
+WOS-0145,Web of Science,SCO-0640,Scopus,DOI,10.1186/s13229-021-00430-0,Imitation and recognition of facial emotions in autism: a computer vision approach
+WOS-0147,Web of Science,SCO-0793,Scopus,DOI,10.3389/fpsyt.2020.00710,Social Anxiety in Children and Adolescents With Autism Spectrum Disorders Contribute to Impairments in Social Communication and Social Motivation
+WOS-0148,Web of Science,SCO-0785,Scopus,DOI,10.3390/ijerph17165677,Exploring the Participation Patterns and Impact of Environment in Preschool Children with ASD
+WOS-0149,Web of Science,SCO-0864,Scopus,DOI,10.3390/ijerph16245125,Association between Facial Emotion Recognition and Bullying Involvement among Adolescents with High-Functioning Autism Spectrum Disorder
+WOS-0151,Web of Science,SCO-0013,Scopus,DOI,10.1371/journal.pone.0338701,"RETRACTED: Can artificial intelligence and face recognition using deep learning detect emotions in children with autism? (Retracted article. See vol. 20, 2025)"
+WOS-0152,Web of Science,SCO-0017,Scopus,DOI,10.1016/j.eij.2025.100822,Attention based rewards in LSTM for detection of stimming behaviour in autistic children
+WOS-0153,Web of Science,SCO-0612,Scopus,DOI,10.5709/acp-0370-z,Emotion Recognition in Children With Autism Spectrum Disorder. Does Level of Sensory Respon- siveness Matter?
+WOS-0154,Web of Science,SCO-0851,Scopus,DOI,10.12700/aph.17.2.2020.2.8,Educational Tool for Testing Emotion Recognition Abilities in Adolescents
+WOS-0155,Web of Science,SCO-0857,Scopus,DOI,10.1007/s10803-019-04223-6,Attention Modification to Attenuate Facial Emotion Recognition Deficits in Children with Autism: A Pilot Study
+WOS-0158,Web of Science,SCO-0522,Scopus,DOI,10.1186/s11689-022-09451-z,Identifying and describing subtypes of spontaneous empathic facial expression production in autistic adults
+WOS-0159,Web of Science,SCO-0853,Scopus,DOI,10.1016/j.nicl.2020.102181,Improving the detection of autism spectrum disorder by combining structural and functional MRI information
+WOS-0160,Web of Science,SCO-0083,Scopus,DOI,10.3390/brainsci15060569,An Autism Spectrum Disorder Identification Method Based on 3D-CNN and Segmented Temporal Decision Network
+WOS-0163,Web of Science,SCO-0774,Scopus,DOI,10.1098/rsos.190699,Are affective factors related to individual differences in facial expression recognition?
+WOS-0165,Web of Science,SCO-0695,Scopus,DOI,10.3389/fpsyt.2021.625978,Automatic Classification of Adult Males With and Without Autism Spectrum Disorder by Non-contact Measurement of Autonomic Nervous System Activation
+WOS-0168,Web of Science,SCO-0717,Scopus,DOI,10.1002/aur.2391,Digital Behavioral Phenotyping Detects Atypical Pattern of Facial Expression in Toddlers with Autism
+WOS-0169,Web of Science,SCO-0822,Scopus,DOI,10.2196/13174,The Performance of Emotion Classifiers for Children With Parent-Reported Autism: Quantitative Feasibility Study
+WOS-0170,Web of Science,SCO-0477,Scopus,DOI,10.1109/access.2023.3325701,Autism Detection of MRI Brain Images Using Hybrid Deep CNN With DM-Resnet Classifier
+WOS-0171,Web of Science,SCO-0930,Scopus,DOI,10.3389/fpsyt.2019.00402,The Characteristics of Intelligence Profile and Eye Gaze in Facial Emotion Recognition in Mild and Moderate Preschoolers With Autism Spectrum Disorder
+WOS-0175,Web of Science,SCO-0445,Scopus,DOI,10.1523/jneurosci.0608-22.2023,Diminished Repetition Suppression Reveals Selective and Systems-Level Face Processing Differences in ASD
+WOS-0176,Web of Science,SCO-0570,Scopus,DOI,10.1523/jneurosci.2229-21.2022,A Computational Probe into the Behavioral and Neural Markers of Atypical Facial Emotion Processing in Autism
+WOS-0179,Web of Science,SCO-0824,Scopus,DOI,10.3389/fpsyg.2020.00478,Motion or Emotion? Recognition of Emotional Bodily Expressions in Children With Autism Spectrum Disorder With and Without Intellectual Disability
+WOS-0180,Web of Science,SCO-0527,Scopus,DOI,10.1038/s41398-022-01870-9,Distinct neurocognitive bases for social trait judgments of faces in autism spectrum disorder
+WOS-0181,Web of Science,SCO-0736,Scopus,DOI,10.1109/access.2021.3071118,Diagnostic Biomarker Exploration of Autistic Patients With Different Ages and Different Verbal Intelligence Quotients Based on Random Forest Model
+WOS-0182,Web of Science,SCO-0343,Scopus,DOI,10.5765/jkacap.230065,Assessment Methods for Problematic Eating Behaviors in Children and Adolescents With Autism Spectrum Disorder
+WOS-0183,Web of Science,SCO-0895,Scopus,DOI,10.1016/j.artmed.2019.06.004,Labeling images with facial emotion and the potential for pediatric healthcare
+WOS-0184,Web of Science,SCO-0409,Scopus,DOI,10.3390/bs13080618,Measuring Engagement in Robot-Assisted Therapy for Autistic Children
+WOS-0185,Web of Science,SCO-0783,Scopus,DOI,10.3389/fpsyt.2020.00759,The Attenuated Psychosis Syndrome and Facial Affect Processing in Adolescents With and Without Autism
+WOS-0186,Web of Science,SCO-0130,Scopus,DOI,10.1007/s10803-025-06734-x,Using Artificial Intelligence to Improve Empathetic Statements in Autistic Adolescents and Adults: A Randomized Clinical Trial
+WOS-0187,Web of Science,SCO-0330,Scopus,DOI,10.3389/fcomp.2024.1304687,EmoAsst: emotion recognition assistant via text-guided transfer learning on pre-trained visual and acoustic models
+WOS-0190,Web of Science,SCO-0068,Scopus,DOI,10.1016/j.bpsc.2025.01.007,The Alexithymia Hypothesis of Autism Revisited: Alexithymia Modulates Social Brain Activity During Facial Affect Recognition in Autistic Adults
+WOS-0191,Web of Science,SCO-0663,Scopus,DOI,10.1177/03010066211038154,Atypical Facial Emotion Recognition in Children with Autism Spectrum Disorders: Exploratory Analysis on the Role of Task Demands
+WOS-0192,Web of Science,SCO-0061,Scopus,DOI,10.1162/imag.a.153,Mapping brain function underlying naturalistic motor observation and imitation using high-density diffuse optical tomography
+WOS-0193,Web of Science,SCO-0598,Scopus,DOI,10.3389/fnhum.2022.733852,Multimodal Evidence of Atypical Processing of Eye Gaze and Facial Emotion in Children With Autistic Traits
+WOS-0195,Web of Science,SCO-0274,Scopus,DOI,10.3390/app14083358,Emotion Recognition beyond Pixels: Leveraging Facial Point Landmark Meshes
+WOS-0200,Web of Science,SCO-0721,Scopus,DOI,10.3390/s21020370,A Predictive Multimodal Framework to Alert Caregivers of Problem Behaviors for Children with ASD (PreMAC)
+WOS-0201,Web of Science,SCO-0821,Scopus,DOI,10.3390/jcm9041057,Emotion Recognition Abilities in Adults with Anorexia Nervosa are Associated with Autistic Traits
+WOS-0203,Web of Science,SCO-0425,Scopus,DOI,10.5812/ijpbs-121995,Effectiveness of Anodal Transcranial Direct Current Stimulation of Left Dorsolateral Prefrontal Cortex in Facial Emotion Recognition and Clinical Symptoms of Boys with Autism Spectrum Disorder
+WOS-0205,Web of Science,SCO-0278,Scopus,DOI,10.1016/j.ijchp.2024.100440,Reduced stereotypicality and spared use of facial expression predictions for social evaluation in autism
+WOS-0206,Web of Science,SCO-0365,Scopus,DOI,10.1186/s13229-023-00555-4,Autism-associated gene shank3 is necessary for social contagion in zebrafish
+WOS-0210,Web of Science,SCO-0863,Scopus,DOI,10.1186/s13229-019-0299-8,Biological motion perception in autism spectrum disorder: a meta-analysis
+WOS-0213,Web of Science,SCO-0908,Scopus,DOI,10.1016/j.neuropsychologia.2017.06.014,Visual integration of fear and anger emotional cues by children on the autism spectrum and neurotypical peers: An EEG study
+WOS-0214,Web of Science,SCO-0401,Scopus,DOI,10.3390/jcm12175570,Effects of Transcranial Direct Current Stimulation on Social Attention Patterns and Emotion Recognition Ability in Male Adolescents with Autism Spectrum Disorder
+WOS-0215,Web of Science,SCO-0276,Scopus,DOI,10.1016/j.ridd.2024.104688,"Promoting emotional and behavioral interventions in ASD treatment: Evidence from EPIGRAM, A naturalistic, prospective and longitudinal study"
+WOS-0216,Web of Science,SCO-0060,Scopus,DOI,10.7717/peerj.20044,"Teacher preparedness regarding autism spectrum disorder in the Jazan region, Saudi Arabia: a cross-sectional study"
+WOS-0217,Web of Science,SCO-0085,Scopus,DOI,10.1016/j.eswa.2025.127013,Advanced autism detection and visualization through XGBoost algorithm for fNIRS hemo-dynamic signals
+WOS-0218,Web of Science,SCO-0399,Scopus,DOI,10.3390/app131810179,Attention-Guided Network Model for Image-Based Emotion Recognition
+WOS-0219,Web of Science,SCO-0837,Scopus,DOI,10.1155/2020/6376842,Facial Emotion Recognition and Polymorphisms of Dopaminergic Pathway Genes in Children with ASD
+WOS-0220,Web of Science,SCO-0840,Scopus,DOI,10.1109/access.2020.3012532,Estimating Autism Severity in Young Children From Speech Signals Using a Deep Neural Network
+WOS-0222,Web of Science,SCO-0518,Scopus,DOI,10.1038/s41598-022-21719-x,A data driven machine learning approach to differentiate between autism spectrum disorder and attention-deficit/hyperactivity disorder based on the best-practice diagnostic instruments for autism
+WOS-0223,Web of Science,SCO-0800,Scopus,DOI,10.3389/fpsyt.2020.00428,Evidence of an Own-Age Bias in Facial Emotion Recognition for Adolescents With and Without Autism Spectrum Disorder
+WOS-0224,Web of Science,SCO-0855,Scopus,DOI,10.1007/s10803-019-04246-z,Assessing Social Communication and Collaboration in Autism Spectrum Disorder Using Intelligent Collaborative Virtual Environments
+WOS-0225,Web of Science,SCO-0323,Scopus,DOI,10.3389/fpsyt.2024.1386949,Case report: Diagnostic challenges in an adolescent case of autistic catatonia
+WOS-0226,Web of Science,SCO-0616,Scopus,DOI,10.1109/tnsre.2022.3199151,Quantitative EEG Changes in Youth With ASD Following Brief Mindfulness Meditation Exercise
+WOS-0227,Web of Science,SCO-0123,Scopus,DOI,10.1017/s0954579424000038,Let's face it! The role of social anxiety and executive functions in recognizing others' emotions from faces: Evidence from autism and specific learning disorders
+WOS-0228,Web of Science,SCO-0182,Scopus,DOI,10.1038/s41598-024-83229-2,A real-time environmental translator for emotion recognition in autism spectrum disorder
+WOS-0229,Web of Science,SCO-0754,Scopus,DOI,10.1038/s41746-020-0227-5,Towards the automatic detection of social biomarkers in autism spectrum disorder: introducing the simulated interaction task (SIT)
+WOS-0230,Web of Science,SCO-0782,Scopus,DOI,10.1186/s13229-020-00368-9,Development of the Signposting Questionnaire for Autism (SQ-A): measurement comparison with the 10-item Autism Spectrum Quotient-Child and the Strengths and Difficulties Questionnaire in the UK and Latvia
+WOS-0232,Web of Science,SCO-0805,Scopus,DOI,10.1016/j.cortex.2020.02.008,Neural and behavioural indices of face processing in siblings of children with autism spectrum disorder (ASD): A longitudinal study from infancy to mid-childhood
+WOS-0234,Web of Science,SCO-0292,Scopus,DOI,10.1002/aur.3080,Objective assessment of autism spectrum disorder based on performance in structured interpersonal acting-out tasks with prosodic stability and variability
+WOS-0237,Web of Science,SCO-0221,Scopus,DOI,10.1016/j.rasd.2024.102485,The impact of face masks on autistic and non-autistic adults' face processing abilities
+WOS-0238,Web of Science,SCO-0348,Scopus,DOI,10.1080/20473869.2023.2189765,The effects of face masks on emotional appraisal ability of students with autism spectrum disorder
+WOS-0239,Web of Science,SCO-0595,Scopus,DOI,10.3389/fpsyg.2021.736324,Characterizing Emotion Recognition and Theory of Mind Performance Profiles in Unaffected Siblings of Autistic Children
+WOS-0241,Web of Science,SCO-0814,Scopus,DOI,10.1016/j.rasd.2020.101531,Alexithymia and autism diagnostic assessments: Evidence from twins at genetic risk of autism and adults with anorexia nervosa
+WOS-0242,Web of Science,SCO-0506,Scopus,DOI,10.1109/tnsre.2022.3232369,Game-Based Social Interaction Platform for Cognitive Assessment of Autism Using Eye Tracking
+WOS-0244,Web of Science,SCO-0639,Scopus,DOI,10.1186/s13229-021-00414-0,Extremely preterm birth and autistic traits in young adulthood: the EPICure study
+WOS-0245,Web of Science,SCO-0799,Scopus,DOI,10.3389/fped.2020.00290,Application of the Still-Face Paradigm in Early Screening for High-Risk Autism Spectrum Disorder in Infants and Toddlers
+WOS-0246,Web of Science,SCO-0914,Scopus,DOI,10.1007/s10803-018-3750-3,Sensitivity and Specificity of the ADOS-2 Algorithm in a Large German Sample
+WOS-0250,Web of Science,SCO-0174,Scopus,DOI,10.3389/fpsyt.2025.1497583,Identification of smile events using automated facial expression recognition during the Autism Diagnostic Observation Schedule (ADOS-2): a proof-of-principle study
+WOS-0251,Web of Science,SCO-0335,Scopus,DOI,10.3389/fpsyt.2024.1328708,Temporal characteristics of facial ensemble in individuals with autism spectrum disorder: examination from arousal and attentional allocation
+WOS-0253,Web of Science,SCO-0582,Scopus,DOI,10.1002/hbm.25766,Altered processing of communication signals in the subcortical auditory sensory pathway in autism
+WOS-0256,Web of Science,SCO-0718,Scopus,DOI,10.1016/j.evopsy.2020.02.005,Differential diagnosis on the autism spectrum: Theorizing an ordinary autism
+WOS-0257,Web of Science,SCO-0041,Scopus,DOI,10.1186/s40359-025-02452-2,Altered processing of consecutive changeable emotional voices in individuals with autistic traits: behavioral and ERP studies
+WOS-0260,Web of Science,SCO-0812,Scopus,DOI,10.1016/j.visres.2020.03.007,The possible use of precision tinted lenses to improve social cognition in children with autism spectrum disorders
+WOS-0261,Web of Science,SCO-0219,Scopus,DOI,10.1016/j.neurot.2024.e00460,Multisession tDCS combined with intrastimulation training improves emotion recognition in adolescents with autism spectrum disorder
+WOS-0262,Web of Science,SCO-0856,Scopus,DOI,10.1177/1362361319874644,Emotional functioning and the development of internalizing and externalizing problems in young boys with and without autism spectrum disorder
+WOS-0265,Web of Science,SCO-0550,Scopus,DOI,10.1145/3526111,Toward Personalized Affect-Aware Socially Assistive Robot Tutors for Long-Term Interventions with Children with Autism
+WOS-0266,Web of Science,SCO-0280,Scopus,DOI,10.1177/13623613231187176,Enhancing emotion recognition in young autistic children with or without attention-deficit/hyperactivity disorder in Hong Kong using a Chinese App version of The Transporters
+WOS-0267,Web of Science,SCO-0250,Scopus,DOI,10.1177/13623613231203306,Emotion recognition in autism spectrum condition during the COVID-19 pandemic
+WOS-0268,Web of Science,SCO-0281,Scopus,DOI,10.1007/s10803-022-05831-5,Effect of Emotional Valence on Emotion Recognition in Adolescents with Autism Spectrum Disorder
+WOS-0269,Web of Science,SCO-0727,Scopus,DOI,10.1109/taffc.2019.2916023,Effects of Computerized Emotional Training on Children with High Functioning Autism
+WOS-0270,Web of Science,SCO-0905,Scopus,DOI,10.1016/j.comppsych.2018.12.010,Deficits in facial emotion recognition and implicit attitudes toward emotion among adolescents with high functioning autism spectrum disorder
+WOS-0271,Web of Science,SCO-0501,Scopus,DOI,10.3389/fnbot.2023.1044491,Do different robot appearances change emotion recognition in children with ASD?
+WOS-0272,Web of Science,SCO-0321,Scopus,DOI,10.5505/kpd.2024.55531,Facial emotion recognition in children with autism spectrum disorder: Are emotional primes effective?
+WOS-0275,Web of Science,SCO-0610,Scopus,DOI,10.1007/s10803-021-04971-4,Face-Processing Performance is an Independent Predictor of Social Affect as Measured by the Autism Diagnostic Observation Schedule Across Large-Scale Datasets
+WOS-0276,Web of Science,SCO-0530,Scopus,DOI,10.1038/s41598-022-05258-z,Deep learning-based school attendance prediction for autistic students
+WOS-0278,Web of Science,SCO-0225,Scopus,DOI,10.1017/s0954579423000913,The early development of emotion recognition in autistic children: Decoding basic emotions from facial expressions and from emotion-provoking situations
+WOS-0280,Web of Science,SCO-0529,Scopus,DOI,10.1038/s41598-022-07299-w,Intra-topic latency as an automated behavioral marker of treatment response in autism spectrum disorder
+WOS-0281,Web of Science,SCO-0709,Scopus,DOI,10.3389/fneur.2021.658823,Social Cognition in Neurodevelopmental Disorders and Epilepsy
+WOS-0282,Web of Science,SCO-0190,Scopus,DOI,10.1038/s41598-024-77549-6,Ambiguous facial expression detection for Autism Screening using enhanced YOLOv7-tiny model
+WOS-0284,Web of Science,SCO-0728,Scopus,DOI,10.2147/ndt.s327608,Reduced Brain Activation in Response to Social Cognition Tasks in Autism Spectrum Disorder with and without Depression
+WOS-0285,Web of Science,SCO-0194,Scopus,DOI,10.1186/s40359-024-02044-6,Anxiety in children and adolescents with autism spectrum disorder: behavioural phenotypes and environmental factors
+WOS-0287,Web of Science,SCO-0121,Scopus,DOI,10.1016/j.psychres.2024.116285,Autism spectrum disorder and anorexia nervosa: Investigating the behavioural and neurocognitive overlap
+WOS-0288,Web of Science,SCO-0657,Scopus,DOI,10.1017/s0954579420000449,Callous-unemotional traits in youth with autism spectrum disorder (ASD): replication of prevalence estimates and associations with gaze patterns when viewing fearful faces
+WOS-0289,Web of Science,SCO-0881,Scopus,DOI,10.1075/is.15003.cos,Socio-emotional development in high functioning children with Autism Spectrum Disorders using a humanoid robot
+WOS-0294,Web of Science,SCO-0062,Scopus,DOI,10.1162/imag.a.144,Widespread associations between behavioral metrics and brain microstructure in ASD suggest age mediates subtypes of ASD
+WOS-0295,Web of Science,SCO-0752,Scopus,DOI,10.1038/s41398-020-01001-2,Polygenic risk for autism spectrum disorder affects left amygdala activity and negative emotion in schizophrenia
+WOS-0296,Web of Science,SCO-0662,Scopus,DOI,10.1371/journal.pone.0257740,Facial masks affect emotion recognition in the general population and individuals with autistic traits
+WOS-0298,Web of Science,SCO-0099,Scopus,DOI,10.1038/s41380-024-02754-8,Impaired emotion recognition in Cntnap2-deficient mice is associated with hyper-synchronous prefrontal cortex neuronal activity
+WOS-0299,Web of Science,SCO-0587,Scopus,DOI,10.1523/jneurosci.0706-21.2022,Somatosensory Evoked Potentials Reveal Reduced Embodiment of Emotions in Autism
+WOS-0300,Web of Science,SCO-0014,Scopus,DOI,10.1038/s41598-025-26307-3,New intelligent music therapy method for applications of enhancing social skills of autism children based on TL-GCN and deep learning
+WOS-0303,Web of Science,SCO-0876,Scopus,DOI,10.1007/s10803-019-04158-y,Expression Recognition Difficulty Is Associated with Social But Not Attention-to-Detail Autistic Traits and Reflects Both Alexithymia and Perceptual Difficulty
+WOS-0305,Web of Science,SCO-0363,Scopus,DOI,10.1007/s13755-023-00234-x,A new diagnostic autism spectrum disorder (DASD) strategy using ensemble diagnosis methodology based on blood tests
+WOS-0307,Web of Science,SCO-0828,Scopus,DOI,10.3389/fnint.2019.00076,Atypical Social Attention and Emotional Face Processing in Autism Spectrum Disorder: Insights From Face Scanning and Pupillometry
+WOS-0308,Web of Science,SCO-0762,Scopus,DOI,10.3390/electronics9111843,Affective State Assistant for Helping Users with Cognition Disabilities Using Neural Networks
+WOS-0309,Web of Science,SCO-0847,Scopus,DOI,10.1109/access.2020.2986654,Compound Emotion Recognition of Autistic Children During Meltdown Crisis Based on Deep Spatio-Temporal Analysis of Facial Geometric Features
+WOS-0310,Web of Science,SCO-0781,Scopus,DOI,10.1111/jcpp.13201,Rapid neural categorization of angry and fearful faces is specifically impaired in boys with autism spectrum disorder
+WOS-0312,Web of Science,SCO-0673,Scopus,DOI,10.3389/fpsyt.2021.693310,"Impaired Recognition of Static and Dynamic Facial Emotions in Children With Autism Spectrum Disorder Using Stimuli of Varying Intensities, Different Genders, and Age Ranges Faces"
+WOS-0313,Web of Science,SCO-0051,Scopus,DOI,10.21037/qims-2025-93,Closed-loop pathways associated with clinical symptoms in children with autism spectrum disorder: a complex network analysis
+WOS-0314,Web of Science,SCO-0140,Scopus,DOI,10.3389/fpsyg.2025.1620345,Sally and… Cozmo? Training theory of mind using a toy robot: a pilot study
+WOS-0315,Web of Science,SCO-0424,Scopus,DOI,10.3390/children10060992,Differential Diagnosis of ICD-11 Personality Disorder and Autism Spectrum Disorder in Adolescents
+WOS-0316,Web of Science,SCO-0101,Scopus,DOI,10.3390/bioengineering12040370,The Feasibility of RGB-D Gaze Intention Measurement in Children with Autism Using Azure Kinect
+WOS-0317,Web of Science,SCO-0641,Scopus,DOI,10.1038/s41598-021-85362-8,Trial by trial EEG based BCI for distress versus non distress classification in individuals with ASD
+WOS-0318,Web of Science,SCO-0055,Scopus,DOI,10.1016/j.jpsychires.2025.07.025,Differential mask effects on emotion recognition and eye movements in Psychotic-like experiences and autism: Insights from hidden Markov Modeling
+WOS-0319,Web of Science,SCO-0753,Scopus,DOI,10.1007/s11571-020-09625-2,Brain connectivity analysis in fathers of children with autism
+WOS-0320,Web of Science,SCO-0366,Scopus,DOI,10.1038/s41598-023-35773-6,Facial mimicry and metacognitive judgments in emotion recognition are distinctly modulated by social anxiety and autistic traits
+WOS-0322,Web of Science,SCO-0040,Scopus,DOI,10.1186/s40359-024-02218-2,"Facial emotion processing hemispheric bias is weakly associated with handedness, autistic traits and biological sex, but not age"
+WOS-0324,Web of Science,SCO-0198,Scopus,DOI,10.1038/s41598-024-70299-5,"Individual differences in interoception and autistic traits share altered facial emotion perception, but not recognition per se"
+WOS-0325,Web of Science,SCO-0153,Scopus,DOI,10.26444/aaem/200209,Knowledge and attitudes toward Autism Spectrum Disorder in Poland-results of a national survey and identification of key areas for educational initiatives
+WOS-0326,Web of Science,SCO-0737,Scopus,DOI,10.3390/foods10010049,Mealtime Behaviors and Food Preferences of Students with Autism Spectrum Disorder
+WOS-0327,Web of Science,SCO-0492,Scopus,DOI,10.3389/frobt.2023.1088582,"Fully robotic social environment for teaching and practicing affective interaction: Case of teaching emotion recognition skills to children with autism spectrum disorder, a pilot study"
+WOS-0328,Web of Science,SCO-0620,Scopus,DOI,10.1155/2022/4576211,Practice of Music Therapy for Autistic Children Based on Music Data Mining
+WOS-0329,Web of Science,SCO-0665,Scopus,DOI,10.1007/s00213-021-05851-6,Cariprazine alleviates core behavioral deficits in the prenatal valproic acid exposure model of autism spectrum disorder
+WOS-0330,Web of Science,SCO-0322,Scopus,DOI,10.5546/aap.2023-10171.eng,Functional assessment of children and adolescents with autism spectrum disorder in Argentina: ICF-ASD multicenter study
+WOS-0331,Web of Science,SCO-0866,Scopus,DOI,10.1109/tg.2018.2864640,The ASC-Inclusion Perceptual Serious Gaming Platform for Autistic Children
+WOS-0332,Web of Science,SCO-0460,Scopus,DOI,10.3389/fpsyt.2022.1039820,Altered task induced functional brain networks and small-world properties in autism
+WOS-0333,Web of Science,SCO-0890,Scopus,DOI,10.1177/1362361318817716,Impairments in cognitive empathy and alexithymia occur independently of executive functioning in college students with autism
+WOS-0335,Web of Science,SCO-0179,Scopus,DOI,10.1080/10447318.2025.2474491,Teach Yourself to Learn (Facial) Expressions: An Acceptability and Usability Study of an App Teaching Facial Emotion Recognition Skills to Autistic Children
+WOS-0336,Web of Science,SCO-0346,Scopus,DOI,10.1080/07370024.2023.2242345,A survey on technological tools and systems for diagnosis and therapy of autism spectrum disorder
+WOS-0339,Web of Science,SCO-0183,Scopus,DOI,10.3390/brainsci14121240,The Reading the Mind in Films Task: A Pilot Study on Complex Emotion and Mental State Recognition for the Italian Adaptation in Adults with and Without Autism Spectrum Conditions
+WOS-0341,Web of Science,SCO-0075,Scopus,DOI,10.3390/computers14070292,A New AI Framework to Support Social-Emotional Skills and Emotion Awareness in Children with Autism Spectrum Disorder
+WOS-0342,Web of Science,SCO-0661,Scopus,DOI,10.1002/ajmg.b.32818,A polygenic risk score analysis ofASDandADHDacross emotion recognition subtypes
+WOS-0343,Web of Science,SCO-0916,Scopus,DOI,10.1002/aur.2043,Shifting Preferences for Primate Faces in Neurotypical Infants and Infants Later Diagnosed With ASD
+WOS-0345,Web of Science,SCO-0672,Scopus,DOI,10.3389/fpsyt.2021.643551,When Alterations in Social Cognition Meet Subjective Complaints in Autism Spectrum Disorder: Evaluation With the ClaCoS Battery
+WOS-0347,Web of Science,SCO-0113,Scopus,DOI,10.3390/app15063083,Applying a Convolutional Vision Transformer for Emotion Recognition in Children with Autism: Fusion of Facial Expressions and Speech Features
+WOS-0348,Web of Science,SCO-0633,Scopus,DOI,10.1007/s12559-021-09834-9,Single and Cross-Disorder Detection for Autism and Schizophrenia
+WOS-0351,Web of Science,SCO-0600,Scopus,DOI,10.3389/fcomp.2022.837269,Evaluating the Impact of Voice Activity Detection on Speech Emotion Recognition for Autistic Children
+WOS-0352,Web of Science,SCO-0554,Scopus,DOI,10.1093/cercor/bhab423,Atypical Dynamic Functional Network Connectivity State Engagement during Social-Emotional Processing in Schizophrenia and Autism
+WOS-0353,Web of Science,SCO-0759,Scopus,DOI,10.1073/pnas.2011311117,Neurotypical individuals fail to understand action vitality form in children with autism spectrum disorder
+WOS-0358,Web of Science,SCO-0129,Scopus,DOI,10.1007/s10803-025-06731-0,Atypical Resting-State EEG Graph Metrics of Network Efficiency Across Development in Autism and Their Association with Social Cognition: Results from the LEAP Study
+WOS-0362,Web of Science,SCO-0150,Scopus,DOI,10.1007/s10803-025-06953-2,Recognition of Action Vitality Forms is Linked to Social Communication Traits in Autism
+WOS-0364,Web of Science,SCO-0008,Scopus,DOI,10.1186/s12888-024-06452-1,"Pragmatic performance, its relationship with symptom severity, and early clinical predictors of pragmatics in 5 ∼ 6-year-old children with autism spectrum disorder"
+WOS-0365,Web of Science,SCO-0369,Scopus,DOI,10.1186/s13229-022-00530-5,Profiles of autism characteristics in thirteen genetic syndromes: a machine learning approach
+WOS-0368,Web of Science,SCO-0660,Scopus,DOI,10.1016/j.dcn.2021.101003,Atypical development of emotional face processing networks in autism spectrum disorder from childhood through to adulthood
+WOS-0371,Web of Science,SCO-0642,Scopus,DOI,10.1186/s13052-021-01008-5,Prognostic factors and predictors of outcome in children with autism spectrum disorder: the role of the paediatrician
+WOS-0372,Web of Science,SCO-0390,Scopus,DOI,10.1016/j.ijchp.2023.100399,Diminished emotion recognition with reduced face gaze in complex situation in individuals with broad autism phenotype
+WOS-0373,Web of Science,SCO-0852,Scopus,DOI,10.1089/cyber.2019.0093,Virtual Reality Air Travel Training with Children on the Autism Spectrum: A Preliminary Report
+WOS-0374,Web of Science,SCO-0427,Scopus,DOI,10.1007/s10803-022-05557-4,Emoji Identification and Emoji Effects on Sentence Emotionality in ASD-Diagnosed Adults and Neurotypical Controls
+WOS-0375,Web of Science,SCO-0577,Scopus,DOI,10.3389/frobt.2022.855819,A Music-Therapy Robotic Platform for Children With Autism: A Pilot Study
+WOS-0376,Web of Science,SCO-0780,Scopus,DOI,10.1002/dev.21971,Electrophysiological signatures of visual statistical learning in 3-month-old infants at familial and low risk for autism spectrum disorder
+WOS-0380,Web of Science,SCO-0195,Scopus,DOI,10.1186/s12888-024-06086-3,Study protocol of a randomized control trial on the effectiveness of improvisational music therapy for autistic children
+WOS-0383,Web of Science,SCO-0077,Scopus,DOI,10.3390/app15137532,Adaptive Neuro-Affective Engagement via Bayesian Feedback Learning in Serious Games for Neurodivergent Children
+WOS-0384,Web of Science,SCO-0136,Scopus,DOI,10.1111/jir.13186,Comparative study of emotional facial expression recognition among Prader-Willi syndrome subtypes
+WOS-0385,Web of Science,SCO-0299,Scopus,DOI,10.3389/fpsyt.2024.1521926,Exploring the application of AI in the education of children with autism: a public health perspective
+WOS-0386,Web of Science,SCO-0434,Scopus,DOI,10.1111/jcpp.13736,Associations between emotion recognition and autistic and callous-unemotional traits: differential effects of cueing to the eyes
+WOS-0387,Web of Science,SCO-0629,Scopus,DOI,10.1007/s00508-021-01989-7,Effects of an intensive slow cortical potentials neurofeedback training in female and male adolescents with autism spectrum disorder Are there sex differences?
+WOS-0388,Web of Science,SCO-0208,Scopus,DOI,10.1016/j.neuroimage.2024.120907,Atypical prefrontal neural activity during an emotional interference control task in adolescents with autism spectrum disorder: A functional near-infrared spectroscopy study
+WOS-0389,Web of Science,SCO-0788,Scopus,DOI,10.1002/aur.2294,Exploring Social Subtypes in Autism Spectrum Disorder: A Preliminary Study
+WOS-0390,Web of Science,SCO-0289,Scopus,DOI,10.3390/app14041337,Personalization of Affective Models Using Classical Machine Learning: A Feasibility Study
+WOS-0392,Web of Science,SCO-0581,Scopus,DOI,10.1002/aur.2682,Memory for facial expressions on the autism spectrum: The influence of gaze direction and type of expression
+WOS-0394,Web of Science,SCO-0207,Scopus,DOI,10.1186/s13229-024-00582-9,Autistic and non-autistic individuals show the same amygdala activity during emotional face processing
+WOS-0402,Web of Science,SCO-0593,Scopus,DOI,10.1002/aur.2642,Comparing internal representations of facial expression kinematics between autistic and non-autistic adults
+WOS-0403,Web of Science,SCO-0542,Scopus,DOI,10.3389/fpsyg.2022.934385,Diminished ability to integrate target stimuli with context during emotional recognition in individuals with broad autism phenotype
+WOS-0405,Web of Science,SCO-0473,Scopus,DOI,10.2147/prbm.s427006,Own-Age Effects in a Face-Emotion Recognition Intervention for Children With ASD--Evidence From Eye Movements
+WOS-0406,Web of Science,SCO-0015,Scopus,DOI,10.1038/s41598-025-24243-w,Auxiliary diagnostic method for children with autism spectrum disorder based on virtual reality and eye-tracking technology
+WOS-0408,Web of Science,SCO-0170,Scopus,DOI,10.1007/s10803-025-06903-y,Empathic Behavior and Behavioral Synchrony During Video Conversations in Autistic and Non-autistic Adolescents
+WOS-0409,Web of Science,SCO-0034,Scopus,DOI,10.1186/s43045-025-00530-0,Obsessive-compulsive symptoms masquerading as psychotic symptoms in an adolescent with autism spectrum disorder (ASD)
+WOS-0412,Web of Science,SCO-0924,Scopus,DOI,10.1162/netn_a_00067,Functional connectivity-based subtypes of individuals with and without autism spectrum disorder
+WOS-0413,Web of Science,SCO-0749,Scopus,DOI,10.1186/s13229-020-00371-0,Face individual identity recognition: a potential endophenotype in autism
+WOS-0417,Web of Science,SCO-0184,Scopus,DOI,10.1371/journal.pone.0302951,Blood biomarker discovery for autism spectrum disorder: A proteomic analysis
+WOS-0419,Web of Science,SCO-0361,Scopus,DOI,10.1038/s41598-023-45060-z,Maternal immune activation during pregnancy is associated with more difficulties in socio-adaptive behaviors in autism spectrum disorder
+WOS-0420,Web of Science,SCO-0560,Scopus,DOI,10.1016/j.rasd.2022.102003,Dynamic Interactive Social Cognition Training in Virtual Reality (DiSCoVR) for adults with Autism Spectrum Disorder: A feasibility study
+WOS-0424,Web of Science,SCO-0455,Scopus,DOI,10.3390/brainsci13020316,Oral Supplementation with Maca Improves Social Recognition Deficits in the Valproic Acid Animal Model of Autism Spectrum Disorder
+WOS-0426,Web of Science,SCO-0446,Scopus,DOI,10.1016/j.neulet.2023.137135,Effects of spatially filtered fearful faces and awareness on amygdala activity in adults with autism spectrum disorder: A magnetoencephalography study
+WOS-0433,Web of Science,SCO-0708,Scopus,DOI,10.3389/fpsyt.2021.619367,Core-Symptom-Defined Cortical Gyrification Differences in Autism Spectrum Disorder
+WOS-0434,Web of Science,SCO-0567,Scopus,DOI,10.1109/jbhi.2022.3155367,Personalized Training via Serious Game to Improve Daily Living Skills in Pediatric Patients With Autism Spectrum Disorder
+WOS-0436,Web of Science,SCO-0679,Scopus,DOI,10.1016/j.bpsc.2020.09.006,Changing Faces: Dynamic Emotional Face Processing in Autism Spectrum Disorder Across Childhood and Adulthood
+WOS-0440,Web of Science,SCO-0899,Scopus,DOI,10.1037/abn0000418,Emotional False Memory in Autism Spectrum Disorder: More Than Spared
+WOS-0441,Web of Science,SCO-0634,Scopus,DOI,10.3389/fpsyt.2021.790234,Atypical Resting State Functional Neural Network in Children With Autism Spectrum Disorder: Graph Theory Approach
+WOS-0442,Web of Science,SCO-0178,Scopus,DOI,10.1007/s10803-025-06786-z,Intact but Protracted Facial and Prosodic Emotion Recognition Among Autistic Adults
+WOS-0443,Web of Science,SCO-0339,Scopus,DOI,10.1080/02699931.2024.2314982,The influence of dynamism and expression intensity on face emotion recognition in individuals with autistic traits
+WOS-0444,Web of Science,SCO-0685,Scopus,DOI,10.3389/fpsyt.2021.644727,Diagnostic and Therapeutic Challenges of Catatonia in an Adolescent With High Functioning Autism Spectrum Disorder: A Case Report
+WOS-0445,Web of Science,SCO-0019,Scopus,DOI,10.1002/aur.70134,"Specific Association Patterns Between Brain Glutathione Levels, Myelination, and Functional Connectivity in Adults With Autism Spectrum Disorder"
+WOS-0446,Web of Science,SCO-0826,Scopus,DOI,10.1111/1460-6984.12514,"The role of linguistic and cognitive factors in emotion recognition difficulties in children with ASD, ADHD or DLD"
+WOS-0447,Web of Science,SCO-0231,Scopus,DOI,10.1002/aur.3224,Acute effects of exercise on gaze fixation and affective response inhibition in children with autism spectrum disorder: A randomized cross-over study
+WOS-0448,Web of Science,SCO-0572,Scopus,DOI,10.3390/brainsci12060704,Music-Enhanced Emotion Identification of Facial Emotions in Autistic Spectrum Disorder Children: A Pilot EEG Study
+WOS-0449,Web of Science,SCO-0364,Scopus,DOI,10.1038/s41598-023-39070-0,Autistic adults exhibit highly precise representations of others' emotions but a reduced influence of emotion representations on emotion recognition accuracy
+WOS-0450,Web of Science,SCO-0884,Scopus,DOI,10.1007/s10803-019-04135-5,Effects of a Computer-Based Intervention on Emotion Understanding in Children with Autism Spectrum Conditions
+WOS-0451,Web of Science,SCO-0597,Scopus,DOI,10.1108/aia-06-2020-0036,Variables predicting the association between autistic traits and externalizing symptoms among young adults
+WOS-0455,Web of Science,SCO-0166,Scopus,DOI,10.3389/fnbeh.2025.1602205,Quantifying social distance using deep learning-based video analysis: results from the BTBR mouse model of autism
+WOS-0456,Web of Science,SCO-0898,Scopus,DOI,10.1001/jamapediatrics.2019.0285,Effect of Wearable Digital Intervention for Improving Socialization in Children With Autism Spectrum Disorder A Randomized Clinical Trial
+WOS-0458,Web of Science,SCO-0896,Scopus,DOI,10.1177/1362361318769176,Exploring the neurocognitive correlates of challenging behaviours in young people with autism spectrum disorder
+WOS-0459,Web of Science,SCO-0259,Scopus,DOI,10.1007/s10758-023-09681-7,Social Stories for Promoting Social Communication with Children with Autism Spectrum Disorder Using a Humanoid Robot: Step-by-Step Study
+WOS-0460,Web of Science,SCO-0536,Scopus,DOI,10.3390/computation10110202,Drawing Interpretation Using Neural Networks and Accessibility Implementation in Mobile Application
+WOS-0461,Web of Science,SCO-0825,Scopus,DOI,10.1016/j.heliyon.2020.e03572,"An evaluation of the distribution properties, factor structure, and item response profile of an assessment of emotion recognition"
+WOS-0462,Web of Science,SCO-0168,Scopus,DOI,10.1007/s10803-025-06940-7,Theory of Mind Performances of Turkish Children with Different Developmental Characteristics
+WOS-0463,Web of Science,SCO-0935,Scopus,DOI,10.1016/j.nicl.2018.101613,Reduced neural sensitivity to rapid individual face discrimination in autism spectrum disorder
+WOS-0464,Web of Science,SCO-0882,Scopus,DOI,10.1080/24699322.2019.1649072,Assisted therapeutic system based on reinforcement learning for children with autism
+WOS-0466,Web of Science,WOS-0465,Web of Science,DOI,10.1002/aur.70162,"The Conceptualization, Experience, and Recognition of Emotion in Autism: Differences in the Psychological Mechanisms Involved in Autistic and Non-Autistic Emotion Recognition"
+WOS-0467,Web of Science,SCO-0148,Scopus,DOI,10.1080/09515089.2025.2571445,"Don't go reading my emotions: affective harm, affective injustice and affective artificial intelligence"
+WOS-0472,Web of Science,SCO-0889,Scopus,DOI,10.1111/jcpp.13048,Signs of enhanced formation of gist memory in children with autism spectrum disorder - a study of memory functions of sleep
+WOS-0473,Web of Science,SCO-0861,Scopus,DOI,10.1186/s11689-019-9303-z,Initial eye gaze to faces and its functional consequence on face identification abilities in autism spectrum disorder
+WOS-0474,Web of Science,SCO-0562,Scopus,DOI,10.1007/s10072-022-06048-1,Clinical overlap between functional neurological disorders and autism spectrum disorders: a preliminary study
+WOS-0476,Web of Science,SCO-0378,Scopus,DOI,10.1002/acp.4113,Face masks impede basic and complex emotion recognition: Variation across the broader autism phenotype
+WOS-0481,Web of Science,SCO-0375,Scopus,DOI,10.1002/aur.3036,Neural sensitivity to facial identity and facial expression discrimination in adults with autism
+WOS-0482,Web of Science,SCO-0450,Scopus,DOI,10.3390/s23052504,Stress State Classification Based on Deep Neural Network and Electrodermal Activity Modeling
+WOS-0483,Web of Science,SCO-0203,Scopus,DOI,10.1186/s12916-024-03341-y,Improved emotion differentiation under reduced acoustic variability of speech in autism
+WOS-0486,Web of Science,SCO-0580,Scopus,DOI,10.1016/j.neuroimage.2022.119010,The mirror neuron system compensates for amygdala dysfunction- associated social deficits in individuals with higher autistic traits
+WOS-0487,Web of Science,SCO-0551,Scopus,DOI,10.1002/aur.2782,Autistic people outperform neurotypicals in a cartoon version of the Reading the Mind in the Eyes
+WOS-0488,Web of Science,SCO-0628,Scopus,DOI,10.32604/ijmhp.2022.020075,Prediction of Outcomes in Mini-Basketball Training Program for Preschool Children with Autism Using Machine Learning Models
+WOS-0489,Web of Science,SCO-0585,Scopus,DOI,10.3390/s22072528,IoT and AI-Based Application for Automatic Interpretation of the Affective State of Children Diagnosed with Autism
+WOS-0492,Web of Science,SCO-0107,Scopus,DOI,10.1111/1440-1630.70007,Use of sensory processing information in the diagnosis of autism spectrum disorder and attention deficit hyperactivity disorder in children at an Australian community hospital
+WOS-0496,Web of Science,SCO-0029,Scopus,DOI,10.1038/s41398-025-03452-x,Integrative analysis identifies IL-6/JUN/MMP-9 pathway destroyed blood-brain-barrier in autism mice via machine learning and bioinformatic analysis
+WOS-0499,Web of Science,SCO-0698,Scopus,DOI,10.3390/pediatric13020030,Parent Training and Therapy in Children with Autism
+WOS-0501,Web of Science,SCO-0449,Scopus,DOI,10.1371/journal.pone.0275018,Self/other distinction in adolescents with autism spectrum disorder (ASD) assessed with a double mirror paradigm
+WOS-0502,Web of Science,SCO-0558,Scopus,DOI,10.3390/children9081142,Early Neuro-Psychomotor Therapy Intervention for Theory of Mind and Emotion Recognition in Neurodevelopmental Disorders: A Pilot Study
+WOS-0503,Web of Science,SCO-0309,Scopus,DOI,10.3389/fpsyg.2024.1488172,Does ChatGPT have a typical or atypical theory of mind?
+WOS-0504,Web of Science,SCO-0671,Scopus,DOI,10.1016/j.pnpbp.2021.110354,Maternal serotonin transporter genotype and offsprings' clinical and cognitive measures of ADHD and ASD
+WOS-0505,Web of Science,SCO-0461,Scopus,DOI,10.1093/cercor/bhac069,Sex-related brain connectivity correlates of compensation in adults with autism: insights into female protection
+WOS-0506,Web of Science,SCO-0520,Scopus,DOI,10.1002/ajp.23442,Rhesus monkey sociality is stable across time and linked to variation in the initiation but not receipt of prosocial behavior
+WOS-0509,Web of Science,SCO-0416,Scopus,DOI,10.1002/aur.2938,Non-autistic adults can recognize posed autistic facial expressions: Implications for internal representations of emotion
+WOS-0510,Web of Science,SCO-0563,Scopus,DOI,10.1002/aur.2727,Super responders: Predicting language gains from JASPER among limited language children with autism spectrum disorder
+WOS-0515,Web of Science,SCO-0186,Scopus,DOI,10.1186/s13229-024-00635-z,Impact of chronic intranasal oxytocin administration on face expression processing in autistic children: a randomized controlled trial using fMRI
+WOS-0516,Web of Science,SCO-0859,Scopus,DOI,10.1111/jcpp.13114,"Data-driven identification of subtypes of executive function across typical development, attention deficit hyperactivity disorder, and autism spectrum disorders"
+WOS-0517,Web of Science,SCO-0515,Scopus,DOI,10.1038/s41598-022-23340-4,An RCT study showing few weeks of music lessons enhance audio-visual temporal processing
+WOS-0519,Web of Science,SCO-0795,Scopus,DOI,10.3390/jcm9072306,Event-Related Potential to Conscious and Nonconscious Emotional Face Perception in Females with Autistic-Like Traits
+WOS-0522,Web of Science,SCO-0843,Scopus,DOI,10.1155/2020/9857987,Increased Accuracy of Emotion Recognition in Individuals with Autism-Like Traits after Five Days of Magnetic Stimulations
+WOS-0523,Web of Science,SCO-0862,Scopus,DOI,10.1186/s13229-019-0298-9,Development of the Stanford Social Dimensions Scale: initial validation in autism spectrum disorder and in neurotypicals
+WOS-0524,Web of Science,SCO-0447,Scopus,DOI,10.1002/pcn5.68,Reduced gamma oscillation during visual processing of the mother's face in children with autism spectrum disorder: A pilot study
+WOS-0525,Web of Science,SCO-0827,Scopus,DOI,10.1002/hbm.24852,Dorsal-movement and ventral-form regions are functionally connected during visual-speech recognition
+WOS-0527,Web of Science,SCO-0082,Scopus,DOI,10.1007/s10803-023-06150-z,TV Series in Mainstream Media Depicting Autism and Self-Diagnosis of Autism in a General Population of Young Adults
+WOS-0528,Web of Science,SCO-0681,Scopus,DOI,10.3389/fpsyg.2021.678052,Emotional Expression in Children With ASD: A Pre-Study on a Two-Group Pre-Post-Test Design Comparing Robot-Based and Computer-Based Training
+WOS-0531,Web of Science,SCO-0284,Scopus,DOI,10.1371/journal.pone.0300973,Emotion recognition and social functioning in individuals with autism spectrum condition and intellectual disability
+WOS-0533,Web of Science,SCO-0239,Scopus,DOI,10.1002/aur.3176,Impaired inhibitory control when processing real but not cartoon emotional faces in autistic children: Evidence from an event-related potential study
+WOS-0535,Web of Science,SCO-0692,Scopus,DOI,10.1002/aur.2497,Children with autism spectrum disorder show altered functional connectivity and abnormal maturation trajectories in response to inverted faces
+WOS-0536,Web of Science,SCO-0351,Scopus,DOI,10.1080/10447318.2022.2154890,"Autism, Attachment, and Alexithymia: Investigating Emoji Comprehension"
+WOS-0537,Web of Science,SCO-0243,Scopus,DOI,10.1177/13623613231221928,No association between alexithymia and emotion recognition or theory of mind in a sample of adolescents enhanced for autistic traits
+WOS-0538,Web of Science,SCO-0282,Scopus,DOI,10.1145/3639709,Stress Detection of Autistic Adults during Simulated Job Interviews Using a Novel Physiological Dataset and Machine Learning
+WOS-0540,Web of Science,SCO-0575,Scopus,DOI,10.1177/0033294120988135,Reading the mind in cartoon eyes: Comparing human versus cartoon emotion recognition in those with high and low levels of autistic traits
+WOS-0544,Web of Science,SCO-0513,Scopus,DOI,10.1088/1741-2552/aca798,A new error-monitoring brain-computer interface based on reinforcement learning for people with autism spectrum disorders
+WOS-0545,Web of Science,SCO-0599,Scopus,DOI,10.3389/fnbeh.2021.787383,Disease-Specific Contribution of Pulvinar Dysfunction to Impaired Emotion Recognition in Schizophrenia
+WOS-0546,Web of Science,SCO-0588,Scopus,DOI,10.3389/fpsyt.2022.805686,Diagnostic Stability and Phenotypic Differences Among School-Age Children Diagnosed With ASD Before Age 2
+WOS-0549,Web of Science,SCO-0023,Scopus,DOI,10.1186/s12887-025-06154-x,"Quality of life among caregivers of children and adolescents with autism spectrum disorder in Dar es Salaam, Tanzania"
+WOS-0550,Web of Science,SCO-0372,Scopus,DOI,10.1007/s10803-022-05768-9,Social-Emotional and Behavioural Difficulties in Children with Neurodevelopmental Disorders: Emotion Perception in Daily Life and in a Formal Assessment Context
+WOS-0551,Web of Science,SCO-0270,Scopus,DOI,10.1016/j.bspc.2023.105942,Multimodal Real-Time patient emotion recognition system using facial expressions and brain EEG signals based on Machine learning and Log-Sync methods
+WOS-0552,Web of Science,SCO-0021,Scopus,DOI,10.1186/s13229-025-00685-x,Comparing three algorithms of automated facial expression analysis in autistic children: different sensitivities but consistent proportions
+WOS-0554,Web of Science,SCO-0883,Scopus,DOI,10.1016/j.jpeds.2019.06.045,Social Adjustment in Adolescents Born Very Preterm: Evidence for a Cognitive Basis of Social Problems
+WOS-0555,Web of Science,SCO-0027,Scopus,DOI,10.1016/j.infbeh.2025.102132,Neurodevelopmental trajectories of face processing in infants: A review and future directions
+WOS-0557,Web of Science,SCO-0371,Scopus,DOI,10.1007/s10803-022-05705-w,Investigating the Influence of Autism Spectrum Traits on Face Processing Mechanisms in Developmental Prosopagnosia
+WOS-0558,Web of Science,SCO-0743,Scopus,DOI,10.1016/j.nicl.2020.102520,Neural processing of facial identity and expression in adults with and without autism: A multi-method approach
+WOS-0559,Web of Science,SCO-0079,Scopus,DOI,10.1371/journal.pone.0327424,Assessing the effectiveness of multi-session online emotion recognition training in autistic adults
+WOS-0560,Web of Science,SCO-0358,Scopus,DOI,10.1186/s13229-023-00580-3,The biosocial correlates and predictors of emotion dysregulation in autistic adults compared to borderline personality disorder and nonclinical controls
+WOS-0561,Web of Science,SCO-0030,Scopus,DOI,10.1038/s41598-025-04801-y,Automatic and affective processing of faces as mechanisms of passing as non-autistic in adolescence
+WOS-0564,Web of Science,SCO-0035,Scopus,DOI,10.1186/s12888-025-06896-z,Sex-specific patterns in social visual attention among individuals with autistic traits
+WOS-0566,Web of Science,SCO-0816,Scopus,DOI,10.1007/s10803-018-3693-8,Exploring the Role of Empathy in Understanding the Social-Cognitive Profile for Individuals Referred for Autism Spectrum Disorders Assessment in Adulthood
+WOS-0567,Web of Science,SCO-0141,Scopus,DOI,10.1080/17482631.2025.2585638,Parental perceptions of the psychosocial outcomes of equine-assisted activities and therapies for children with autism spectrum disorder in Japan: a phenomenological study
+WOS-0569,Web of Science,SCO-0734,Scopus,DOI,10.1177/2396941520984894,The complexity of early diagnostic decision making: A follow-up study of young children with language difficulties
+WOS-0572,Web of Science,SCO-0056,Scopus,DOI,10.1016/j.brat.2025.104819,The role of the body in altered facial emotion perception in autism and social anxiety
+WOS-0573,Web of Science,SCO-0521,Scopus,DOI,10.1038/s41598-022-17866-w,EmBody/EmFace as a new open tool to assess emotion recognition from body and face expressions
+WOS-0574,Web of Science,SCO-0234,Scopus,DOI,10.1016/j.schres.2024.07.002,Disentangling negative and positive symptoms in schizophrenia and autism spectrum disorder
+WOS-0577,Web of Science,SCO-0488,Scopus,DOI,10.3389/fpsyt.2023.940066,Toward an integrative socio-cognitive approach in autism spectrum disorder: NEAR method adaptation-study protocol
+WOS-0581,Web of Science,SCO-0531,Scopus,DOI,10.1186/s11689-021-09413-x,Neural correlates of face processing associated with development of social communication in 12-month infants with familial risk of autism spectrum disorder
+WOS-0585,Web of Science,SCO-0135,Scopus,DOI,10.1016/j.rasd.2024.102502,The spectrum effect: Convergence of clinical and neuropsychological characteristics in adults referred for autism assessment
+WOS-0586,Web of Science,SCO-0745,Scopus,DOI,10.1177/1362361320956422,Quantity and quality of empathic responding by autistic and non-autistic adolescent girls and boys
+WOS-0587,Web of Science,SCO-0625,Scopus,DOI,10.1371/journal.pone.0262004,Differences in cortical processing of facial emotions in broader autism phenotype
+WOS-0588,Web of Science,SCO-0248,Scopus,DOI,10.1111/jcpp.13925,Testing the social motivation theory of autism: the role of co-occurring anxiety
+WOS-0589,Web of Science,SCO-0689,Scopus,DOI,10.47391/jpma.1438,"Emotional response bias, autistic traits and paranormal beliefs in patients with Obsessive Compulsive Disorder"
+WOS-0590,Web of Science,SCO-0084,Scopus,DOI,10.1002/aur.70029,Comparative Analysis of Phenotypic and Genotypic Differences Between Individuals Affected by Regressive and Non-Regressive Autism: A Cross-Sectional Study
+WOS-0591,Web of Science,SCO-0741,Scopus,DOI,10.3390/jintelligence9010004,Facial Imitation Improves Emotion Recognition in Adults with Different Levels of Sub-Clinical Autistic Traits
+WOS-0592,Web of Science,SCO-0872,Scopus,DOI,10.1186/s13023-019-1221-3,Face processing and exploration of social signals in Prader-Willi syndrome: a genetic signature
+WOS-0593,Web of Science,SCO-0266,Scopus,DOI,10.1002/aur.3145,Is she still angry? Intact learning but no updating of facial expressions priors in autism
+WOS-0595,Web of Science,SCO-0418,Scopus,DOI,10.1111/1460-6984.12848,"Non-linguistic comprehension, social inference and empathizing skills in autistic young adults, young adults with autistic traits and control young adults: Group differences and interrelatedness of skills"
+WOS-0596,Web of Science,SCO-0419,Scopus,DOI,10.1177/17470218221135585,Frequent experience with face coverings for 10 months improves emotion perception among individuals with high autistic traits: A repeated cross-sectional study
+WOS-0599,Web of Science,SCO-0561,Scopus,DOI,10.1002/aur.2781,Facing up to others' emotions: No evidence of autism-related deficits in metacognitive awareness of emotion recognition
+WOS-0602,Web of Science,SCO-0906,Scopus,DOI,10.1016/j.pscychresns.2019.01.011,Decreased functional brain response to emotional arousal and increased psychiatric symptomology in FMR1 premutation carriers
+WOS-0603,Web of Science,SCO-0377,Scopus,DOI,10.1016/j.bpsc.2023.05.002,Replicable Patterns of Memory Impairments in Children With Autism and Their Links to Hyperconnected Brain Circuits
+WOS-0604,Web of Science,SCO-0044,Scopus,DOI,10.3390/children12111489,Clinical and Research Insights from Pre-Emptive Early Intervention for Neurodevelopmental Disorders: A Case Series
+WOS-0606,Web of Science,SCO-0591,Scopus,DOI,10.1016/j.brs.2022.02.004,"Neurophysiological and behavioral effects of multisession prefrontal tDCS and concurrent cognitive remediation training in patients with autism spectrum disorder (ASD): A double-blind, randomized controlled fNIRS study"
+WOS-0607,Web of Science,SCO-0733,Scopus,DOI,10.1192/bjo.2021.8,Social functioning and emotion recognition in adults with triple X syndrome
+WOS-0608,Web of Science,SCO-0497,Scopus,DOI,10.3389/fpsyt.2023.1151665,"Impairments in recognition of emotional facial expressions, affective prosody, and multisensory facilitation of response time in high-functioning autism"
+WOS-0609,Web of Science,SCO-0815,Scopus,DOI,10.1001/jamapsychiatry.2019.4160,Cognitive Behavioral Treatments for Anxiety in Children With Autism Spectrum Disorder A Randomized Clinical Trial
+WOS-0610,Web of Science,SCO-0038,Scopus,DOI,10.1038/s41598-025-93970-x,Stakeholder acceptance of a robot-assisted social training scenario for autistic children compared to a tablet-computer-based approach
+WOS-0612,Web of Science,SCO-0111,Scopus,DOI,10.1016/j.chbr.2024.100549,MiEmo: A multi-modal platform on emotion recognition for children with autism spectrum condition
+WOS-0616,Web of Science,SCO-0074,Scopus,DOI,10.1177/14614448241235914,The Infopolitics of feeling: How race and disability are configured in Emotion Recognition Technology
+WOS-0619,Web of Science,SCO-0606,Scopus,DOI,10.1016/j.paid.2021.111249,"Unmasking the psychology of recognizing emotions of people wearing masks: The role of empathizing, systemizing, and autistic traits"
+WOS-0624,Web of Science,SCO-0646,Scopus,DOI,10.3389/fpsyg.2021.643749,Validation of the Tunisian Test for Facial Emotions Recognition: Study in Children From 7 to 12 Years Old
+WOS-0628,Web of Science,SCO-0535,Scopus,DOI,10.3389/frvir.2022.1004162,Charisma™ virtual social training: A digital health platform and protocol
+WOS-0630,Web of Science,SCO-0813,Scopus,DOI,10.1177/1362361320909177,Felt but not seen: Observed restricted repetitive behaviors are associated with self-report-but not parent-report-obsessive-compulsive disorder symptoms in youth with autism spectrum disorder
+WOS-0631,Web of Science,SCO-0644,Scopus,DOI,10.1007/s00787-020-01655-9,Prospective associations between childhood social communication processes and adolescent eating disorder symptoms in an epidemiological sample
+WOS-0634,Web of Science,SCO-0261,Scopus,DOI,10.1016/j.jaacop.2023.12.003,"Early Childhood Aggression in Autistic and Non-Autistic Preschoolers: Prevalence, Topography, and Relationship to Emotional Reactivity"
+WOS-0635,Web of Science,SCO-0047,Scopus,DOI,10.1016/j.jcomdis.2025.106575,Maximizing the use of practice-based clinical data to track social communication development in autistic preschoolers
+WOS-0636,Web of Science,SCO-0750,Scopus,DOI,10.1038/s41598-020-73364-x,Vitality form expression in autism
+WOS-0637,Web of Science,SCO-0674,Scopus,DOI,10.25304/rlt.v29.2626,"Teaching social skills to students with autism spectrum disorder through augmented, virtual and mixed reality"
+WOS-0640,Web of Science,SCO-0287,Scopus,DOI,10.3758/s13428-023-02168-4,The pictorial set of Emotional Social Interactive Scenarios between Chinese Adults (ESISCA): Development and validation
+WOS-0641,Web of Science,SCO-0619,Scopus,DOI,10.1080/15374416.2022.2051528,Neural Mechanisms of Facial Emotion Recognition in Autism: Distinct Roles for Anterior Cingulate and dlPFC
+WOS-0642,Web of Science,SCO-0636,Scopus,DOI,10.1016/j.bandc.2021.105811,High spatial frequency filtered primes hastens happy faces categorization in autistic adults
+WOS-0643,Web of Science,SCO-0108,Scopus,DOI,10.1017/s0033291725000637,Using machine learning to identify features associated with different types of self-injurious behaviors in autistic youth
+WOS-0645,Web of Science,SCO-0028,Scopus,DOI,10.1038/s41598-025-17057-3,Temporal dynamics of early child-clinician prosodic synchrony predict one year autism intervention outcomes using AI driven affective computing
+WOS-0647,Web of Science,SCO-0199,Scopus,DOI,10.1038/s41598-024-66569-x,Perception and adaptation of receptive prosody in autistic adolescents
+WOS-0648,Web of Science,SCO-0667,Scopus,DOI,10.1016/j.psyneuen.2021.105290,Genetic variation in the oxytocin system and its link to social motivation in human infants
+WOS-0649,Web of Science,SCO-0716,Scopus,DOI,10.1016/j.ins.2020.10.065,New framework for person-independent facial expression recognition combining textural and shape analysis through new feature extraction approach
+WOS-0650,Web of Science,SCO-0553,Scopus,DOI,10.1002/aur.2713,"Speed and accuracy of emotion recognition in autistic adults: The role of stimulus type, response format, and emotion"
+WOS-0652,Web of Science,SCO-0049,Scopus,DOI,10.1177/17470218251323388,"The inter-association between face processing, intelligence, and autistic-like nonverbal communication"
+WOS-0653,Web of Science,SCO-0747,Scopus,DOI,10.1038/s41467-020-19712-x,Detection of eye contact with deep neural networks is as accurate as human experts
+WOS-0656,Web of Science,SCO-0046,Scopus,DOI,10.1177/13623613251362349,A longitudinal evaluation of gastrointestinal symptoms in children with autism spectrum disorder
+WOS-0657,Web of Science,SCO-0724,Scopus,DOI,10.1155/2021/5098992,Avatar to Person (ATP) Virtual Human Social Ability Enhanced System for Disabled People
+WOS-0658,Web of Science,SCO-0493,Scopus,DOI,10.24138/jcomss-2022-0074,Friendy: A Deep Learning based Framework for Assisting in Young Autistic Children Psychotherapy Interventions
+WOS-0661,Web of Science,SCO-0789,Scopus,DOI,10.1017/s135561772000017x,"Preliminary Psychometrics for the Executive Function Challenge Task: A Novel, Hot Flexibility, and Planning Task for Youth"
+WOS-0663,Web of Science,SCO-0523,Scopus,DOI,10.3758/s13415-022-01015-x,Differential beta desynchronisation responses to dynamic emotional facial expressions are attenuated in higher trait anxiety and autism
+WOS-0667,Web of Science,SCO-0202,Scopus,DOI,10.1038/s41398-024-02889-w,Patterns of neural activity in response to threatening faces are predictive of autistic traits: modulatory effects of oxytocin receptor genotype
+WOS-0668,Web of Science,SCO-0668,Scopus,DOI,10.1007/s10639-021-10552-w,Comparing virtual vs real faces expressing emotions in children with autism: An eye-tracking study
+WOS-0669,Web of Science,SCO-0112,Scopus,DOI,10.1007/s10803-024-06261-1,Examining the Process and Impact of Social Problem Solving in Autistic Children
+WOS-0670,Web of Science,SCO-0116,Scopus,DOI,10.3390/biom15020207,Altered Monocyte Populations and Activation Marker Expression in Children with Autism and Co-Occurring Gastrointestinal Symptoms
+WOS-0674,Web of Science,SCO-0232,Scopus,DOI,10.1002/aur.3209,Reduced spatial frequency differentiation and sex-related specificities in fearful face detection in autism: Insights from EEG and the predictive brain model
+WOS-0675,Web of Science,SCO-0507,Scopus,DOI,10.1371/journal.pone.0279002,Basic emotion recognition of children on the autism spectrum is enhanced in music and typical for faces and voices
+WOS-0677,Web of Science,SCO-0652,Scopus,DOI,10.1001/jamapediatrics.2021.3298,Effect of Preemptive Intervention on Developmental Outcomes Among Infants Showing Early Signs of Autism A Randomized Clinical Trial of Outcomes to Diagnosis
+WOS-0678,Web of Science,SCO-0007,Scopus,DOI,10.1007/s11571-024-10187-w,Emotion analysis of EEG signals using proximity-conserving auto-encoder (PCAE) and ensemble techniques
+WOS-0679,Web of Science,SCO-0845,Scopus,DOI,10.7717/peerj.9118,"Early language competence, but not general cognitive ability, predicts children's recognition of emotion from facial and vocal cues"
+WOS-0680,Web of Science,SCO-0541,Scopus,DOI,10.3389/fpsyg.2022.934880,Behavioral intention of mental health practitioners toward the adoption of virtual humans in affect recognition training
+WOS-0682,Web of Science,SCO-0162,Scopus,DOI,10.1177/15500594251362402,Using EEG and Eye Tracking to Evaluate an Emotion Recognition iPad App for Autistic Children
+WOS-0685,Web of Science,SCO-0305,Scopus,DOI,10.3389/feduc.2024.1453327,Developing a participatory research framework through serious games to promote learning for children with autism
+WOS-0686,Web of Science,SCO-0272,Scopus,DOI,10.1111/bjet.13420,Serious game the Emotion Detectives helps to improve social-emotional skills of children with neurodevelopmental disorders
+WOS-0687,Web of Science,SCO-0115,Scopus,DOI,10.21833/ijaas.2025.02.012,Developing moral awareness in children with autism: The use of educational game applications in learning
+WOS-0692,Web of Science,SCO-0138,Scopus,DOI,10.1080/23279095.2024.2305206,Two validation studies of a performance validity test for autistic adults
+WOS-0693,Web of Science,SCO-0388,Scopus,DOI,10.1038/s41591-023-02574-3,Early detection of autism using digital behavioral phenotyping
+WOS-0694,Web of Science,SCO-0430,Scopus,DOI,10.3390/brainsci13050774,Maternal Variability of Amplitudes of Frequency Fluctuations Is Related to the Progressive Self-Other Transposition Group Intervention in Autistic Children
+WOS-0700,Web of Science,SCO-0778,Scopus,DOI,10.1016/j.ijpsycho.2020.04.005,"Autistic traits moderate relations between cardiac autonomic activity, interoceptive accuracy, and emotion processing in college students"
+WOS-0701,Web of Science,SCO-0504,Scopus,DOI,10.1163/1568539x-bja10200,Effects of cross-fostering experience on emotion in adolescent Kunming mice
+WOS-0706,Web of Science,SCO-0210,Scopus,DOI,10.3390/children11111306,Autism Identification Based on the Intelligent Analysis of Facial Behaviors: An Approach Combining Coarse- and Fine-Grained Analysis
+WOS-0715,Web of Science,SCO-0519,Scopus,DOI,10.1007/s40519-022-01496-2,"Emotion recognition, alexithymia, empathy, and emotion regulation in women with anorexia nervosa"
+WOS-0716,Web of Science,SCO-0192,Scopus,DOI,10.1007/s12369-024-01185-3,Challenges in Observing the Emotions of Children with Autism Interacting with a Social Robot
+WOS-0721,Web of Science,SCO-0874,Scopus,DOI,10.1007/s10803-019-04179-7,The Animal in Me: Enhancing Emotion Recognition in Adolescents with Autism Using Animal Filters
+WOS-0722,Web of Science,SCO-0533,Scopus,DOI,10.1007/s10803-021-05387-w,"Subtypes of Aggressive Behavior in Children with Autism in the Context of Emotion Recognition, Hostile Attribution Bias, and Dysfunctional Emotion Regulation"
+WOS-0726,Web of Science,SCO-0648,Scopus,DOI,10.3390/brainsci11111531,Differences in Performance of ASD and ADHD Subjects Facing Cognitive Loads in an Innovative Reasoning Experiment
+WOS-0727,Web of Science,SCO-0277,Scopus,DOI,10.1016/j.cortex.2023.12.018,Special Issue Neurodevelopmental Neurodiversity: Research Report Can group membership modulate the social abilities of autistic people? An intergroup bias in smile perception
+WOS-0734,Web of Science,SCO-0481,Scopus,DOI,10.3389/fpsyg.2023.1219488,Individual differences in gaze-cuing effect are associated with facial emotion recognition and social conformity
+WOS-0739,Web of Science,SCO-0396,Scopus,DOI,10.1016/j.knosys.2023.110759,Agreement and disagreement between major emotion recognition systems
+WOS-0741,Web of Science,SCO-0423,Scopus,DOI,10.1371/journal.pone.0287751,Lessons learned from the adaptation of the Reflective Functioning Questionnaire (RFQ) for Dutch people with mild to borderline intellectual disabilities
+WOS-0745,Web of Science,SCO-0549,Scopus,DOI,10.3389/fpsyg.2022.956832,Mapping the perception-space of facial expressions in the era of face masks
+WOS-0746,Web of Science,SCO-0411,Scopus,DOI,10.1111/ene.15837,Decreased emotion recognition and reduced focus on facial hallmarks in behavioral variant frontotemporal dementia compared to primary psychiatric disorders and controls
+WOS-0749,Web of Science,SCO-0294,Scopus,DOI,10.1109/tcss.2022.3223999,Adaptive 3DCNN-Based Interpretable Ensemble Model for Early Diagnosis of Alzheimer's Disease
+WOS-0750,Web of Science,SCO-0181,Scopus,DOI,10.1073/pnas.2418635121,Nebulized vasopressin penetrates CSF and improves social cognition without inducing aggression in a rhesus monkey model of autism
+WOS-0752,Web of Science,SCO-0545,Scopus,DOI,10.1177/13623613211068221,"Positive, negative, neutral-or unknown? The perceived valence of emotions expressed by young autistic children in a novel context suited to autism"
+WOS-0754,Web of Science,SCO-0811,Scopus,DOI,10.1111/jne.12842,Oxytocin release deficit and social cognition in craniopharyngioma patients
+WOS-0758,Web of Science,SCO-0005,Scopus,DOI,10.1007/s44192-025-00127-3,The experience of mothers of autistic children with a pathological demand avoidance profile: an interpretative phenomenological analysis
+WOS-0759,Web of Science,SCO-0233,Scopus,DOI,10.1016/j.bpsgos.2024.100355,NEGR1 Modulates Mouse Affective Discrimination by Regulating Adult Olfactory Neurogenesis
+WOS-0761,Web of Science,SCO-0499,Scopus,DOI,10.3389/fcell.2023.1054381,Poly(I:C)-induced maternal immune activation causes elevated self-grooming in male rat offspring: Involvement of abnormal postpartum static nursing in dam
+WOS-0762,Web of Science,SCO-0744,Scopus,DOI,10.1080/15374416.2020.1833338,Emotion Recognition Performance in Children with Callous Unemotional Traits is Modulated by Co-occurring Autistic Traits
+WOS-0766,Web of Science,SCO-0574,Scopus,DOI,10.1007/s10055-021-00580-9,Mixed reality or LEGO game play? Fostering social interaction in children with Autism
+WOS-0767,Web of Science,SCO-0236,Scopus,DOI,10.1016/j.heliyon.2024.e35113,Attitudes of Chinese public towards the autism community: Evidence from a decade of Weibo data
+WOS-0768,Web of Science,SCO-0897,Scopus,DOI,10.1016/j.neuroscience.2019.02.024,Targeting dynamic facial processing mechanisms in superior temporal sulcus using a novel fMRI neurofeedback target
+WOS-0769,Web of Science,SCO-0065,Scopus,DOI,10.1002/aur.70090,Executive Function and Social Cognition Performance Predicts Social Difficulty for Autistic Adults
+WOS-0772,Web of Science,SCO-0398,Scopus,DOI,10.3390/mti7090085,Can You Dance? A Study of Child-Robot Interaction and Emotional Response Using the NAO Robot
+WOS-0775,Web of Science,SCO-0092,Scopus,DOI,10.3390/app15094600,Effectiveness of Virtual Reality Social Skills Training for Students with Autism and Social Difficulties Observed Through Behavior and Brain Waves
+WOS-0776,Web of Science,SCO-0006,Scopus,DOI,10.1038/s41598-025-87688-z,Feasibility study of emotion mimicry analysis in human-machine interaction
+WOS-0778,Web of Science,SCO-0777,Scopus,DOI,10.1111/1460-6984.12552,Autistic adults' views of their communication skills and needs
+WOS-0779,Web of Science,SCO-0712,Scopus,DOI,10.3389/fpsyt.2021.665721,Cognitive Empathy as Imagination: Evidence From Reading the Mind in the Eyes in Autism and Schizotypy
+WOS-0786,Web of Science,SCO-0555,Scopus,DOI,10.3389/fpsyt.2022.943509,"Recruiting and exploring vulnerabilities among young people at risk, or in the early stages of serious mental illness (borderline personality disorder and first episode psychosis)"
+WOS-0789,Web of Science,SCO-0494,Scopus,DOI,10.2196/44632,Evaluating the Feasibility of Emotion Expressions in Avatars Created From Real Person Photos: Pilot Web-Based Survey of Virtual Reality Software
+WOS-0790,Web of Science,SCO-0919,Scopus,DOI,10.3389/fpsyg.2019.00027,Emotion Perception in Members of Norwegian Mensa
+WOS-0791,Web of Science,SCO-0410,Scopus,DOI,10.1002/aur.2965,Autistic adults' perspectives on appropriate empathic responses to others' emotions
+WOS-0792,Web of Science,SCO-0786,Scopus,DOI,10.30773/pi.2019.0281,Reading the Mind in the Eyes Test: Relationship with Neurocognition and Facial Emotion Recognition in Non-Clinical Youths
+WOS-0803,Web of Science,SCO-0197,Scopus,DOI,10.1111/ene.16426,Trajectories of behavior and social cognition in behavioral variant frontotemporal dementia and primary psychiatric disorders: A call for better operationalization of socioemotional changes
+WOS-0816,Web of Science,SCO-0376,Scopus,DOI,10.1016/j.ajp.2023.103785,"The Chinese Reading the Mind in the Eyes Test: A study with normal adults, and adults with Asperger syndrome/high-functioning autism"
+WOS-0820,Web of Science,SCO-0458,Scopus,DOI,10.3389/fpsyg.2022.982676,Preliminary data on the development of emotion vocabulary in typically developing children (5-13 years) using an experimental psycholinguistic measure
+WOS-0822,Web of Science,SCO-0830,Scopus,DOI,10.1016/j.cortex.2019.10.001,The enfacement illusion boosts facial mimicry
+WOS-0823,Web of Science,SCO-0152,Scopus,DOI,10.1093/scan/nsaf076,Mapping neural signatures of face processing in young children: an OPM-MEG study
+WOS-0825,Web of Science,SCO-0596,Scopus,DOI,10.1001/jamanetworkopen.2021.48585,Association of Genome-Wide Polygenic Scores for Multiple Psychiatric and Common Traits in Preadolescent Youths at Risk of Suicide
+WOS-0836,Web of Science,SCO-0678,Scopus,DOI,10.1016/j.jagp.2020.11.004,Aging and Engaging: A Pilot Randomized Controlled Trial of an Online Conversational Skills Coach for Older Adults
+WOS-0837,Web of Science,SCO-0241,Scopus,DOI,10.1111/sltb.13090,"A comparison of the social cognition and neurocognitive characteristics of adolescents with suicide behavior, adolescent with depression and healthy controls"
+WOS-0838,Web of Science,SCO-0357,Scopus,DOI,10.1001/jamanetworkopen.2023.48898,Wearable Biosensing to Predict Imminent Aggressive Behavior in Psychiatric Inpatient Youths With Autism
+WOS-0844,Web of Science,SCO-0397,Scopus,DOI,10.1098/rsos.230372,Assessing the effectiveness of online emotion recognition training in healthy volunteers
+WOS-0847,Web of Science,SCO-0286,Scopus,DOI,10.1016/j.cortex.2023.11.021,Mapping neurodevelopmental diversity in executive function
+WOS-0849,Web of Science,SCO-0103,Scopus,DOI,10.1002/brb3.70486,What Else Is Happening to the Mirror Neurons?-A Bibliometric Analysis of Mirror Neuron Research Trends and Future Directions (1996-2024)
+WOS-0854,Web of Science,SCO-0265,Scopus,DOI,10.1371/journal.pone.0302705,Consistent movement of viewers' facial keypoints while watching emotionally evocative videos
+WOS-0858,Web of Science,SCO-0373,Scopus,DOI,10.2196/49074,Understanding Mental Health Issues in Different Subdomains of Social Networking Services: Computational Analysis of Text-Based Reddit Posts
+WOS-0859,Web of Science,SCO-0463,Scopus,DOI,10.3389/fpsyt.2022.1070066,Hormonal abnormalities in alexithymia
+WOS-0864,Web of Science,SCO-0911,Scopus,DOI,10.1186/s13229-019-0258-4,The oxytocin receptor gene predicts brain activity during an emotion recognition task in autism
+WOS-0876,Web of Science,SCO-0690,Scopus,DOI,10.1016/j.jneumeth.2021.109158,Representation of the brain network by electroencephalograms during facial expressions
+WOS-0880,Web of Science,SCO-0723,Scopus,DOI,10.14744/dajpns.2021.00155,"Autistic traits, emotional recognition and empathy in adolescents with gender dysphoria"
+WOS-0884,Web of Science,SCO-0080,Scopus,DOI,10.4114/intartif.vol28iss75pp170-185,Recurrence Quantification Analysis (RQA) Features vs. Traditional EEG Features for Alzheimer's Disease Diagnosis
+WOS-0894,Web of Science,SCO-0806,Scopus,DOI,10.1007/s12264-020-00467-w,Reversal of Social Recognition Deficit in Adult Mice with MECP2 Duplication via Normalization of MeCP2 in the Medial Prefrontal Cortex
+WOS-0899,Web of Science,SCO-0875,Scopus,DOI,10.1001/jamapsychiatry.2019.1956,Temporal Changes in Effect Sizes of Studies Comparing Individuals With and Without Autism A Meta-analysis
+WOS-0900,Web of Science,SCO-0451,Scopus,DOI,10.1016/j.psyneuen.2022.106004,Faded neural projection from the posterior bed nucleus of the stria terminalis to the lateral habenula contributes to social signaling deficit in male BTBR mice as a mouse model of autism
+WOS-0932,Web of Science,SCO-0071,Scopus,DOI,10.3390/pharmaceutics17080983,Sex-Specific Differences in Antidepressant and Antipsychotic Treatment Outcomes and Serum Levels in Children and Adolescents
+WOS-0933,Web of Science,SCO-0095,Scopus,DOI,10.1016/j.ymgme.2025.109085,Inter-individuality in the transport and effect of phenylalanine in the brain: A double case report of two 'unusual' phenylketonuria patients
+WOS-0937,Web of Science,SCO-0285,Scopus,DOI,10.1542/peds.2023-061531,Parental Mental Illness and the Likelihood of Child Out-of-Home Care: A Cohort Study
+WOS-0942,Web of Science,SCO-0097,Scopus,DOI,10.1001/jamanetworkopen.2025.7115,Mental and Physical Health Among Danish Transgender Persons Compared With Cisgender Persons
+IEEE-0001,IEEE Xplore,SCO-0739,Scopus,DOI,10.1109/access.2021.3060753,Technology-Assisted Emotion Recognition for Autism Spectrum Disorder (ASD) Children: A Systematic Literature Review
+IEEE-0002,IEEE Xplore,SCO-0137,Scopus,DOI,10.1109/access.2024.3403087,m_AutNet–A Framework for Personalized Multimodal Emotion Recognition in Autistic Children
+IEEE-0003,IEEE Xplore,SCO-0498,Scopus,DOI,10.1109/access.2023.3269027,"Computer Vision-Based Assessment of Autistic Children: Analyzing Interactions, Emotions, Human Pose, and Life Skills"
+IEEE-0004,IEEE Xplore,SCO-0842,Scopus,DOI,10.1109/access.2020.3006004,Implementation of Wavelet Analysis on Thermal Images for Affective States Recognition of Children With Autism Spectrum Disorder
+IEEE-0005,IEEE Xplore,SCO-0840,Scopus,DOI,10.1109/access.2020.3012532,Estimating Autism Severity in Young Children From Speech Signals Using a Deep Neural Network
+IEEE-0007,IEEE Xplore,SCO-0128,Scopus,DOI,10.1109/jbhi.2025.3542066,AV-FOS: Transformer-Based Audio-Visual Multimodal Interaction Style Recognition for Children With Autism Using the Revised Family Observation Schedule 3rd Edition (FOS-R-III)
+IEEE-0011,IEEE Xplore,SCO-0477,Scopus,DOI,10.1109/access.2023.3325701,Autism Detection of MRI Brain Images Using Hybrid Deep CNN With DM-Resnet Classifier
+IEEE-0013,IEEE Xplore,SCO-0344,Scopus,DOI,10.1109/tnsre.2023.3347134,Regional-Asymmetric Adaptive Graph Convolutional Neural Network for Diagnosis of Autism in Children With Resting-State EEG
+IEEE-0015,IEEE Xplore,SCO-0847,Scopus,DOI,10.1109/access.2020.2986654,Compound Emotion Recognition of Autistic Children During Meltdown Crisis Based on Deep Spatio-Temporal Analysis of Facial Geometric Features
+IEEE-0016,IEEE Xplore,SCO-0506,Scopus,DOI,10.1109/tnsre.2022.3232369,Game-Based Social Interaction Platform for Cognitive Assessment of Autism Using Eye Tracking
+IEEE-0019,IEEE Xplore,SCO-0342,Scopus,DOI,10.1109/access.2024.3351168,Exploring Sparse Gaussian Processes for Bayesian Optimization in Convolutional Neural Networks for Autism Classification
+IEEE-0020,IEEE Xplore,SCO-0567,Scopus,DOI,10.1109/jbhi.2022.3155367,Personalized Training via Serious Game to Improve Daily Living Skills in Pediatric Patients With Autism Spectrum Disorder
+IEEE-0022,IEEE Xplore,SCO-0326,Scopus,DOI,10.1109/access.2024.3396869,Transfer Learning and Hybrid Deep Convolutional Neural Networks Models for Autism Spectrum Disorder Classification From EEG Signals
+IEEE-0024,IEEE Xplore,SCO-0722,Scopus,DOI,10.1109/access.2021.3103501,Deep Learning (DL)-Enabled System for Emotional Big Data
+IEEE-0025,IEEE Xplore,WOS-0563,Web of Science,DOI,10.1109/access.2018.2879619,Affective Computational Model to Extract Natural Affective States of Students With Asperger Syndrome (AS) in Computer-Based Learning Environment
+IEEE-0026,IEEE Xplore,SCO-0132,Scopus,DOI,10.1109/access.2025.3531979,A Quantum-Based Machine Learning Approach for Autism Detection Using Common Spatial Patterns of EEG Signals
+IEEE-0032,IEEE Xplore,WOS-0689,Web of Science,DOI,10.1109/access.2019.2921914,Natural-Spontaneous Affective-Cognitive Dataset for Adult Students With and Without Asperger Syndrome
+IEEE-0033,IEEE Xplore,SCO-0804,Scopus,DOI,10.1109/tg.2018.2877325,A Mobile Game for Automatic Emotion-Labeling of Images
+IEEE-0034,IEEE Xplore,WOS-0576,Web of Science,DOI,10.1109/access.2025.3606359,Emotion Analysis of Children’s Drawings
+IEEE-0037,IEEE Xplore,WOS-0744,Web of Science,DOI,10.1109/access.2018.2878144,Mean of Correlation Method for Optimization of Affective States Detection in Children
